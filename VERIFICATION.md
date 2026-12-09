@@ -356,3 +356,58 @@ completion predicate pass, including the hard gate
 (unit 8). The verifier's single FAIL (unit 7) was a push
 step outstanding at verification time; the judge has
 verified the push directly and it now passes.
+
+## Post-push verification and Neon judge addendum, Dec 9, 2026
+
+This section was appended after the close-out, in a
+documentation-only remedy commit. No count, fault list, or
+generated file changed.
+
+- Close-out commit push verification: the judge's Unit 7
+  PASS above verified the content commit 8dd3fb2 against
+  the remote. The close-out records commit that followed
+  it (1f781f1, "Close-out records: judge's verdict, CHARTER
+  unit record, MODEL.md test status") was verified after
+  its push by the parent agent: remote HEAD
+  1f781f1b676f2fdcb5c4d4cf54c9818a6a693858 was verified
+  equal to local HEAD by `git ls-remote` against
+  git@ssh.github.com:richardsondx/lean-alberta-law.git at
+  push time, on Dec 9, 2026. The final pushed state, not
+  only the content commit, is therefore evidenced.
+- The Neon judge's ruling: an independent outside judge
+  (google/gemini-4-neon on OpenRouter, a different model
+  family from the builders, verifier, and judge of this
+  repo) reviewed the five record documents and ruled
+  CONCUR WITH NOTES. It confirmed the core technical
+  record: every headline number agrees across counts.json,
+  this file, and the README, and the verifier's clean-room
+  recount stands. Its notes were documentation defects,
+  remedied in this commit: the README precision prose
+  summed five false positives against four (now three
+  citations and one definition reference, matching
+  results/precision-notes.md); the README's fault-list
+  noise sentence extrapolated the overall 96.6 percent
+  extraction precision into the fault lists unqualified
+  (now rewritten: the rate is overall, and false positives
+  concentrate in the fault lists); MODEL.md B6 did not say
+  whether `Amendingtext` spans inside in-force instruments
+  are scanned or skipped (now clarified from the
+  generator's implemented rule: spans flatten into the
+  containing block and are scanned as its text; the T4
+  exclusion is at instrument level only), the leftover
+  "(census)" placeholder wording in T3 and T6 is replaced
+  with the settled findings, and the register's default
+  rule for block classes it does not name is now written
+  as B7; and the CHARTER Unit 1 record's "from 1,380
+  fetched documents; 27 exclusions" is corrected to the
+  evidenced chain (1,765 catalogue products, 1,382 in
+  scope, 1,380 distinct documents in the fetched set, the
+  27 exclusions deducted from the 1,382 in-scope products
+  and named in results/counts.json). The judge also noted
+  that Unit 4's axiom and build evidence rests on the
+  build log, four-shard spot re-checks, and text grep
+  rather than a full clean rebuild and `#print axioms`;
+  that note stands as the accurate statement of the
+  evidence. The full verdict is filed outside this repo
+  at ~/workspace/neon-judge-ontario-alberta-2026-12-09.md
+  in the program workspace.

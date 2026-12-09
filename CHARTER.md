@@ -120,8 +120,11 @@ including the independent verifier's per-check rulings and
 the judge's per-unit verdict (overall: COMPLETE).
 
 - Unit 1 (coverage): PASS. 1,355 instruments (438 Acts,
-  917 regulations) from 1,380 fetched documents; 27
-  exclusions named with reasons in results/counts.json.
+  917 regulations), from the evidenced chain: 1,765
+  catalogue products, 1,382 in scope, 1,380 distinct
+  documents in the fetched set; the 27 exclusions are
+  deducted from the 1,382 in-scope products and are named
+  with reasons in results/counts.json.
   Scope note: the catalogue status class "Current" is in
   scope under MODEL.md A1 as corrected by the model audit
   (Finding 1.1); the scope wording above predates that

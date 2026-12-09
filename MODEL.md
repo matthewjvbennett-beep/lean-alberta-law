@@ -140,13 +140,31 @@ paragraph style names (the `class` attribute of each `<p>`).
 - B6. Spans classed `Amendingtext` inside blocks carry the
   operative words of an amendment to another instrument
   ("Section 1 is amended", "by striking out ... and
-  substituting ..."). The text is part of the containing
-  block for extraction, but a citation inside Amendingtext
-  material is a citation to a provision of the amended
-  instrument, not of the instrument that prints it (see
-  T4). (Corrected on the model audit's Finding 2: the census
-  found 3,306 such spans corpus-wide, 3,175 carrying visible
+  substituting ..."). The parser has no span-level handling:
+  it flattens every inline span's text into the text of the
+  block that contains it. Inside an in-force instrument, an
+  `Amendingtext` span is therefore not separated or
+  skipped: its text is part of the containing block and is
+  scanned for references as the containing block's text, so
+  a citation in such a span is extracted as a citation of
+  the instrument that prints it. The exclusion for
+  amendment material is at instrument level only: a whole
+  instrument that is amendment material is excluded under
+  T4. (Corrected on the model audit's Finding 2: the census
+  found 3,306 such spans corpus-wide, 3,175 carrying
+  visible text; the audit's disposition records that no
+  text was ever lost, because spans flatten into block
   text.)
+- B7. Default rule for block classes not named above: the
+  generator's dispatch is on a block's first class. A block
+  whose first class is none of the classes the dispatch
+  names (the section, subdivision, heading, and skip sets,
+  and the `Actname`, `Regname`, and `Chapter` blocks) is
+  treated as running text of the current section (front
+  matter before the first section, or a continuation after
+  it). A class the census recorded but this register does
+  not name is therefore read as the current section's text,
+  never dropped for being unlisted.
 
 ## Section identity
 
@@ -193,9 +211,9 @@ paragraph style names (the `class` attribute of each `<p>`).
   print transitional and related provisions as ordinary
   sections of the host instrument itself (a "Transitional"
   section is a section of the Act, not a reprint block), so
-  their references are the host's. (census) If the census or
-  the model audit finds a distinct related-provisions block
-  type, the rule is written here before numbers publish.
+  their references are the host's. The census and the model
+  audit found no distinct related-provisions block type in
+  this source.
 - T4. Amendments not in force: an instrument whose catalogue
   title marks it as the unproclaimed or not-in-force
   sections of an amendment Act (page codes ending _unpr)
@@ -220,9 +238,9 @@ paragraph style names (the `class` attribute of each `<p>`).
   apparatus) are the editor's apparatus, not law: they record no
   subdivision, and their text is not scanned for references,
   so a section list printed inside a note is not extracted.
-  End-of-instrument notes of any other form the census finds
-  are treated the same way, and the form is written here.
-  (census)
+  End-of-instrument notes of any other form are treated the
+  same way; the census found no end-of-instrument note form
+  other than the ones named here.
 
 ## What a reference is, and what it belongs to
 

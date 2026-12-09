@@ -119,9 +119,16 @@ shard at a time.
 Faults the kernel-proved checks found. Read the extraction
 note before quoting any of these numbers: the theorems are
 exact for the extracted references, and the extraction is
-96.6 percent precise on a hand-judged sample, so each fault
-list carries roughly that rate of extraction noise, in the
-classes named below.
+96.6 percent precise on a hand-judged sample. That rate is
+the overall precision across all extracted references; it
+is not the noise rate inside these fault lists. False
+positives concentrate in the fault lists, because a
+spurious extraction is far more likely to fail to resolve
+than to hit a valid section by coincidence, so the share
+of extraction noise inside a fault list is higher than
+the overall rate and was not measured separately. The
+false-positive classes the sample did find are named
+below, with the precision measurement.
 
 - Internal references pointing nowhere: 2,150 (Acts 566,
   regulations 1,584). Most are what they appear to be:
@@ -170,11 +177,11 @@ references in the corpus) was read in context and judged by
 hand, each pair judged by the occurrence that produces it.
 112 of 116 were true positives: 96.6 percent. By stratum:
 internal 92.5 percent, external 100 percent, definition
-references 97.2 percent. The false positives are four
+references 97.2 percent. The false positives are three
 citations whose attribution wording follows the provision
 number in forms the patterns do not cover ("of the previous
-Act", "of the Schedule to the Act", and a bare continuation
-of a named Act's citation), and one definition reference
+Act", "of the Schedule to the Act", and "of the «Dental
+Disciplines Act»"), and one definition reference
 whose producing occurrence places the term's definition in
 subsection (2) of its regulation, which broadens the
 enabling Act's definition; two readers have read that
