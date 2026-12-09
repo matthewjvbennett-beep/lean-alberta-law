@@ -1,0 +1,237 @@
+{
+ "instruments": {
+  "acts": 438,
+  "regulations": 917
+ },
+ "sections": 48716,
+ "subdivisions": 291024,
+ "internalRefs": 44189,
+ "externalRefs": 14956,
+ "defRefs": 36,
+ "tableRefs": {
+  "internal": 411,
+  "external": 191,
+  "defRefs": 1,
+  "total": 603
+ },
+ "faults": {
+  "internal": 2150,
+  "external": 2373,
+  "defRefs": 0,
+  "duplicates": 81,
+  "externalBreakdown": {
+   "notInIndex": 2373
+  }
+ },
+ "excluded": [
+  {
+   "chapter": "S-16.3 2022",
+   "title": "Special Days Act",
+   "reason": "duplicate catalogue product for the same document"
+  },
+  {
+   "chapter": "186/2026",
+   "title": "Traveller Protection and Destination Development Regulation",
+   "reason": "duplicate catalogue product for the same document"
+  },
+  {
+   "chapter": "18 2019",
+   "title": "Ensuring Fiscal Sustainability Act, 2019 (Unproclaimed and Not in Force Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "20 2019",
+   "title": "Fiscal Measures and Taxation Act, 2019 (Unproclaimed and Not in Force Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "15 2020",
+   "title": "Mental Health Amendment Act, 2020 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "25 2020",
+   "title": "Red Tape Reduction Implementation Act, 2020 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "34 2020",
+   "title": "Forests (Growing Alberta's Forest Sector) Amendment Act, 2020 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "35 2020",
+   "title": "Health Statutes Amendment Act, 2020 (No. 2) (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "25 2021",
+   "title": "Red Tape Reduction Implementation Act, 2021 (No. 2) (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "15 2022",
+   "title": "Court of Justice (Sexual Assault Awareness Training) Amendment Act, 2022 (Unproclaimed)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "5 2023",
+   "title": "Red Tape Reduction Statutes Amendment Act, 2023 (Unproclaimed Section Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "7 2024",
+   "title": "Red Tape Reduction Statutes Amendment Act, 2024 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "17 2024",
+   "title": "Justice Statutes Amendment Act, 2024 (Unproclaimed Section Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "20 2024",
+   "title": "Service Alberta Statutes Amendment Act, 2024 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "8 2025",
+   "title": "Energy and Utilities Statutes Amendment Act, 2025 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "10 2025",
+   "title": "Health Statutes Amendment Act, 2025 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "12 2025",
+   "title": "Mental Health Services Protection Amendment Act, 2025 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "21 2025",
+   "title": "Health Statutes Amendment Act, 2025 (No. 2) (Not in Force Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "22 2025",
+   "title": "Justice Statutes Amendment Act, 2025 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "26 2025",
+   "title": "Utilities Statutes Amendment Act, 2025 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "3 2026",
+   "title": "Fiscal Measures Statutes Amendment Act, 2026 (Unproclaimed and Not in Force Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "4 2026",
+   "title": "Justice Statutes Amendment Act, 2026 (Not in Force Section Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "9 2026",
+   "title": "Health Statutes Amendment Act, 2026 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "10 2026",
+   "title": "Municipal Affairs and Housing Statutes Amendment Act, 2026 (Unproclaimed and Not in Force Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "12 2026",
+   "title": "Red Tape Reduction Statutes Amendment Act, 2026 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "13 2026",
+   "title": "An Act to Remove Politics and Ideology from Classrooms and Amend the Education Act, 2026 (Unproclaimed Sections Only)",
+   "reason": "unproclaimed/not-in-force sections only (amendment material, MODEL.md T4)"
+  },
+  {
+   "chapter": "546/1963",
+   "title": "Uniform System of Accounting for Natural Gas Utilities",
+   "reason": "document not fetched (HTTP error or 404 page)"
+  }
+ ],
+ "classCensus": {
+  "Title": 1359,
+  "Chapter": 422,
+  "Enacting": 355,
+  "Sidenote": 21527,
+  "Section": 70109,
+  "Clause": 149813,
+  "Subsection": 95480,
+  "Heading": 4809,
+  "MsoNormal": 9134,
+  "Subsubparagraph": 54,
+  "sidenote0": 1,
+  "section0": 5,
+  "TOCTitle": 1119,
+  "TOCContents": 41903,
+  "Citation": 29625,
+  "Subclause": 39537,
+  "TOCPartTitle": 2276,
+  "PartTitle": 2370,
+  "Sidenote2": 5580,
+  "andoror": 2151,
+  "TOCDivisionTitle": 1464,
+  "TOCHeading": 1965,
+  "DivisionTitle": 1503,
+  "Paragraph": 4238,
+  "Preamble": 55,
+  "Chapter0": 16,
+  "Citation0": 832,
+  "Subparagraph": 340,
+  "Normal": 116,
+  "BodyText": 233,
+  "MsoListParagraphCxSpFirst": 42,
+  "MsoListParagraphCxSpMiddle": 57,
+  "MsoListParagraphCxSpLast": 28,
+  "MsoBodyText": 28,
+  "MsoListParagraph": 306,
+  "SidenoteXSB": 17589,
+  "TOCContentsBold": 8,
+  "Schedule": 28,
+  "schednumhead": 29,
+  "schedname": 27,
+  "Schednumhead": 22,
+  "Subclauseandoror": 1,
+  "Assented": 1,
+  "TOCSubpartTitle": 30,
+  "SubpartTitle": 31,
+  "Clauseandoror": 2,
+  "s91": 1,
+  "91": 1,
+  "Consolidate": 915,
+  "Title0": 915,
+  "Actname": 904,
+  "SectionXSB": 1581,
+  "SectionNu": 1,
+  "Subsection1": 4642,
+  "tablesection": 1136,
+  "2": 1,
+  "Section1": 643,
+  "Regname": 22,
+  "tableclause": 60,
+  "tablesubclause": 35,
+  "Section0": 23,
+  "SectionCitation": 24,
+  "Comment": 18,
+  "Heading2": 4,
+  "tableparagraph": 7,
+  "31": 1,
+  "StyleHeadingTimesNewRoman": 1,
+  "Default": 71,
+  "Clausedef": 86,
+  "MsoHeader": 7370,
+  "Consolidate0": 1
+ },
+ "shards": 27
+}

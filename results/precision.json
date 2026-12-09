@@ -1,0 +1,24 @@
+{
+ "seed": 20261209,
+ "judged": 116,
+ "truePositives": 112,
+ "precision": 0.9655,
+ "byKind": {
+  "defref": {
+   "true": 35,
+   "n": 36,
+   "precision": 0.9722
+  },
+  "external": {
+   "true": 40,
+   "n": 40,
+   "precision": 1.0
+  },
+  "internal": {
+   "true": 37,
+   "n": 40,
+   "precision": 0.925
+  }
+ },
+ "note": "Precision of the pattern extraction on a stratified random sample of found citations, each read in context and judged by hand. Recall is not measured."
+}

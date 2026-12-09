@@ -1,0 +1,6 @@
+name = "lean-alberta-law"
+version = "0.1.0"
+defaultTargets = ["AbLaw"]
+
+[[lean_lib]]
+name = "AbLaw"

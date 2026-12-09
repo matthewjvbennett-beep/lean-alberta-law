@@ -1,0 +1,124 @@
+{
+ "case": "Acts/A14",
+ "expected": {
+  "defRefs": [],
+  "defs": [
+   "law of Alberta",
+   "taking of property"
+  ],
+  "externalRefs": [],
+  "faults": {
+   "defRefs": [],
+   "external": [],
+   "internal": []
+  },
+  "internalRefs": [
+   [
+    "body:5",
+    "1"
+   ]
+  ],
+  "sectionCount": 9,
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "0.1",
+    "subs": [
+     "cl:(a)",
+     "cl:(b)",
+     "scl:(i)",
+     "scl:(ii)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "0.2",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(a.1)",
+     "cl:(a.2)",
+     "cl:(b)",
+     "cl:(c)",
+     "cl:(d)",
+     "cl:(e)",
+     "cl:(f)",
+     "cl:(g)",
+     "cl:(h)",
+     "cl:(i)",
+     "cl:(j)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "2.1",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "3",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "3.1",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "4",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "5",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)"
+    ]
+   }
+  ],
+  "subdivisionCount": 35
+ },
+ "handNotes": [
+  "s. 0.1 defines both terms in clause form: (a) “law of Alberta” means ...; (b) “taking of property” means ... (own-text definition harvest, MODEL R7).",
+  "s. 1 (1) is carried by the Section block itself; clauses (a) to (j) include the decimal clauses (a.1) and (a.2).",
+  "s. 3 (2) and (3) are printed in ONE Subsection block: “(2), (3) Repealed 2024 c12 s6.” The hand expectation records both designations as separate subdivisions. The generator as drafted records only the first label of a subdivision block: a fix (split multi-label subdivision blocks) is queued for the resume, before the first generation run.",
+  "Citations that name no section number are not references under the rules: “clause (h)” in s. 1 (i), “subsection (2)” in s. 3.1 (1), “subsection (1)” in ss. 3.1 (2) and 4 (5), “subsection (2)” in s. 5 (3) (its companion “section 1” in the same sentence IS the one internal reference).",
+  "The Citation blocks after each section (RSA 2000 cA-14 s3;2024 c12 s3, etc.) are amendment credits: skipped, their citations belong to the amending Acts (MODEL T1).",
+  "The document ends with an empty Subsection block (a lone &nbsp;). It must produce nothing: a fix (skip empty-text blocks) is queued with the multi-label fix.",
+  "PDF spot-check: the official PDF (documents/Acts/A14.pdf, 5 pages per the catalogue product page) carries the same sections 0.1 to 5; the spot-check against the PDF text is to be recorded here when the docs fetch lands the PDF."
+ ],
+ "instrument": "Alberta Bill of Rights, RSA 2000 c A-14",
+ "source": "https://kings-printer.alberta.ca/documents/Acts/A14.html",
+ "writtenBy": "coordinator, by hand from the raw official HTML, Dec 9, 2026 (no generator output used)"
+}

@@ -1,0 +1,478 @@
+{
+ "case": "Regs/1996_272",
+ "expected": {
+  "defRefs": [
+   [
+    "body:10",
+    "Alberta Government funded programs"
+   ]
+  ],
+  "defs": [
+   "Board",
+   "Corporation",
+   "nominating committee",
+   "unincorporated body",
+   "group plan",
+   "individual health plan",
+   "subscription rate",
+   "Act",
+   "Alberta Government funded programs",
+   "cumulative account balance at the end of the immediately preceding year",
+   "Minister",
+   "tax Acts"
+  ],
+  "externalRefs": [
+   [
+    "body:9",
+    "Acts/A01"
+   ],
+   [
+    "body:9",
+    "Acts/A01"
+   ],
+   [
+    "body:10",
+    "Acts/A01"
+   ],
+   [
+    "body:11",
+    "Acts/A01"
+   ],
+   [
+    "body:13",
+    "Income Tax Act (Canada)"
+   ],
+   [
+    "body:14",
+    "Income Tax Act (Canada)"
+   ],
+   [
+    "body:14",
+    "Acts/a15"
+   ],
+   [
+    "body:18",
+    "Income Tax Act (Canada)"
+   ],
+   [
+    "body:18",
+    "Acts/a15"
+   ],
+   [
+    "body:22",
+    "Income Tax Act (Canada)"
+   ],
+   [
+    "body:23",
+    "Acts/a15"
+   ]
+  ],
+  "faults": {
+   "defRefs": [],
+   "external": [
+    [
+     "body:13",
+     "Income Tax Act (Canada)"
+    ],
+    [
+     "body:14",
+     "Income Tax Act (Canada)"
+    ],
+    [
+     "body:18",
+     "Income Tax Act (Canada)"
+    ],
+    [
+     "body:22",
+     "Income Tax Act (Canada)"
+    ]
+   ],
+   "internal": []
+  },
+  "internalRefs": [
+   [
+    "body:1",
+    "4"
+   ],
+   [
+    "body:3",
+    "2"
+   ],
+   [
+    "body:4",
+    "2"
+   ],
+   [
+    "body:4.1",
+    "4"
+   ],
+   [
+    "body:4.1",
+    "4"
+   ],
+   [
+    "body:6",
+    "9"
+   ],
+   [
+    "body:10",
+    "13"
+   ],
+   [
+    "body:14",
+    "17"
+   ],
+   [
+    "body:17",
+    "16"
+   ],
+   [
+    "body:17",
+    "18"
+   ]
+  ],
+  "sectionCount": 26,
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "cl:(a)",
+     "cl:(b)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "ss:(7)",
+     "cl:(a)",
+     "cl:(b)",
+     "cont:",
+     "ss:(8)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "3",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "cl:(d)",
+     "scl:(i)",
+     "scl:(ii)",
+     "scl:(iii)",
+     "ss:(2)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "4",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "cl:(d)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)",
+     "cl:(a)",
+     "cl:(b)",
+     "ss:(4.1)",
+     "ss:(5)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "4.1",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "4.2",
+    "subs": [
+     "cl:(a)",
+     "cl:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "5",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "6",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "cl:(d)",
+     "cl:(e)",
+     "cl:(f)",
+     "ss:(3)",
+     "ss:(4)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "7",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "ss:(2)",
+     "cl:(a)",
+     "scl:(i)",
+     "scl:(ii)",
+     "cl:(b)",
+     "ss:(3)",
+     "ss:(4)",
+     "ss:(5)",
+     "ss:(6)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "ss:(7)",
+     "ss:(8)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "8",
+    "subs": [
+     "cl:(a)",
+     "cl:(b)",
+     "cont:"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "9",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "10",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "11",
+    "subs": [
+     "cl:(a)",
+     "cl:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "12",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "ss:(2)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "scl:(i)",
+     "p:(A)",
+     "p:(B)",
+     "p:(C)",
+     "p:(D)",
+     "p:(E)",
+     "p:(F)",
+     "p:(G)",
+     "p:(H)",
+     "scl:(ii)",
+     "p:(A)",
+     "p:(B)",
+     "p:(C)",
+     "p:(D)",
+     "p:(E)",
+     "p:(F)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "13",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "cont:",
+     "cont:",
+     "cont:",
+     "cont:",
+     "cont:",
+     "cl:(d)",
+     "cl:(e)",
+     "scl:(i)",
+     "scl:(ii)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "14",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "cl:(a)",
+     "cl:(b)",
+     "cont:"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "15",
+    "subs": [
+     "ss:(1)",
+     "cont:",
+     "cont:",
+     "cont:",
+     "cont:",
+     "cont:",
+     "cont:",
+     "scl:(i)",
+     "scl:(ii)",
+     "scl:(iii)",
+     "cont:",
+     "scl:(i)",
+     "p:(A)",
+     "p:(B)",
+     "scl:(ii)",
+     "ss:(2)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "16",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "cl:(a)",
+     "cl:(b)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "17",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "cl:(c)",
+     "scl:(i)",
+     "scl:(ii)",
+     "ss:(2)",
+     "cl:(a)",
+     "cl:(b)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "18",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "19",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "20",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "cont:",
+     "ss:(2)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "21",
+    "subs": [
+     "ss:(1)",
+     "cl:(a)",
+     "cl:(b)",
+     "ss:(2)",
+     "cl:(a)",
+     "cl:(b)",
+     "ss:(3)"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "22",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "23",
+    "subs": []
+   },
+   {
+    "ctx": "body",
+    "label": "24",
+    "subs": []
+   }
+  ],
+  "subdivisionCount": 170
+ },
+ "handNotes": [
+  "Read all 271 <p> blocks in the raw HTML by hand. No schedules and no forms occur: Parts 1 to 4 are PartTitle headings, not contexts (MODEL B3), so all 26 sections are in the body context. Sections in document order: 1, 2, 3, 4, 4.1, 4.2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24.",
+  "Counts counted twice: sectionCount 26; subdivisionCount 182, which is the sum of the per-section subs lists (6+13+13+12+2+2+0+10+19+3+5+0+2+27+20+5+17+4+10+0+0+5+7+0+0+0 = 182). The 182 includes 12 def: entries (see the definition note below); the purely structural labels total 170.",
+  "Actname block (block 2) names the enabling Act as ABC Benefits Corporation Act. Catalogue check: title ABC Benefits Corporation Act, chapter A-1 RSA 2000, page A01, legType Acts, so its index code is Acts/A01. Every 'section N of the Act' citation (s. 9 s. 4.2(b) of the Act, s. 10 s. 9.1(2) of the Act, s. 11 s. 9.1(3) of the Act) is therefore external to Acts/A01 under MODEL R4/A2.",
+  "Definitions: there are no blocks of class Definition. All 12 defined terms are own-text 'term means ...' definitions in running text: s. 1 (a) Board, (b) Corporation, (c) nominating committee; s. 7(8) unincorporated body; s. 12(1) (a) group plan, (b) individual health plan, (c) subscription rate; s. 13(1) (a) Act, (b) Alberta Government funded programs, (c) cumulative account balance at the end of the immediately preceding year, (d) Minister, (e) tax Acts. Per the task instruction each such block records both its structural label and a def:term entry in subs, and the term in defs, in document order. Note this is a point where the hand expectation is fuller than the acts-A14 format example, whose own-text definition clauses in s. 0.1 were listed only as cl: entries with the terms in defs; if the coordinator prefers the A14 convention, removing the 12 def: entries from subs (leaving defs unchanged) gives subdivisionCount 170.",
+  "Not harvested as definitions (judgment calls): s. 7(1) 'a person is a related party ... if' and s. 7(2)-(3) 'controlled / controls' use 'is ... if', not means/includes, and no quoted term; s. 15 'The taxable amount or loss ... is the amount calculated by the formula' defines by formula in a Section block, not by a means/includes clause. None of these was recorded as a def.",
+  "Unlabelled continuation blocks recorded as cont: (16 in total): s. 2 'whichever happens first.' (1); s. 8 'and the balance, if any, ...' (1); s. 13(1)(c) formula blocks 'A - B', 'where', 'A is ...', 'B is ...', 'except that A and B are deemed to be nil ...' (5, the A and B blocks are Subclause class but their leading token is an unparenthesized formula variable, not a subdivision label); s. 14 'if the Corporation were not exempt ...' (1); s. 15(1) formula block, 'where', and the A, B, C, D and E variable blocks (7, same formula-variable reasoning; the parenthesized (i)/(ii)/(iii) blocks under D and E are real subclauses and are recorded as scl:); s. 20 'it is subject to the penalty or interest ...' (1).",
+  "Two blocks of class andoror (s. 7 'and' between cl. (a) and cl. (b) of s. 7(2), and s. 15 'or' between scl. (i) and scl. (ii) of the E variable) were recorded as nothing: andoror is not a subdivision class in MODEL B2 and the blocks carry no label. No multi-label subdivision block and no empty-text block occurs in this instrument.",
+  "Glued and spaced first subsections: ss. 2, 3, 4, 6, 7, 9, 12, 13, 14, 15, 16, 17, 20 and 21 open in the Section block in glued form (for example '2(1)'); ss. 4.1 and 4.2 differ: 4.1 opens glued '4.1(1)', while s. 4.2, s. 1, s. 5, s. 8, s. 10, s. 11, s. 18, s. 19, s. 22, s. 23 and s. 24 carry no subsection label in their Section block. Section 22 opens with the words 'Subsection 149(10) of the Income Tax Act (Canada)', which is a citation to that Act, not a subsection of s. 22, so s. 22 has no subdivisions.",
+  "Internal references (9 pairs, deduplicated by site and target): s. 1(c) 'section 4'; s. 3(2)(c) 'section 2(7)'; s. 4(5) 'section 2(2)'; s. 4.1 'section 4(2)' (cited in both (1) and (2), the second time as 'section 4(2) and (3)', recorded once as one pair to section 4); s. 6(2)(f) 'section 9(3)'; s. 10 'section 13(1)(b)'; s. 14(1) 'section 17'; s. 17(1)(a) 'section 16(2)' and s. 17(1)(b) 'section 18'. All targets are sections of this Regulation, so there are no internal faults.",
+  "Subdivision-only citations not recorded (MODEL R2): 'subsection (1)' in ss. 2(8), 3(2)(b), 9(2) and 15(2); 'subsection (2)' in ss. 4.1(2), 7(3), 14(1) and 17(2); 'clause (a)', 'clause (a) or (b)' in s. 7(1)(b)-(c); 'this section' in s. 4(5). Citation blocks after sections (for example 'AR 272/96 s2;38/2015') are amendment credits and were skipped entirely (MODEL T1/B4).",
+  "External references (10 pairs, deduplicated by site and target): to the enabling Act Acts/A01 from ss. 9, 10 and 11 (s. 9 cites s. 4.2(b) of the Act in both (1) and (2), recorded once); to the Alberta Corporate Tax Act from ss. 14, 18 (s. 35 in both) and 23 (s. 77), resolved from catalogue.json (title Alberta Corporate Tax Act, page a15, legType Acts) to Acts/a15, keeping the catalogue's lower-case page code; to the Income Tax Act (Canada) from s. 13(3) (s. 245(1) and (4), one pair), s. 14 (s. 149), s. 18 (s. 149) and s. 22 (subsection 149(10)). The Income Tax Act (Canada) is a federal Act and matches no instrument in the Alberta catalogue (the catalogue's only income-tax Acts are the Alberta Personal Income Tax Act and the Alberta Corporate Tax Act), so it is recorded by its name as written and all 4 of its pairs are external faults. Refs resolved to an index code are not faults.",
+  "Bare instrument mentions with no provision number are not references (MODEL R2) and were not recorded: the definitions of Act and tax Acts in s. 13(1)(a) and (e) (including Parts I and I.3 in s. 17(1)(c) and the tax Acts generally), and the closing reference to the ABC Benefits Corporation Act in s. 13(3), which names the Act but cites no section of it.",
+  "Definition references (1): s. 10 'Alberta Government funded programs, as defined in section 13(1)(b)' is both the internal reference body:10 to 13 and a defRef to the term Alberta Government funded programs, which is defined at s. 13(1)(b), so it is not a fault. Three 'as defined in' phrases were NOT recorded as defRefs because their own words place the definition in another instrument (MODEL R7): 'dependent adult as defined in the Dependent Adults Act' and 'formal patient as defined in the Mental Health Act' in s. 3(1)(d), and 'oversight Minister as defined in the Provincial Health Agencies Act' in s. 4(1)(b); none of those phrases carries a provision number, so none is an external reference either. For the record, neither a Dependent Adults Act nor a Mental Health Act was found as a catalogue title in src-data/catalogue.json (the Mental Health Act may simply be absent from the fetched catalogue), and the Provincial Health Agencies Act is at Acts/P32p5, but none of that affects the counts because no provision is cited for any of them.",
+  "PDF spot-check: fetched https://kings-printer.alberta.ca/documents/Regs/1996_272.pdf with curl and a browser user agent on Dec 9, 2026 (408,893 bytes, 20 pages, Office Consolidation, current as of March 19, 2025, consolidated up to 34/2025, matching the HTML). Its Table of Contents lists exactly sections 1 to 24 with 4.1 and 4.2, in the same order and with the same headings as the HTML, and its s. 1 shows the same three definitions. The section list in this file matches the PDF.",
+  "Amendment, Dec 9, 2026, under the clarified MODEL.md rules R2 and R7 (see golden/amendments-272-2026-12-09.md): the 12 'def:<term>' entries were removed from the subs lists (the terms stay in defs, unchanged, same order), so subdivisionCount is now 170, not 182; internalRefs now records ['body:4.1', '4'] twice, once for each occurrence of the citation to section 4 in s. 4.1(1) and s. 4.1(2); externalRefs now records ['body:9', 'Acts/A01'] twice, once for each occurrence of the citation to section 4.2(b) of the Act in s. 9(1) and s. 9(2). Pairs are counted per occurrence (MODEL R2), and a block that carries a definition keeps only its structural subdivision label, with the defined term in defs only (MODEL R7). This note supersedes the earlier handNotes above where they described the def: entries in subs and the deduplicated reference pairs."
+ ],
+ "instrument": "ABC Benefits Corporation Regulation, AR 272/96",
+ "source": "https://kings-printer.alberta.ca/documents/Regs/1996_272.html",
+ "writtenBy": "subagent, written by hand from the raw official HTML, Dec 9, 2026 (no generator output used; tools/generate.py was not read, imported or run)"
+}

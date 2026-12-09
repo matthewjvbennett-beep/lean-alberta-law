@@ -1,0 +1,416 @@
+# Modeling assumptions register: Lean Alberta Law
+
+DRAFT, Dec 9, 2026, written from the coordinator's reading of
+the raw source before the first generation run. Rules marked
+(census) are to be confirmed against the corpus-wide block-class
+census the generator records in results/counts.json; any rule
+the census contradicts is corrected here before numbers are
+published, and the correction is recorded in VERIFICATION.md.
+
+Adopted under the verification standard in CHARTER.md. Every
+assumption the generator (`tools/generate.py`) makes about the
+Alberta King's Printer source is declared here. Each assumption
+is either tested by the golden corpus (`golden/`,
+`tools/check-golden.py`), covered by the model audit, or named
+as open in the README limits. The hard gate: this repo is not
+complete while a declared assumption is untested, a golden case
+fails, or a model-audit finding is open.
+
+## What the source is
+
+- A1. The official source is the Alberta King's Printer Laws
+  Online catalogue (kings-printer.alberta.ca). A product is in
+  scope when its catalogue status is "Office Consolidation"
+  or "Current" and it carries a chapter or regulation
+  designation. "Current" is the King's Printer's status for
+  an instrument served as the current text of the law that
+  has not been issued as an office consolidation product;
+  the documents are served at the same /documents/ URLs and
+  parse with the same block classes. (Scope corrected on the
+  model audit's Finding 1.1, Dec 9, 2026: the "Current" class
+  is current Alberta law, including the Age of Majority Act
+  and the City of Lloydminster Act.) The
+  document itself is served as HTML (and PDF) at
+  /documents/{Acts|Regs}/{page}.html, where {page} is the
+  product's document code (A14 for RSA 2000 c A-14, a01p4 for
+  SA 2024 c A-1.4, 1996_272 for AR 272/96). The instrument's
+  index identity ("chapter" in the Lean data) is that page
+  code with its leg type, for example "Acts/A14". Two
+  in-scope products' catalogue pages carry no document link
+  at all, although the consolidation itself is served at the
+  usual URL: the Special Days Act, SA 2022 c S-16.3 (Acts/
+  S16P3), and the Traveller Protection and Destination
+  Development Regulation, AR 186/2026 (Regs/2026_186). Their
+  document codes are recorded as overrides in
+  `tools/fetch.py`, verified live against the documents
+  served at those URLs on Dec 9, 2026. Newer duplicate
+  listings of a chapter whose product page carries no link
+  do not exclude the chapter: the in-scope set is the set of
+  distinct documents served, one per (leg type, page code).
+- A2. A regulation document's `Actname` block names its
+  enabling Act. The generator takes the enabling Act from that
+  block, and from nowhere else. In the older regulation series
+  the enabling-Act block is classed `Regname`; it is the same
+  block for the same purpose (model audit, Finding C).
+- A3. Alberta publishes its law in English only. There is no
+  French consolidation to model, no divergence check, and the
+  README says so plainly.
+
+## What a block is
+
+The HTML is Microsoft Word export. Structure lives in the
+paragraph style names (the `class` attribute of each `<p>`).
+
+- B1. A block whose class is `Section` (or `Section1`, the
+  Rules of Court variant) opens a new section. A block whose
+  class is `SectionXSB` opens a new section on the same terms:
+  the XSB export variant is used for whole documents in the
+  older regulation series (model audit, Finding C1). The
+  single `SectionNu` block in the corpus is likewise a
+  section. Its leading
+  label (for example "12.", "12.1", "0.1") is the section's
+  designation. A section block whose text opens with a
+  parenthesized number ("1 (1) In this Act, ...", or the
+  glued form "1(1) It is hereby ...", both common in this
+  corpus) also carries that first subsection. A `Section` block with no label is a
+  continuation of the current section and is counted as one
+  "cont:" subdivision of it; before the first labelled
+  section it is front matter (a preamble printed in Section
+  style, as in the Municipal Government Act).
+- B2. Classes `Subsection`, `Paragraph`, `Subparagraph`,
+  `Clause`, `Clausedef`, `Subclause`, `Subsubparagraph` (and
+  the `1`-suffixed Rules of Court variants) are subdivisions
+  of the current section, labelled by their leading
+  parenthesized token. (The deepest class the source prints
+  is `Subsubparagraph`, not `Subsubclause`; its subdivisions
+  are recorded with the sscl kind. Model audit, Finding C.) Labels are recorded as printed: decimal subsection
+  labels ("(4.1)") and uppercase paragraph and subparagraph
+  labels ("(A)", "(I)") are labels. A subdivision block whose
+  label list carries several designations in one paragraph
+  ("(2), (3) Repealed ...") records each designation as its
+  own subdivision (golden case acts-A14, s. 3). The split
+  applies only when every token in the leading
+  comma-separated run is a valid label for the block's kind
+  and the text after the run does not continue a sentence in
+  lowercase, so a single-label block whose text opens with a
+  list is not split. A subdivision block with no leading
+  label is a continuation of the previous subdivision, split
+  off by the Word export, and records one "cont:"
+  subdivision. Blocks with no visible text produce nothing.
+  `Definition` blocks are definitions (def).
+- B3. A block in any heading class (`PartTitle`,
+  `DivisionTitle`, `SubpartTitle`, `Heading`, `schednumhead`,
+  `Schednumhead`, and kin) whose text starts with SCHEDULE
+  opens a schedule context, named sch1, sch2, ... in order of
+  appearance; a `schedname` block immediately following names
+  the schedule and is furniture. A schedule heading with no
+  designation ("Schedule") opens a schedule context the same
+  way. A heading whose text starts with FORM and a form
+  number opens a form context (form1, form2, ...). Section
+  numbering restarts inside a schedule and inside a form: a
+  section's identity is its context (body, schN, formN) plus
+  its label. Parts and Divisions do not restart numbering in
+  Alberta law, so they are headings, not contexts. (Heading
+  classes corrected on the model audit's Finding C2.)
+- B4. Blocks classed `Citation` (and its variant `Citation0`)
+  are amendment credits (the history of the section: "RSA
+  2000 cA-14 s3;2024 c12 s3"); a block whose text is an
+  amendment credit is furniture whatever class the export
+  gave it (model audit, Finding C4). `Sidenote` blocks are
+  marginal notes. TOC classes are the table of contents.
+  `Title`, `Title0`, `Chapter`, `Chapter0`, `Regtitle`,
+  `Regnumber`, `Consolidate`, `Enacting`, `SectionNumber`,
+  `schedname` and `TOCContentsBold` blocks are the document's
+  furniture, as are `andoror` blocks (a lone "and" or "or"
+  printed between clauses).
+  Blocks whose text opens with an editorial note marker
+  ("(NOTE: ...)", italic in the source) are the King's
+  Printer's apparatus, not law (see T6). None of these
+  carries law structure; all are skipped. A subdivision or
+  unlabelled section block before the first labelled section
+  is front matter, not a section.
+- B5. Text inside `<table>` elements carries no section
+  structure, so it never creates sections or subdivisions.
+  References inside table text are a class of their own
+  (table references), extracted with the same patterns, sited
+  at the containing section, counted in results/counts.json
+  and listed in results/table-refs.csv; they never enter the
+  main reference classes and never enter the Lean data.
+- B6. Spans classed `Amendingtext` inside blocks carry the
+  operative words of an amendment to another instrument
+  ("Section 1 is amended", "by striking out ... and
+  substituting ..."). The text is part of the containing
+  block for extraction, but a citation inside Amendingtext
+  material is a citation to a provision of the amended
+  instrument, not of the instrument that prints it (see
+  T4). (Corrected on the model audit's Finding 2: the census
+  found 3,306 such spans corpus-wide, 3,175 carrying visible
+  text.)
+
+## Section identity
+
+- I1. A section's identity is the pair (context, label):
+  its body, schedule or form context plus its designation.
+  Numbering restarts inside each schedule and form, so the
+  label alone never identifies a section. Internal references
+  are checked against the identities in the context they
+  name (R3), in Lean as in the generator.
+- I2. A combined or ranged label on one block ("69-76",
+  "8 and 9") is split into the individual designations it
+  covers before any count. The block's text and subdivisions
+  stay with the first designation; each further designation
+  is a label-only section. A label whose parts have
+  different dotted prefixes ("3-1.1") is a single designation
+  in a hyphenated numbering scheme, not a range, and is not
+  split. A range whose endpoints cross a dotted prefix
+  boundary cannot be enumerated arithmetically; it stays one
+  section with its label canonicalized to the hyphen
+  spelling.
+
+## Block attribution: whose references a block's are
+
+- T1. Amendment credits (`Citation` blocks): the citations in
+  them belong to the amending instruments and to the
+  instrument's history, not to the law the block sits in.
+  They are excluded (B4).
+- T2. A schedule that reprints another instrument (an
+  agreement or a code enacted as a schedule): the reprinted
+  text's references belong to the reprinted instrument. In
+  this corpus they are sited in the schedule's context,
+  internal references are checked only within that context,
+  and external citations are recorded as the reprinted
+  instrument's citations from that site. The corpus does not
+  split a host instrument into two instruments. A citation
+  in a reprinted schedule that names another schedule of
+  the same instrument ("the Related Plan", "the Principal
+  Plan") targets the schedule it names, as R3's
+  named-schedule citations do; the extraction records such
+  citations in the citing context, so they appear in the
+  fault list, where they are identifiable (model audit,
+  Finding 3.3; the limitation is named in the README).
+- T3. Related-provisions material: Alberta consolidations
+  print transitional and related provisions as ordinary
+  sections of the host instrument itself (a "Transitional"
+  section is a section of the Act, not a reprint block), so
+  their references are the host's. (census) If the census or
+  the model audit finds a distinct related-provisions block
+  type, the rule is written here before numbers publish.
+- T4. Amendments not in force: an instrument whose catalogue
+  title marks it as the unproclaimed or not-in-force
+  sections of an amendment Act (page codes ending _unpr)
+  is amendment material: its operative citations ("Section
+  N is amended", substituted text) are citations to
+  provisions of the amended instruments named in its own
+  headings and Amendingtext spans, not internal references
+  of the amendment Act. Such instruments are excluded from
+  the corpus and counted in the exclusions, because the
+  amended instruments' in-force consolidations are already
+  in the corpus. An Act enacted inside an amendment Act is
+  likewise a separate instrument for identity purposes.
+  (Corrected on the model audit's Finding 3.1.)
+- T5. Form templates inside schedules: their text belongs to
+  the host instrument's schedule and is sited by its form
+  context. Drafting instructions inside a form are not
+  citations (R2).
+- T6. Historical notes: in this source the amendment history
+  is the `Citation` credit (T1). Editorial note blocks
+  (a block whose text opens "(NOTE: ...)" or "(Note: ...)",
+  the King's Printer's proclamation and coming-into-force
+  apparatus) are the editor's apparatus, not law: they record no
+  subdivision, and their text is not scanned for references,
+  so a section list printed inside a note is not extracted.
+  End-of-instrument notes of any other form the census finds
+  are treated the same way, and the form is written here.
+  (census)
+
+## What a reference is, and what it belongs to
+
+- R1. A reference belongs to the section whose text contains
+  it. Front-matter text before the first section belongs to
+  a synthetic "frontmatter" context.
+- R2. References are extracted from visible text only, by the
+  patterns in `tools/generate.py`. Italic spans are wrapped
+  in « » markers before stripping, so a citation that names
+  an instrument in italics ("section 12 of the *Municipal
+  Government Act*") is distinguishable from plain text. A
+  name the export split into two italic spans («Sustainable»
+  «Fiscal Planning and Reporting Act») is one name. A
+  reference carries a provision number: a bare mention of an
+  instrument by name, with no section or subsection number,
+  is not a reference and is not recorded. A citation that
+  names only a subdivision of the citing section ("subsection
+  (2)", "clause (h)") carries no section number and is not
+  recorded: it cannot dangle at section level (golden case
+  acts-A14). A designation list ("sections 18, 25(2), 31(1)
+  and (5), 40, ...") records one pair per designation per
+  mention: subsection pins are dropped, and a bare pin group
+  after a separator ("and (5)") is a continuation of the
+  preceding designation and records nothing itself. Pairs are
+  counted per occurrence: the same citation printed twice
+  records two pairs. The word "section" in a land description
+  is a land-survey unit, not a provision: an unattributed
+  citation in a unit of text that is a township and meridian
+  description (the unit's text contains both "township" and
+  "meridian") is not a reference. Such passages are schedules
+  of lands in, for example, the Non-permit Areas Regulation
+  and the Fire Control Zone Regulation (model audit,
+  Finding F). A designation list printed in a unit whose own
+  opening names an instrument in « » markers, and which
+  carries no other attribution, is a list of that
+  instrument's provisions: the pairs are external references
+  to that instrument (model audit, Finding 4). A designation
+  list that closes with "and Schedule N to the «name»" is
+  likewise that instrument's list: the closing words
+  attribute the whole list.
+- R3. A bare citation ("section 12", "subsection 5 (2)") is
+  an internal reference to the same instrument, in the same
+  context (body or the same schedule or form). A citation
+  that names a schedule ("section 5 of Schedule 2") targets
+  that schedule's context. A citation "of the Schedule",
+  with no designator, targets the schedule context when the
+  instrument has exactly one schedule (golden case
+  acts-L21P5, body ss. 4 and 10 citing the Schedule's
+  sections 2, 8, 4, 5, 6 and 9). A citation to a schedule, part or
+  form as a whole, with no section number, is not extracted.
+  Clause-form citations that carry their section number
+  directly ("clause 5 (1) (b)") are internal references to
+  that section. A citation of the form "section N of the
+  former «X»" names the former instrument: its target is
+  recorded as "former X" and is never resolved to the
+  current instrument of that name. The unmarked forms "of
+  the former Act" and "of the former Regulation" are
+  external references recorded as written, including when
+  the attribution is nested ("sections 25 and 26 in
+  section 8(1) of the former Regulation"). The short form
+  "of the Code" cites the code named earlier in the same
+  unit in « » markers, or is recorded as written when no
+  code is named there. A "(Canada)" qualifier
+  printed directly after a marked name is part of the
+  recorded name ("Income Tax Act (Canada)"). A citation
+  "section N of this Act" is an internal reference to the
+  body context, wherever it is printed, including inside a
+  schedule or form (model audit, Finding 4). In an
+  instrument that applies the federal Income Tax Act (the
+  Alberta Corporate Tax Act and the Alberta Personal Income
+  Tax Act are the corpus's instances), a citation "of the
+  federal Act" is an external reference to the Income Tax
+  Act (Canada); in any other instrument the target is
+  recorded as written, "the federal Act". An anaphoric
+  citation ("section 195(3) of that Act") takes as its
+  antecedent the nearest preceding «name» in the same unit
+  of text, with any "former" qualifier it carries, and is
+  resolved like a marked citation to that name; with no
+  antecedent in the unit, a regulation cites its enabling
+  Act (R4) and a statute records the target as written.
+- R4. In a regulation, "section N of the Act" with no name
+  cites the enabling Act named in the document's `Actname`
+  block (assumption A2). In a statute, the same words cite
+  the statute itself and are internal. The attribution
+  holds when an appositive intervenes ("sections 1 to 35,
+  or any one or more of those provisions, of the Act").
+- R5. A citation that names an instrument resolves to the
+  Alberta index by name: exact normalized match first, then
+  a stopword-free token-set match, with colliding token keys
+  dropped. Both statutes and regulations are registered as
+  citation targets, regulations also under their number
+  aliases (R6).
+- R6. A citation of a regulation by number ("section 5 of
+  Alberta Regulation 272/96", "AR 272/96") resolves against
+  the index by that number (the catalogue's chapter field,
+  "272/1996", gives the alias "272/96"). A number citation
+  whose number is not in the index is recorded as an
+  external reference to the name as written.
+- R7. A definition reference ("the definition of "owner"")
+  is checked against the terms defined in the same
+  instrument only (local scope). The form "TERM, as defined
+  in section ...", where TERM is a term defined in the same
+  instrument, is also a definition reference. Defined terms
+  are harvested from `Definition` blocks and from
+  definitions printed in the instrument's own running text:
+  a quoted term whose statement continues, within the same
+  clause, to "means" or "includes" (a short qualifier may
+  intervene: ""head office", in respect of an insurer, means
+  ..."; a second quoted term joined by "and" or "or" shares
+  the verb: ""shareholder" and "incorporator" include
+  ..."), to "has the meaning set out in ...", or to "does
+  not include", is a definition wherever it sits, in a
+  Section or a subdivision block (golden case acts-A14,
+  s. 0.1; a section's own opening text, "2(1) For the
+  purposes of this Act, "adjuster" means ...", is harvested
+  the same way). The harvested term is the quoted text with
+  the italic markers removed. A harvested term is recorded
+  in the instrument's defined terms only; the block that
+  carries it keeps its structural subdivision label. Two
+  forms are not definitions of this instrument: a mention
+  ("a reference to "this Act" includes ...") and a
+  definition stated for another instrument's purposes ("For
+  the purposes of the «Other Act», "warranty provider"
+  means ..."). A definition reference whose own words place
+  the definition in another instrument is not a local
+  definition reference and is not recorded as one. The
+  words that place it elsewhere include a definition a
+  council may make by bylaw, a definition struck out by an
+  amendment provision (its home is the amended instrument),
+  a power to supply definitions for terms stated to be not
+  defined, and a definition placed in "that Act". In an
+  instrument that applies the federal Income Tax Act (R3),
+  a definition reference to a term the instrument does not
+  define, placed in a numbered provision with no local
+  marker, is read as the federal Act's provision.
+- R8. Labels are compared as exact strings after whitespace
+  normalization. "12.1" and "12.10" are different sections;
+  no numeric comparison is done.
+- R9. Citation ranges ("sections 5 to 9") are expanded to
+  each designation in the range, as with combined labels
+  (I2). The expansion runs over the instrument's own section
+  sequence in the citing context, in document order, so a
+  range whose span contains a decimal designation includes
+  it ("sections 599 to 609" includes 604.1, and "sections 1
+  to 15.1" runs 1 to 15 and 15.1). Only designations whose
+  numeric value lies between the endpoints' values are
+  taken from the sequence: where a document's order is not
+  monotonic (an interleaved reprint block, as in the two
+  Municipal Government Act companion regulations whose body
+  sequence runs 4, 648, 648.001, ..., 648.2, 5, ...),
+  "sections 4 to 8" means the sections numbered 4 to 8.
+  When an endpoint is not
+  in the sequence, the range is expanded arithmetically
+  when both endpoints share a shape; when neither applies,
+  the two endpoints are recorded. A designation inside a
+  range's span that the consolidation does not contain is
+  not recorded.
+
+## What is excluded, and why
+
+- E1. Catalogue products that are not office consolidations
+  of statutes or regulations (kits, manuals, subscriptions,
+  gazette products, annual volumes) are out of scope by the
+  A1 rule; the catalogue fetch records every product and its
+  status, so the excluded set is auditable.
+- E2. Duplicate catalogue products for the same document
+  (the same Act listed under two ISBNs) are counted once;
+  the duplicates are recorded in the fetch manifest and in
+  results/counts.json.
+- E3. Table text never enters the main reference classes or
+  the Lean data (B5).
+- E4. Amendment credits (B4/T1): provenance, not law
+  structure.
+- E5. Documents the catalogue lists but the document server
+  does not serve (an HTTP error or the server's 404 page)
+  are named in results/counts.json with the reason, if any
+  occur.
+
+## Test status
+
+- Golden corpus: `golden/`, checked by
+  `tools/check-golden.py` on every generator change. One
+  case written (acts-A14); the remaining cases are listed in
+  golden/README.md and are written before the generation
+  step runs.
+- Model audit: not yet run (it reads the generator's output
+  against the raw source; it runs after the first generation,
+  before any headline number is published).
+- Precision of the extraction patterns (R2): to be measured
+  on a hand-judged stratified sample of the final generator,
+  reported in results/precision.json. Recall is not measured
+  and is not claimed.

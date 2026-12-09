@@ -1,0 +1,38 @@
+Lean Alberta Law: verification build, Dec 9, 2026 (close-out run).
+Library: lake build AbLaw, Build completed successfully (5 jobs).
+Shards: each Gen/*.lean checked with `lake env lean`, exit 0.
+The run was restarted once after a virtual machine restart
+killed the first attempt at shard 9; the library's compiled
+artifacts survived in .lake and the restarted run rechecked
+every shard from the first one. The PASS lines below are
+that single sequential run, one per shard, 27 of 27, with
+no FAIL line. No sorry, no native_decide, no Mathlib
+anywhere in AbLaw/ or Gen/.
+PASS library (lake build AbLaw)
+PASS Gen/acts-01.lean
+PASS Gen/acts-02.lean
+PASS Gen/acts-03.lean
+PASS Gen/acts-04.lean
+PASS Gen/acts-05.lean
+PASS Gen/acts-06.lean
+PASS Gen/acts-07.lean
+PASS Gen/acts-08.lean
+PASS Gen/acts-09.lean
+PASS Gen/acts-10.lean
+PASS Gen/acts-11.lean
+PASS Gen/acts-12.lean
+PASS Gen/acts-13.lean
+PASS Gen/acts-14.lean
+PASS Gen/regulations-01.lean
+PASS Gen/regulations-02.lean
+PASS Gen/regulations-03.lean
+PASS Gen/regulations-04.lean
+PASS Gen/regulations-05.lean
+PASS Gen/regulations-06.lean
+PASS Gen/regulations-07.lean
+PASS Gen/regulations-08.lean
+PASS Gen/regulations-09.lean
+PASS Gen/regulations-10.lean
+PASS Gen/regulations-11.lean
+PASS Gen/regulations-12.lean
+PASS Gen/regulations-13.lean

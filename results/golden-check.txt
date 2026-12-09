@@ -1,0 +1,5 @@
+PASS acts-A14.json (Acts/A14): 9 sections, 35 subdivisions, 1 internal, 0 external, 0 definition references
+PASS acts-L21P5.json (Acts/L21P5): 21 sections, 80 subdivisions, 19 internal, 12 external, 0 definition references
+PASS acts-i03.json (Acts/i03): 902 sections, 4773 subdivisions, 1101 internal, 38 external, 0 definition references
+PASS regs-1996_272.json (Regs/1996_272): 26 sections, 170 subdivisions, 10 internal, 11 external, 1 definition references
+golden: 4/4 cases pass
