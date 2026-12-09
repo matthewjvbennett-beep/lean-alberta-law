@@ -115,7 +115,45 @@ independent verifier and a judge in fresh context:
 
 ## Unit record
 
-To be completed at close-out. Full record in VERIFICATION.md.
+Completed Dec 9, 2026. Full record in VERIFICATION.md,
+including the independent verifier's per-check rulings and
+the judge's per-unit verdict (overall: COMPLETE).
+
+- Unit 1 (coverage): PASS. 1,355 instruments (438 Acts,
+  917 regulations) from 1,380 fetched documents; 27
+  exclusions named with reasons in results/counts.json.
+  Scope note: the catalogue status class "Current" is in
+  scope under MODEL.md A1 as corrected by the model audit
+  (Finding 1.1); the scope wording above predates that
+  correction, and A1 as corrected is the operative rule.
+- Unit 2 (reference proofs): PASS. Three kernel-proved
+  theorems per instrument (4,065 in total) by decide;
+  duplicates labelled an executable check wherever the
+  count appears; extraction labelled measured, at 96.6
+  percent precision.
+- Unit 3 (results): PASS. Full fault lists, counts, and
+  the precision measurement in results/.
+- Unit 4 (build): PASS. Library and 27 of 27 shards,
+  results/build-log.txt; no sorry, no native_decide.
+- Unit 5 (branding): PASS. assets/flag.svg, banner.svg,
+  banner.png (1280 by 640), favicon.svg.
+- Unit 6 (README): PASS. Real generated counts, method,
+  results with breakdowns, sources and licence, limits.
+- Unit 7 (push): PASS. Public repo
+  richardsondx/lean-alberta-law; remote HEAD equals local
+  HEAD at the close-out commit (see VERIFICATION.md).
+- Unit 8 (hard gate): PASS. Golden corpus 4 of 4; every
+  model-audit finding closed (MODEL-AUDIT-DISPOSITIONS.md);
+  the two assumptions not golden-tested (T2 reprints, T4
+  not-in-force material) are audit-covered and named in
+  the README limits.
+- Unit 9 (federal lessons): PASS. Block attribution
+  (T1-T6), combined labels split before any count (I2),
+  table references classed separately from the start
+  (B5), section identity as context plus label (I1), each
+  ruled on in MODEL.md, the model audit, and the
+  verifier's check 8. No count or fault list in the repo
+  is labelled provisional.
 
 - Pause record (Dec 9, 2026, 02:00 EST): on Richardson's
   order, all heavy compute in this run (generation, shard

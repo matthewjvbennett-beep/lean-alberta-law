@@ -257,3 +257,102 @@ numbers below are its measured output.
   own class (B5), and section identity as (context,
   label) (I1) are each ruled on in check 8 above, in
   MODEL.md, and by the model audit.
+
+## Judge's verdict (Dec 9, 2026)
+
+Ruled in a fresh context by the judge, who is not the
+generator author, not the model auditor, not a precision
+judge, and not the verifier. The judge read CHARTER.md and
+the verifier's report above, and spot-checked the tree
+directly; the checks below are the judge's own where a
+cheap direct check exists.
+
+- Unit 1 (coverage, context in section identity, named
+  exclusions): PASS. `results/counts.json` gives 1,355
+  instruments (438 Acts, 917 regulations) and names all 27
+  exclusions with reasons (2 duplicate products, 24 T4
+  `_unpr` instruments, 1 unfetched document, AR 546/1963);
+  section identity is (context, label) throughout the data
+  and MODEL.md I1.
+- Unit 2 (reference checks proved per instrument, exact
+  fault lists, kernel proofs and executable checks never
+  blurred, untagged extraction labelled and measured):
+  PASS. The shards hold 4,065 theorems, exactly 3 per
+  instrument for 1,355 instruments, proved by `decide`;
+  duplicates are labelled an executable check in the
+  README wherever the count 81 appears; the README and
+  results state the extraction is measured, not proved,
+  at 96.6 percent precision.
+- Unit 3 (results complete): PASS. `results/` holds
+  counts.json, faults-internal.csv (2,150 rows),
+  faults-external.csv (2,373 rows), faults-defRefs.csv
+  (0 rows), duplicates.csv (81 rows), table-refs.csv
+  (603 rows), precision.json, precision-sample.csv (116
+  rows), precision-verdicts.json, golden-check.txt, and
+  build-log.txt; the judge's own line counts match
+  counts.json exactly.
+- Unit 4 (clean build, no sorry, no native_decide, no
+  extra axioms): PASS. Build log records the library PASS
+  and 27 of 27 shard PASS lines; the judge's own re-check
+  of `Gen/acts-02.lean` with `lake env lean` exited 0;
+  the judge's grep over `AbLaw/`, `Gen/`, and
+  `AbLaw.lean` found no `sorry`, no `native_decide`, and
+  no `axiom` declaration.
+- Unit 5 (branding): PASS. `assets/` holds flag.svg,
+  banner.svg, favicon.svg, flag.png, and banner.png; all
+  three SVGs parse as XML on the judge's check, and
+  banner.png is a valid PNG at exactly 1280 by 640.
+- Unit 6 (README exact and honest): PASS. The judge
+  checked the README's counts against counts.json, the
+  fault CSVs, and precision.json (1,355 instruments,
+  48,716 sections, 291,024 subdivisions, 59,181
+  references, 603 table references, faults 2,150 / 2,373
+  / 0, duplicates 81, precision 96.6 percent on 116
+  judged); it states the method, the build, reproduction
+  steps via REPRODUCE.md, sources with fetch dates
+  (December 8 and 9, 2026) and the King's Printer licence
+  terms, and a limits section covering every item the
+  verifier enumerated.
+- Unit 7 (pushed, remote HEAD equals local HEAD, GitHub
+  page shows the README): PASS. This reverses the
+  verifier's FAIL, which recorded the state before the
+  push. The judge ran it directly: local HEAD is
+  8dd3fb2c4ad4869508be75b5bd407b069d76e77d, and
+  `git ls-remote` on
+  git@ssh.github.com:richardsondx/lean-alberta-law.git
+  returns the same hash for HEAD and refs/heads/main;
+  the GitHub page for richardsondx/lean-alberta-law is
+  public, shows current commit 8dd3fb2, and renders the
+  README.
+- Unit 8 (THE HARD GATE): PASS. Every golden case
+  passes: `results/golden-check.txt` records 4 of 4, and
+  the golden check was also run by the verifier. No
+  model-audit finding is open: MODEL-AUDIT-DISPOSITIONS.md
+  states every (b) and (c) finding is listed and none is
+  left open, with the corrected rules written into
+  MODEL.md with finding citations; the two assumptions
+  not golden-tested (T2 reprint schedules, T4
+  not-in-force material) are covered by the model audit's
+  sampling and named open in the README limits, as the
+  gate allows. One documentation slip, not a gate
+  failure: MODEL.md's closing "Test status" section and
+  DRAFT header still describe the pre-generation state
+  (one golden case, audit not yet run); the audit, the
+  dispositions, the golden files, and the README limits
+  in the same repo show the true final state.
+- Unit 9 (the four federal lessons ruled per item, no
+  count or fault list still labelled provisional): PASS.
+  Block attribution T1 to T6, combined labels split
+  before comparison (I2), table references classed
+  separately (B5, 603 pairs, never in the main classes),
+  and section identity (I1) are each ruled on in
+  MODEL.md, by the model audit, and in the verifier's
+  check 8. The judge's grep finds the word "provisional"
+  only in CHARTER.md's own predicate text; no count or
+  fault list in the repo carries the label.
+
+Overall ruling: COMPLETE. All nine units of the CHARTER
+completion predicate pass, including the hard gate
+(unit 8). The verifier's single FAIL (unit 7) was a push
+step outstanding at verification time; the judge has
+verified the push directly and it now passes.

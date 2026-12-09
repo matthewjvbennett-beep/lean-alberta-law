@@ -1,11 +1,12 @@
 # Modeling assumptions register: Lean Alberta Law
 
-DRAFT, Dec 9, 2026, written from the coordinator's reading of
-the raw source before the first generation run. Rules marked
-(census) are to be confirmed against the corpus-wide block-class
-census the generator records in results/counts.json; any rule
-the census contradicts is corrected here before numbers are
-published, and the correction is recorded in VERIFICATION.md.
+Written Dec 9, 2026, from the coordinator's reading of the
+raw source before the first generation run, and corrected
+where the corpus-wide block-class census (recorded in
+results/counts.json) and the model audit contradicted it.
+Each correction is marked with its audit finding, and the
+audit's dispositions are recorded in
+MODEL-AUDIT-DISPOSITIONS.md.
 
 Adopted under the verification standard in CHARTER.md. Every
 assumption the generator (`tools/generate.py`) makes about the
@@ -400,17 +401,20 @@ paragraph style names (the `class` attribute of each `<p>`).
   are named in results/counts.json with the reason, if any
   occur.
 
-## Test status
+## Test status (Dec 9, 2026, close-out)
 
 - Golden corpus: `golden/`, checked by
-  `tools/check-golden.py` on every generator change. One
-  case written (acts-A14); the remaining cases are listed in
-  golden/README.md and are written before the generation
-  step runs.
-- Model audit: not yet run (it reads the generator's output
-  against the raw source; it runs after the first generation,
-  before any headline number is published).
-- Precision of the extraction patterns (R2): to be measured
-  on a hand-judged stratified sample of the final generator,
-  reported in results/precision.json. Recall is not measured
-  and is not claimed.
+  `tools/check-golden.py` on every generator change. Four
+  cases (acts-A14, regs-1996_272, acts-i03, acts-L21P5),
+  all passing on the final generator. The known gap (no
+  hand-written T2 reprint or T4 not-in-force case at
+  hand-writable size) is recorded in golden/README.md and
+  in the README limits.
+- Model audit: run Dec 9, 2026 (MODEL-AUDIT.md). Every
+  finding is closed in MODEL-AUDIT-DISPOSITIONS.md; the
+  corrected rules above carry its finding numbers.
+- Precision of the extraction patterns (R2): measured on
+  the final generator by hand-judged stratified samples,
+  final figure 112 of 116 (96.6 percent) in
+  results/precision.json. Recall is not measured and is
+  not claimed.
