@@ -1,0 +1,45 @@
+# CI for lean-alberta-law.
+#
+# What a green run proves:
+#   - the hand-written library (AbLaw: Basic, Index) builds under
+#     the pinned toolchain;
+#   - no sorry or native_decide appears in AbLaw/;
+#   - the smoke shards listed below kernel-check.
+#
+# What a green run does NOT prove: it is not a full-corpus proof.
+# CI kernel-checks only the smoke subset. The full shard
+# verification is the recorded local run in results/build-log.txt.
+# The golden corpus check (tools/check-golden.py) also runs
+# locally: it compares against the source cache in src-data/,
+# which is not in this repo (see CONTRIBUTING.md,
+# "The verification bar", and REPRODUCE.md).
+
+name: lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the hand-written library
+        uses: leanprover/lean-action@v1
+        with:
+          build-args: "AbLaw"
+      - name: No sorry or native_decide in AbLaw/
+        run: |
+          if grep -rnE 'sorry|native_decide' AbLaw/; then
+            echo "sorry/native_decide found in AbLaw/" >&2
+            exit 1
+          fi
+      - name: Smoke shards
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          for f in Gen/acts-14.lean Gen/regulations-13.lean; do
+            echo "checking $f"
+            lake env lean "$f"
+          done

@@ -4,6 +4,8 @@
 
 # Lean Alberta Law
 
+[![lean](https://github.com/richardsondx/lean-alberta-law/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-alberta-law/actions/workflows/lean.yml)
+
 Alberta law, written in Lean 4, so a proof checker can check what
 the law says about itself and find where it fails.
 
