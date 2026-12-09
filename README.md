@@ -354,6 +354,24 @@ Code: MIT, see [LICENSE](LICENSE). The law itself is
 Alberta enactments, reproducible under the Alberta King's
 Printer terms noted there and above.
 
+## Contributing
+
+Corrections are welcome. A correction means someone
+checked the work, and the system improves. If you find
+something, message the maintainer or open an issue.
+
+- Report a defect: open a Defect report issue naming the
+  instrument, the section, what this repo says, and what
+  the official text says, with a link to the official text.
+- Fix the generator: changes go in `tools/`, never in the
+  generated files. The golden corpus has to pass, and a fix
+  that closes a misread class needs a new golden case.
+- Verify the work: an independent recount, a model-audit
+  finding, or an outside judge verdict, filed with its
+  evidence.
+
+The full guide is [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Project records
 
 - [CHARTER.md](CHARTER.md): the scope, the completion
