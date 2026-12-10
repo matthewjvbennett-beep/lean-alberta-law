@@ -419,6 +419,141 @@ paragraph style names (the `class` attribute of each `<p>`).
   are named in results/counts.json with the reason, if any
   occur.
 
+## Rules layer (fork addition, Dec 10, 2026)
+
+The structural layer above models where provisions are and what
+they point at. The rules layer (`AbLaw/Rules/`) models what a
+small block of provisions requires. Its assumptions are listed
+here; its theorems are facts about the encoding, not legal
+conclusions.
+
+Block `bca-approvals`: Business Corporations Act, RSA 2000,
+c B-9, what approvals the Act requires and where its rule is
+only a default. Consolidation as published on the King's Printer
+page fetched Dec 10, 2026 (sha256 and date are in
+`sources/Acts_B09.sections.json`); the consolidation's own
+"current to" date was not found on the page and is not recorded.
+
+What is taken from the text, and checked by code:
+
+- V1. Every `quote`, every override's `words` and every
+  variation's `words` is found word for word in the cited
+  section of the pinned extract. Only runs of whitespace are
+  folded; curly quotes and non-breaking hyphens are kept.
+- V2. Every section cited exists in the structural layer's model
+  of the Act, and every override target that names a provision
+  exists.
+- V3. A document may vary a rule only where the variation table
+  records it, and every entry in that table is backed by quoted
+  words.
+
+Counting assumptions:
+
+- C1. Votes and shares are whole numbers. Fractional shares are
+  outside the model.
+- C2. Votes are counted ballots, not a show of hands.
+- C3. Votes cast are votes for plus votes against. Abstentions
+  are not votes cast.
+- C4. A resolution needs at least one vote cast to pass at a
+  meeting.
+- C5. "A majority" must be exceeded; "not less than 2/3" may be
+  met exactly.
+- C6. One body of shareholders votes together, plus each class
+  or series entitled to vote separately; both must meet the
+  threshold.
+
+Readings adopted where the text does not settle the point (the
+lawyer approved these on Dec 10, 2026):
+
+- L1. No document lowers a shareholder threshold the Act sets.
+  A document threshold is an additional test (s. 6(3)).
+- L2. Where several documents each require more votes, all must
+  be met.
+- L3. A clause in a unanimous shareholder agreement raising the
+  vote to remove a director takes effect; the same clause in the
+  articles does not (ss. 6(4), 109(1)).
+- L4. The articles may set a quorum as the bylaws may (s. 6(2));
+  if both do and differ, the model gives no answer. Where a
+  section names only the articles (ss. 106(4), 139(1)), no other
+  document is treated as able to do the same.
+- L5. When a unanimous shareholder agreement takes a power from
+  the directors, the shareholders decide by the rule the
+  agreement states; if it states none, the model gives no answer
+  (s. 146(7) does not say).
+- L6. The written route of s. 141(2.1) is a separate way to pass
+  any resolution of a corporation that is not a reporting
+  issuer, applied to each body that must approve. Where a
+  document requires more votes for the matter, only a resolution
+  signed by all is accepted.
+- L7. For a matter on which every share votes (ss. 183(3),
+  189(3), 190(4)), every share counts toward quorum.
+
+Limits found on the independent second reading (Dec 10, 2026),
+recorded and not yet modelled:
+
+- X1. `approved` is for one corporation. An amalgamation is adopted
+  only when each amalgamating corporation has approved (s. 183(5)).
+- X2. Removal of a director covers a director elected by the
+  shareholders generally, and assumes the special meeting s. 109(1)
+  requires. A director elected by one class or series (s. 109(2))
+  or under s. 106(9) (s. 109(4)) is not modelled. Where a
+  unanimous shareholder agreement states its own removal rule the
+  model gives no answer.
+- X3. The dissent right for an amendment restricting the issue or
+  transfer of shares is given to every holder; s. 191(1)(a) gives
+  it to holders "of that class". Dissent is also removed where
+  s. 192(7) or s. 242 applies; neither is encoded.
+- X4. The short-form matter is s. 184(1) or (2). Section 187
+  (extra-provincial wholly-owned subsidiary) and the directors'
+  change of a number name (s. 173(3), encoded as a rule) are not
+  matters.
+- X5. Section 6(3) also lets the articles or a unanimous
+  shareholder agreement require more votes of directors. The model
+  has no voting rule for directors, so such a clause is not
+  modelled. Where the articles or bylaws restrict borrowing
+  (s. 103(1)) the model gives no answer.
+- X6. A unanimous shareholder agreement's restriction of a
+  directors' power is treated as a transfer of the whole decision
+  to the shareholders (s. 146(1)(c) allows restriction "in whole
+  or in part"). An agreement may also exclude s. 146 as a whole
+  (s. 146(9)); the transfer is hung on s. 101(1). Sections
+  146(2) to (6) (deemed parties, the purchaser's fair-value right)
+  are not encoded.
+- X7. A threshold a document sets for a matter is applied to the
+  separate class votes as well as to the shareholders together.
+  Thresholds are fractions of votes cast; a clause framed as a
+  share of outstanding shares cannot be expressed.
+- X8. Classes and series are a flat list. A class vote and a
+  series vote by the same holders cannot both be represented.
+  Written resolutions take one count of shares; the caller applies
+  it to each body that must approve.
+- X9. The cap on additional directors (s. 106(4)) is a separate
+  check, not part of `approved`.
+- X10. Sections 138(2) to (4) (quorum through the meeting, the
+  sole holder) and s. 140 (show of hands unless a ballot is
+  demanded) are not encoded.
+
+Inputs the model does not decide: whether property is "all or
+substantially all"; whether a sale is in the ordinary course of
+business; whether a class or series is entitled to vote
+separately (the s. 176(1) categories, "affected differently");
+whether a corporation is a reporting issuer; whether a directors'
+resolution was validly passed (the sections encoded state no
+voting majority for directors); what a clause in the articles,
+the bylaws or a unanimous shareholder agreement means and whether
+it is valid.
+
+Outside the block altogether: securities-law minority approval
+(MI 61-101), stock exchange rules, the regulations under the Act,
+Court orders under ss. 143, 193 and 242, share terms and
+shareholder agreements that are not unanimous, lender and other
+contractual consents, directors' duties. Not yet encoded from the
+Act: director-level approvals beyond borrowing, short-form
+amalgamation and additional directors (ss. 102, 114, 115, 117,
+120), election of directors, auditors, s. 38, share splits,
+dissolution, s. 187, and arrangements (s. 193 sets no
+threshold; the Court does).
+
 ## Test status (Dec 9, 2026, close-out)
 
 - Golden corpus: `golden/`, checked by

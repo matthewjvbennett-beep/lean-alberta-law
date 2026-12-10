@@ -4,7 +4,11 @@
 #   - the hand-written library (AbLaw: Basic, Index) builds under
 #     the pinned toolchain;
 #   - no sorry or native_decide appears in AbLaw/;
-#   - the smoke shards listed below kernel-check.
+#   - the smoke shards listed below kernel-check;
+#   - the rules layer (AbLaw/Rules/): every quote is found word for
+#     word in the pinned extract, the generated Lean is current, the
+#     worked examples and properties check without unproved axioms,
+#     and each seeded defect is caught.
 #
 # What a green run does NOT prove: it is not a full-corpus proof.
 # CI kernel-checks only the smoke subset. The full shard
@@ -43,3 +47,21 @@ jobs:
             echo "checking $f"
             lake env lean "$f"
           done
+      - name: Rules layer, quote and encoding checks
+        run: |
+          # Quotes are checked against the pinned extract in sources/;
+          # the generated Lean must be what the encoder writes.
+          python3 tools/rules_bca-approvals.py
+          git diff --exit-code AbLaw/Rules/BcaApprovals.lean AbLaw/Rules/BcaApprovalsGolden.lean results/bca-approvals-rules.json
+      - name: Rules layer, no unproved or compiled-evaluation axioms
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake env lean tests/Axioms.lean | tee axioms.txt
+          if grep -E 'sorryAx|ofReduceBool|trustCompiler' axioms.txt; then
+            echo "a rules-layer theorem depends on an unproved or compiled axiom" >&2
+            exit 1
+          fi
+      - name: Rules layer, seeded defects are caught
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          python3 tests/seeded/run_seeded_bca_approvals.py

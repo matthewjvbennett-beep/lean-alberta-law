@@ -40,3 +40,18 @@ repository holds is structural data extracted from those
 consolidations (section structure, subdivisions, defined terms,
 and cross-references found in the text), not a reproduction of
 the official text.
+
+Rules layer (fork addition). Unlike the structural data, the
+files sources/Acts_B09.sections.json, tools/rules_bca-approvals.py,
+AbLaw/Rules/BcaApprovals.lean, results/bca-approvals-rules.json and
+golden/rules/ reproduce short passages of the Business Corporations
+Act, RSA 2000, c B-9, from the Alberta King's Printer consolidation
+fetched December 10, 2026, under the King's Printer's permission
+statement. (c) Alberta King's Printer, 2000. Due care was taken:
+each passage is checked by code against the published page. These
+passages are not the official text; consult the official statutes
+for all purposes of interpreting and applying the law.
+
+AbLaw/Rules.lean is ported from richardsondx/lean-canadian-law
+(MIT, copyright 2026 Richardson Dackam), commit
+2ab42767134cdf21d58111323af6c30600c9e7c6.

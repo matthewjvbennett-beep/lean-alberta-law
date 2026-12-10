@@ -1,0 +1,176 @@
+[
+ {
+  "example": "1",
+  "name": "ex01_ordinary_51_49",
+  "summary": "Ordinary resolution, 51 for and 49 against, passes.",
+  "lean": "passes majority ⟨51, 49, 0⟩ = true"
+ },
+ {
+  "example": "2",
+  "name": "ex02_ordinary_tie",
+  "summary": "Ordinary resolution, 50 to 50, fails.",
+  "lean": "passes majority ⟨50, 50, 0⟩ = false"
+ },
+ {
+  "example": "3",
+  "name": "ex03_special_exact",
+  "summary": "Special resolution, 200 to 100, passes.",
+  "lean": "passes twoThirds ⟨200, 100, 0⟩ = true"
+ },
+ {
+  "example": "4",
+  "name": "ex04_special_one_short",
+  "summary": "Special resolution, 199 to 101, fails.",
+  "lean": "passes twoThirds ⟨199, 101, 0⟩ = false"
+ },
+ {
+  "example": "5",
+  "name": "ex05_special_abstentions",
+  "summary": "Special resolution, 60 for, 30 against, 500 abstaining, passes.",
+  "lean": "passes twoThirds ⟨60, 30, 500⟩ = true"
+ },
+ {
+  "example": "6",
+  "name": "ex06_name_change",
+  "summary": "Name change: adopted on the common vote; no class vote for the non-voting preferred; no dissent.",
+  "lean": "approved .amendOther Docs.empty { classes := [{ name := \"common\", tally := ⟨80, 20, 0⟩ }, { name := \"preferred\", tally := ⟨0, 0, 0⟩, votesByTerms := false }] } = some true ∧\n    (required .amendOther).dissent = false"
+ },
+ {
+  "example": "7",
+  "name": "ex07_preferred_dividend_fails",
+  "summary": "Reducing the preferred dividend preference: common unanimous, preferred at 60%, not adopted.",
+  "lean": "approved .amendOther Docs.empty { classes := [{ name := \"common\", tally := ⟨100, 0, 0⟩ }, { name := \"preferred\", tally := ⟨60, 40, 0⟩, votesByTerms := false, separateVote := true }] } = some false"
+ },
+ {
+  "example": "8",
+  "name": "ex08_preferred_dividend_passes",
+  "summary": "Same with the preferred at 70%: adopted, and the preferred may dissent.",
+  "lean": "approved .amendOther Docs.empty { classes := [{ name := \"common\", tally := ⟨100, 0, 0⟩ }, { name := \"preferred\", tally := ⟨70, 30, 0⟩, votesByTerms := false, separateVote := true }] } = some true ∧\n    classMayDissent .amendOther { name := \"preferred\", tally := ⟨70, 30, 0⟩, votesByTerms := false, separateVote := true } = true"
+ },
+ {
+  "example": "9",
+  "name": "ex09_series",
+  "summary": "A series affected differently votes separately and can block; affected alike, it does not vote separately.",
+  "lean": "approved .amendOther Docs.empty { classes := [{ name := \"series 1\", tally := ⟨90, 10, 0⟩ }, { name := \"series 2\", tally := ⟨10, 40, 0⟩, separateVote := true }] } = some false ∧\n    approved .amendOther Docs.empty { classes := [{ name := \"series 1\", tally := ⟨90, 10, 0⟩ }, { name := \"series 2\", tally := ⟨10, 40, 0⟩ }] } = some true"
+ },
+ {
+  "example": "10",
+  "name": "ex10_amalgamation_all_shares_fail",
+  "summary": "Long-form amalgamation: non-voting preferred vote and defeat it, 70 of 120.",
+  "lean": "approved .amalgamationLong Docs.empty { classes := [{ name := \"common\", tally := ⟨70, 30, 0⟩ }, { name := \"preferred\", tally := ⟨0, 20, 0⟩, votesByTerms := false }] } = some false"
+ },
+ {
+  "example": "11",
+  "name": "ex11_amalgamation_all_shares_pass",
+  "summary": "Same with the preferred in favour: 90 of 120 passes; dissent is available.",
+  "lean": "approved .amalgamationLong Docs.empty { classes := [{ name := \"common\", tally := ⟨70, 30, 0⟩ }, { name := \"preferred\", tally := ⟨20, 0, 0⟩, votesByTerms := false }] } = some true ∧\n    (required .amalgamationLong).dissent = true"
+ },
+ {
+  "example": "12",
+  "name": "ex12_short_form",
+  "summary": "Short-form amalgamation: directors' resolutions only, no dissent.",
+  "lean": "approved .amalgamationShort Docs.empty { boardResolution := true } = some true ∧\n    (required .amalgamationShort).body = .directors ∧\n    (required .amalgamationShort).dissent = false"
+ },
+ {
+  "example": "13",
+  "name": "ex13_sale",
+  "summary": "Sale of substantially all property: approval only outside the ordinary course; special resolution, every share votes, dissent.",
+  "lean": "saleNeedsApproval true true = true ∧ saleNeedsApproval true false = false ∧\n    required .saleOfProperty =\n      ⟨.shareholders, .special, true, .affectedDifferently, true, \"bca-190-6\"⟩"
+ },
+ {
+  "example": "14",
+  "name": "ex14_written",
+  "summary": "Written resolution, 900 shares: 600 suffices only if not a reporting issuer; 599 does not; all always does.",
+  "lean": "writtenSufficient .amendOther Docs.empty false ⟨900, 600⟩ = true ∧\n    writtenSufficient .amendOther Docs.empty true ⟨900, 600⟩ = false ∧\n    writtenSufficient .amendOther Docs.empty false ⟨900, 599⟩ = false ∧\n    writtenSufficient .amendOther Docs.empty true ⟨900, 900⟩ = true"
+ },
+ {
+  "example": "15",
+  "name": "ex15_quorum",
+  "summary": "Quorum of 1,000 shares: 500 is not a quorum, 501 is.",
+  "lean": "quorum Docs.empty 1000 500 = some false ∧ quorum Docs.empty 1000 501 = some true"
+ },
+ {
+  "example": "16",
+  "name": "ex16_continuance",
+  "summary": "Continuance: every share votes, 60 of 95 fails; no separate class vote; dissent is available.",
+  "lean": "approved .continuanceOut Docs.empty { classes := [{ name := \"common\", tally := ⟨60, 20, 0⟩ }, { name := \"preferred\", tally := ⟨0, 15, 0⟩, votesByTerms := false, separateVote := true }] } = some false ∧\n    separateTallies (required .continuanceOut) [{ name := \"preferred\", tally := ⟨0, 15, 0⟩, votesByTerms := false, separateVote := true }] = [] ∧\n    (required .continuanceOut).dissent = true"
+ },
+ {
+  "example": "V1",
+  "name": "v01_articles_75",
+  "summary": "Articles require 75% for amendments: 70% fails.",
+  "lean": "approved .amendOther { articlesVotes := [(.amendOther, ⟨3, 4, false⟩)] } { classes := [{ name := \"common\", tally := ⟨70, 30, 0⟩ }] } = some false"
+ },
+ {
+  "example": "V2",
+  "name": "v02_articles_60",
+  "summary": "Articles say 60%: the Act's 2/3 still applies, so 62% fails.",
+  "lean": "approved .amendOther { articlesVotes := [(.amendOther, ⟨3, 5, false⟩)] } { classes := [{ name := \"common\", tally := ⟨62, 38, 0⟩ }] } = some false"
+ },
+ {
+  "example": "V3",
+  "name": "v03_articles_removal",
+  "summary": "Articles require 75% to remove a director: 51% removes.",
+  "lean": "approved .removeDirector { articlesVotes := [(.removeDirector, ⟨3, 4, false⟩)] } { classes := [{ name := \"common\", tally := ⟨51, 49, 0⟩ }] } = some true"
+ },
+ {
+  "example": "V4",
+  "name": "v04_usa_removal",
+  "summary": "A USA requires 75% to remove a director: 51% does not remove.",
+  "lean": "approved .removeDirector { usaVotes := [(.removeDirector, ⟨3, 4, false⟩)] } { classes := [{ name := \"common\", tally := ⟨51, 49, 0⟩ }] } = some false"
+ },
+ {
+  "example": "V5",
+  "name": "v05_bylaw_quorum",
+  "summary": "Bylaws set quorum at 10% of the shares: 100 of 1,000 is a quorum.",
+  "lean": "quorum { bylawsQuorum := some ⟨1, 10, false⟩ } 1000 100 = some true"
+ },
+ {
+  "example": "V6",
+  "name": "v06_articles_quorum",
+  "summary": "The articles set quorum at 10%, bylaws silent: 100 of 1,000 is a quorum.",
+  "lean": "quorum { articlesQuorum := some ⟨1, 10, false⟩ } 1000 100 = some true"
+ },
+ {
+  "example": "V7",
+  "name": "v07_usa_borrowing",
+  "summary": "A USA takes the borrowing power: a board resolution alone does not approve; the shareholders decide by the USA's rule; no answer if it states none.",
+  "lean": "(effective .borrow { usaRestricts := [.borrow], usaDecision := some majority }).body = .usaShareholders ∧\n    approved .borrow { usaRestricts := [.borrow], usaDecision := some majority }\n      { boardResolution := true } = some false ∧\n    approved .borrow { usaRestricts := [.borrow], usaDecision := some majority }\n      { boardResolution := true, usaVote := some ⟨60, 40, 0⟩ } = some true ∧\n    approved .borrow { usaRestricts := [.borrow] } { boardResolution := true } = none"
+ },
+ {
+  "example": "V8",
+  "name": "v08_borrowing_default",
+  "summary": "No USA: the directors may borrow without the shareholders.",
+  "lean": "approved .borrow Docs.empty { boardResolution := true } = some true"
+ },
+ {
+  "example": "V9",
+  "name": "v09_usa_short_form",
+  "summary": "A USA takes the power to approve amalgamations: the shareholders approve a short-form amalgamation under it; still no dissent.",
+  "lean": "(effective .amalgamationShort { usaRestricts := [.amalgamationShort], usaDecision := some majority }).body\n      = .usaShareholders ∧\n    approved .amalgamationShort { usaRestricts := [.amalgamationShort], usaDecision := some majority }\n      { usaVote := some ⟨100, 0, 0⟩ } = some true ∧\n    (effective .amalgamationShort { usaRestricts := [.amalgamationShort] }).req.dissent = false"
+ },
+ {
+  "example": "V10",
+  "name": "v10_additional_directors",
+  "summary": "Additional directors: none if the articles are silent; with the clause, capped at 1/3, counting any already appointed since the last annual meeting.",
+  "lean": "approved .appointAdditionalDirectors Docs.empty { boardResolution := true } = some false ∧\n    approved .appointAdditionalDirectors { articlesAdditionalDirectors := true }\n      { boardResolution := true } = some true ∧\n    additionalWithinCap 3 0 1 = true ∧ additionalWithinCap 5 0 2 = false ∧\n    additionalWithinCap 5 0 1 = true ∧ additionalWithinCap 5 1 1 = false"
+ },
+ {
+  "example": "V11",
+  "name": "v11_multiple_voting",
+  "summary": "Class B has 10 votes a share: the meeting counts votes (passes), the written route counts shares (100 of 200 is not enough).",
+  "lean": "approved .amendOther Docs.empty { classes := [{ name := \"Class A\", tally := ⟨0, 100, 0⟩ }, { name := \"Class B\", tally := ⟨1000, 0, 0⟩ }] } = some true ∧\n    writtenSufficient .amendOther Docs.empty false ⟨200, 100⟩ = false"
+ },
+ {
+  "example": "V12",
+  "name": "v12_usa_removal_rule",
+  "summary": "A USA states its own rule for removing directors: the model gives no answer.",
+  "lean": "approved .removeDirector { usaRemovalRule := true }\n      { classes := [{ name := \"common\", tally := ⟨51, 49, 0⟩ }] } = none"
+ },
+ {
+  "example": "V13",
+  "name": "v13_borrowing_restricted",
+  "summary": "The articles or bylaws restrict borrowing: a board resolution is not shown to be enough; the model gives no answer.",
+  "lean": "approved .borrow { borrowingRestricted := true } { boardResolution := true } = none"
+ }
+]

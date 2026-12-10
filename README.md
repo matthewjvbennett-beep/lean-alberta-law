@@ -209,6 +209,48 @@ Full lists, all generated, none hand-written:
 - [results/build-log.txt](results/build-log.txt): the verification
   run, one PASS line per shard
 
+## Rules layer (fork addition)
+
+This fork adds a second layer on top of the cross-reference
+checks: for one block of one Act, what the provisions require.
+
+Block `bca-approvals` covers approvals under the Business
+Corporations Act (RSA 2000, c B-9): ordinary and special
+resolutions, quorum, written resolutions, amendment of articles
+and class votes, long-form and short-form amalgamation,
+continuance, sale of substantially all the property, dissent
+rights, removal of directors, borrowing, and what the articles,
+the bylaws and a unanimous shareholder agreement may change.
+
+- 36 rules, each with the Act's words quoted and checked word
+  for word against the King's Printer text
+  (`tools/rules_bca-approvals.py`, `sources/`).
+- 29 worked examples, written with and approved by a lawyer
+  (`golden/rules/`), each confirmed by the Lean kernel.
+- General properties proved for every tally and every set of
+  documents (`AbLaw/Rules/BcaApprovalsProperties.lean`): for
+  example, a document can add a vote requirement but never
+  remove the Act's; a class entitled to vote separately can
+  block; a directors' resolution alone never approves a matter a
+  unanimous shareholder agreement has taken from the directors.
+- A seeded-defect test plants 19 known errors and shows each is
+  caught (`tests/seeded/run_seeded_bca_approvals.py`).
+
+These are facts about the encoding, not legal conclusions and
+not legal advice. The assumptions and the readings adopted are in
+MODEL.md, "Rules layer".
+
+```sh
+python3 tools/rules_bca-approvals.py          # check quotes, regenerate
+lake build AbLaw                              # kernel-check examples and properties
+lake env lean tests/Axioms.lean               # axioms each theorem relies on
+python3 tests/seeded/run_seeded_bca_approvals.py
+```
+
+The rules core (`AbLaw/Rules.lean`) is ported unchanged from
+[lean-canadian-law](https://github.com/richardsondx/lean-canadian-law)
+(MIT).
+
 ## Build
 
 You need Lean 4.23.0 (the repo pins it in `lean-toolchain`).

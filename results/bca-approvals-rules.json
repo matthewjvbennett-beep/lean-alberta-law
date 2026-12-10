@@ -1,0 +1,890 @@
+{
+ "block": "bca-approvals",
+ "chapter": "Acts/B09",
+ "source_sha256": "4f3780047122d059aad4b0f390474097baf5c31c5dbdc5023dcf462f8ce2cae7",
+ "fetched": "2026-12-10",
+ "credit": "© Alberta King's Printer",
+ "rules": [
+  {
+   "id": "bca-1-w",
+   "provision": "1(w)",
+   "sectionLabel": "1",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "An ordinary resolution is passed by a majority of the votes cast, or signed by all the shareholders entitled to vote on it.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "passed by a majority of the votes cast by the shareholders who voted in respect of that resolution, or",
+   "amounts": [
+    [
+     "majority of votes cast, to be exceeded",
+     1,
+     2
+    ]
+   ],
+   "defLinks": []
+  },
+  {
+   "id": "bca-1-ii",
+   "provision": "1(ii)",
+   "sectionLabel": "1",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "A special resolution is passed by not less than 2/3 of the votes cast, or signed by all the shareholders entitled to vote on it.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "means a resolution passed by a majority of not less than 2/3 of the votes cast by the shareholders who voted in respect of that resolution or signed by all the shareholders entitled to vote on that resolution",
+   "amounts": [
+    [
+     "fraction of votes cast, may be met exactly",
+     2,
+     3
+    ]
+   ],
+   "defLinks": []
+  },
+  {
+   "id": "bca-1-jj",
+   "provision": "1(jj)",
+   "sectionLabel": "1",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "A unanimous shareholder agreement is a written agreement to which all the shareholders are or are deemed to be parties, or a written declaration by the beneficial owner of all the issued shares, that provides for a matter listed in s. 146(1).",
+   "conditions": [
+    "provides for any of the matters enumerated in section 146(1)"
+   ],
+   "overrides": [],
+   "quote": "a written agreement to which all the shareholders of a corporation are or are deemed to be parties, whether or not any other person is also a party",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-6-2",
+   "provision": "6(2)",
+   "sectionLabel": "6",
+   "kind": "permission",
+   "actor": "corporation",
+   "statement": "The articles may contain anything the Act or the law allows the bylaws to contain.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "The articles may set out any provision permitted by this Act or by law to be set out in the bylaws of the corporation.",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-6-3",
+   "provision": "6(3)",
+   "sectionLabel": "6",
+   "kind": "applicationGate",
+   "actor": "corporation",
+   "statement": "Where the articles or a unanimous shareholder agreement require more votes of directors or shareholders than the Act does, the document prevails.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "6(4)",
+     "words": "Subject to subsection (4)",
+     "note": "",
+     "targetEncoded": true
+    }
+   ],
+   "quote": "if the articles or a unanimous shareholder agreement require a greater number of votes of directors or shareholders than that required by the Act to effect any action, the provisions of the articles or of the unanimous shareholder agreement prevail",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-6-4",
+   "provision": "6(4)",
+   "sectionLabel": "6",
+   "kind": "prohibition",
+   "actor": "corporation",
+   "statement": "The articles may not require more shareholder votes to remove a director than s. 109 requires.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "The articles may not require a greater number of votes of shareholders to remove a director than the number required by section 109.",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-101-1",
+   "provision": "101(1)",
+   "sectionLabel": "101",
+   "kind": "duty",
+   "actor": "directors",
+   "statement": "The directors manage or supervise the management of the business and affairs of the corporation.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "a unanimous shareholder agreement",
+     "words": "Subject to any unanimous shareholder agreement",
+     "note": "",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "the directors shall manage or supervise the management of the business and affairs of a corporation",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-103-1",
+   "provision": "103(1)",
+   "sectionLabel": "103",
+   "kind": "power",
+   "actor": "directors",
+   "statement": "The directors may borrow, issue debt obligations, give guarantees and grant security without authorization of the shareholders.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "the articles",
+     "words": "Unless the articles or bylaws of, or a unanimous shareholder agreement relating to, a corporation otherwise provide",
+     "note": "",
+     "targetEncoded": false
+    },
+    {
+     "kind": "subjectTo",
+     "target": "the bylaws",
+     "words": "Unless the articles or bylaws of, or a unanimous shareholder agreement relating to, a corporation otherwise provide",
+     "note": "",
+     "targetEncoded": false
+    },
+    {
+     "kind": "subjectTo",
+     "target": "a unanimous shareholder agreement",
+     "words": "Unless the articles or bylaws of, or a unanimous shareholder agreement relating to, a corporation otherwise provide",
+     "note": "",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "the directors of a corporation may, without authorization of the shareholders,",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-106-4",
+   "provision": "106(4)",
+   "sectionLabel": "106",
+   "kind": "power",
+   "actor": "directors",
+   "statement": "If the articles so provide, the directors may appoint additional directors between annual meetings, up to 1/3 of the number who held office at the end of the last annual meeting.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "the articles",
+     "words": "If the articles so provide",
+     "note": "an enabling condition, carried as an edge so its words are checked",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "the directors may, between annual general meetings, appoint one or more additional directors of the corporation to serve until the next annual general meeting, but the number of additional directors shall not at any time exceed 1/3 of the number of directors who held office at the expiration of the last annual meeting of the corporation",
+   "amounts": [
+    [
+     "cap on additional directors, fraction of directors in office",
+     1,
+     3
+    ]
+   ],
+   "defLinks": []
+  },
+  {
+   "id": "bca-109-1",
+   "provision": "109(1)",
+   "sectionLabel": "109",
+   "kind": "power",
+   "actor": "shareholders",
+   "statement": "The shareholders may remove a director by ordinary resolution at a special meeting.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "107(g)",
+     "words": "Subject to section 107(g) or a unanimous shareholder agreement",
+     "note": "cumulative voting; not encoded",
+     "targetEncoded": false
+    },
+    {
+     "kind": "subjectTo",
+     "target": "a unanimous shareholder agreement",
+     "words": "Subject to section 107(g) or a unanimous shareholder agreement",
+     "note": "",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "the shareholders of a corporation may by ordinary resolution at a special meeting remove any director or directors from office",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-w"
+   ]
+  },
+  {
+   "id": "bca-138-1",
+   "provision": "138(1)",
+   "sectionLabel": "138",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "A quorum is present if the holders of a majority of the shares entitled to vote at the meeting are present in person or by proxy.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "the bylaws",
+     "words": "Unless the bylaws otherwise provide",
+     "note": "",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "a quorum of shareholders is present at a meeting of shareholders, irrespective of the number of persons actually present at the meeting, if the holder or holders of a majority of the shares entitled to vote at the meeting are present in person or represented by proxy",
+   "amounts": [
+    [
+     "majority of shares entitled to vote, to be exceeded",
+     1,
+     2
+    ]
+   ],
+   "defLinks": []
+  },
+  {
+   "id": "bca-139-1",
+   "provision": "139(1)",
+   "sectionLabel": "139",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "Each share carries one vote at a meeting of shareholders.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "the articles",
+     "words": "Unless the articles otherwise provide",
+     "note": "",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "each share of a corporation entitles the holder of it to one vote at a meeting of shareholders",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-141-1",
+   "provision": "141(1)",
+   "sectionLabel": "141",
+   "kind": "permission",
+   "actor": "shareholders",
+   "statement": "A written resolution signed by all the shareholders entitled to vote on it is as valid as one passed at a meeting.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "A resolution in writing signed by all the shareholders entitled to vote on that resolution is as valid as if it had been passed at a meeting of shareholders.",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-141-2.1",
+   "provision": "141(2.1)",
+   "sectionLabel": "141",
+   "kind": "permission",
+   "actor": "shareholders",
+   "statement": "For a corporation that is not a reporting issuer, a written resolution signed by the holders of at least 2/3 of the shares entitled to vote is sufficient.",
+   "conditions": [
+    "Where a corporation is not a reporting issuer"
+   ],
+   "overrides": [],
+   "quote": "a resolution in writing signed by the holders of at least 2/3 of the shares entitled to vote on that resolution or at that meeting is sufficient for the purposes of subsections (1) and (2)",
+   "amounts": [
+    [
+     "fraction of shares entitled to vote, may be met exactly",
+     2,
+     3
+    ]
+   ],
+   "defLinks": []
+  },
+  {
+   "id": "bca-146-1-c",
+   "provision": "146(1)(c)",
+   "sectionLabel": "146",
+   "kind": "permission",
+   "actor": "shareholders",
+   "statement": "A unanimous shareholder agreement may restrict or remove the powers of the directors, in whole or in part.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "the management of the business and affairs of the corporation, including the restriction or abrogation, in whole or in part, of the powers of the directors",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-jj"
+   ]
+  },
+  {
+   "id": "bca-146-7",
+   "provision": "146(7)",
+   "sectionLabel": "146",
+   "kind": "power",
+   "actor": "shareholders",
+   "statement": "To the extent the agreement restricts the directors' powers, the shareholders party to it have the rights, powers, duties and liabilities of directors, and the directors are relieved of theirs.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "deeming",
+     "target": "101(1)",
+     "words": "the directors are thereby relieved of their duties and liabilities",
+     "note": "the directors' management duty moves to the shareholders to that extent",
+     "targetEncoded": true
+    }
+   ],
+   "quote": "has all the rights, powers and duties and incurs all the liabilities, subject to any defences available to a director of the corporation, of a director of the corporation to which the agreement relates to the extent that the agreement restricts the powers of the directors to manage the business and affairs of the corporation",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-jj"
+   ]
+  },
+  {
+   "id": "bca-146-8",
+   "provision": "146(8)",
+   "sectionLabel": "146",
+   "kind": "prohibition",
+   "actor": "shareholders",
+   "statement": "A unanimous shareholder agreement may be amended only with the written consent of all those who are shareholders when the amendment takes effect.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "A unanimous shareholder agreement may not be amended without the written consent of all those who are shareholders at the effective date of the amendment.",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-jj"
+   ]
+  },
+  {
+   "id": "bca-173-1",
+   "provision": "173(1)",
+   "sectionLabel": "173",
+   "kind": "power",
+   "actor": "shareholders",
+   "statement": "The articles may be amended by special resolution.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "176(1)",
+     "words": "Subject to sections 176 and 177",
+     "note": "the words name section 176 as a whole; the edge points at its entitlement subsection",
+     "targetEncoded": true
+    },
+    {
+     "kind": "subjectTo",
+     "target": "177",
+     "words": "Subject to sections 176 and 177",
+     "note": "not encoded; s. 177 concerns filing the articles of amendment",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "the articles of a corporation may by special resolution be amended to",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-ii"
+   ]
+  },
+  {
+   "id": "bca-173-3",
+   "provision": "173(3)",
+   "sectionLabel": "173",
+   "kind": "power",
+   "actor": "directors",
+   "statement": "Where the corporation's name is a designating number, the directors alone may amend the articles to change it to a verbal name.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "notwithstanding",
+     "target": "173(1)",
+     "words": "Notwithstanding subsection (1)",
+     "note": "",
+     "targetEncoded": true
+    },
+    {
+     "kind": "subjectTo",
+     "target": "12",
+     "words": "subject to section 12",
+     "note": "names; not encoded",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "where a corporation has a designating number as a name, the directors may amend its articles to change that name to a verbal name",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-176-1",
+   "provision": "176(1)",
+   "sectionLabel": "176",
+   "kind": "permission",
+   "actor": "holders of a class or series",
+   "statement": "The holders of a class, or of a series, vote separately on a proposal to amend the articles in a way listed in this subsection.",
+   "conditions": [
+    "the amendment is of a kind listed in clauses (a) to (i)"
+   ],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "176(2)",
+     "words": "subject to subsection (2)",
+     "note": "",
+     "targetEncoded": true
+    }
+   ],
+   "quote": "are entitled to vote separately as a class or series on a proposal to amend the articles to",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-176-2",
+   "provision": "176(2)",
+   "sectionLabel": "176",
+   "kind": "applicationGate",
+   "actor": "holders of a series",
+   "statement": "A series votes separately only if the amendment affects it differently from other shares of the same class.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "only if the series is affected by an amendment in a manner different from other shares of the same class",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-176-3",
+   "provision": "176(3)",
+   "sectionLabel": "176",
+   "kind": "applicationGate",
+   "actor": "holders of a class or series",
+   "statement": "The separate vote applies whether or not the shares otherwise carry the right to vote.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "Subsection (1) applies whether or not shares of a class or series otherwise carry the right to vote.",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-176-4",
+   "provision": "176(4)",
+   "sectionLabel": "176",
+   "kind": "definition",
+   "actor": "holders of a class or series",
+   "statement": "An amendment listed in s. 176(1) is adopted when each class or series entitled to vote separately has approved it by special resolution.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "is adopted when the holders of the shares of each class or series entitled to vote separately on the amendment as a class or series have approved the amendment by a special resolution",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-ii"
+   ]
+  },
+  {
+   "id": "bca-183-3",
+   "provision": "183(3)",
+   "sectionLabel": "183",
+   "kind": "permission",
+   "actor": "shareholders",
+   "statement": "Every share of an amalgamating corporation votes on the amalgamation, whether or not it otherwise carries the right to vote.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "Each share of an amalgamating corporation carries the right to vote in respect of an amalgamation whether or not it otherwise carries the right to vote.",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-183-4",
+   "provision": "183(4)",
+   "sectionLabel": "183",
+   "kind": "permission",
+   "actor": "holders of a class or series",
+   "statement": "A class or series votes separately on an amalgamation if the agreement contains a provision that would give it a separate vote under s. 176 in an amendment.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "176(1)",
+     "words": "under section 176",
+     "note": "a reference that imports the s. 176 test; not an override in terms",
+     "targetEncoded": true
+    }
+   ],
+   "quote": "are entitled to vote separately as a class or series in respect of an amalgamation if the amalgamation agreement contains a provision that, if contained in a proposed amendment to the articles, would entitle those holders to vote as a class or series under section 176",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-183-5",
+   "provision": "183(5)",
+   "sectionLabel": "183",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "An amalgamation agreement is adopted when the shareholders of each amalgamating corporation have approved it by special resolutions.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "183(4)",
+     "words": "Subject to subsection (4)",
+     "note": "",
+     "targetEncoded": true
+    }
+   ],
+   "quote": "an amalgamation agreement is adopted when the shareholders of each amalgamating corporation have approved of the amalgamation by special resolutions",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-ii"
+   ]
+  },
+  {
+   "id": "bca-184-1",
+   "provision": "184(1)",
+   "sectionLabel": "184",
+   "kind": "permission",
+   "actor": "directors",
+   "statement": "A holding corporation and its wholly-owned subsidiaries may amalgamate on resolutions of the directors of each, without the shareholder approval of s. 183.",
+   "conditions": [
+    "the amalgamation is approved by a resolution of the directors of each amalgamating corporation",
+    "the resolutions provide for the matters in clause (b)"
+   ],
+   "overrides": [
+    {
+     "kind": "exception",
+     "target": "183(5)",
+     "words": "without complying with sections 182 and 183",
+     "note": "the words name sections 182 and 183 as wholes",
+     "targetEncoded": true
+    }
+   ],
+   "quote": "may amalgamate and continue as one corporation without complying with sections 182 and 183 if",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-184-2",
+   "provision": "184(2)",
+   "sectionLabel": "184",
+   "kind": "permission",
+   "actor": "directors",
+   "statement": "Two or more wholly-owned subsidiaries of the same holding body corporate may amalgamate on resolutions of the directors of each, without the shareholder approval of s. 183.",
+   "conditions": [
+    "the amalgamation is approved by a resolution of the directors of each amalgamating corporation",
+    "the resolutions provide for the matters in clause (b)"
+   ],
+   "overrides": [
+    {
+     "kind": "exception",
+     "target": "183(5)",
+     "words": "without complying with sections 182 and 183",
+     "note": "the words name sections 182 and 183 as wholes",
+     "targetEncoded": true
+    }
+   ],
+   "quote": "Two or more wholly‑owned subsidiary corporations of the same holding body corporate may amalgamate and continue as one corporation without complying with sections 182 and 183 if",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-189-3",
+   "provision": "189(3)",
+   "sectionLabel": "189",
+   "kind": "permission",
+   "actor": "shareholders",
+   "statement": "Every share votes on a continuance, whether or not it otherwise carries the right to vote.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "Each share of the corporation carries the right to vote in respect of a continuance whether or not it otherwise carries the right to vote.",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-189-4",
+   "provision": "189(4)",
+   "sectionLabel": "189",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "An application for continuance is authorized when the shareholders voting on it have approved it by special resolution.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "An application for continuance becomes authorized when the shareholders voting on it have approved of the continuance by a special resolution.",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-ii"
+   ]
+  },
+  {
+   "id": "bca-190-1",
+   "provision": "190(1)",
+   "sectionLabel": "190",
+   "kind": "duty",
+   "actor": "corporation",
+   "statement": "A sale, lease or exchange of all or substantially all the property, other than in the ordinary course of business, requires shareholder approval.",
+   "conditions": [
+    "all or substantially all the property (a judgment supplied as an input)",
+    "other than in the ordinary course of business (a judgment supplied as an input)"
+   ],
+   "overrides": [],
+   "quote": "A sale, lease or exchange of all or substantially all the property of a corporation other than in the ordinary course of business of the corporation requires the approval of the shareholders in accordance with subsections (2) to (6).",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-190-4",
+   "provision": "190(4)",
+   "sectionLabel": "190",
+   "kind": "permission",
+   "actor": "shareholders",
+   "statement": "Every share votes on such a sale, lease or exchange, whether or not it otherwise carries the right to vote.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "Each share of the corporation carries the right to vote in respect of a sale, lease or exchange referred to in subsection (1) whether or not it otherwise carries the right to vote.",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-190-5",
+   "provision": "190(5)",
+   "sectionLabel": "190",
+   "kind": "applicationGate",
+   "actor": "holders of a class or series",
+   "statement": "A class or series votes separately only if the transaction affects it differently from another class or series.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "only if that class or series is affected by the sale, lease or exchange in a manner different from the shares of another class or series",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-190-6",
+   "provision": "190(6)",
+   "sectionLabel": "190",
+   "kind": "definition",
+   "actor": "shareholders",
+   "statement": "The sale, lease or exchange is adopted when each class or series entitled to vote on it has approved it by special resolution.",
+   "conditions": [],
+   "overrides": [],
+   "quote": "is adopted when the holders of each class or series entitled to vote on it have approved of the sale, lease or exchange by a special resolution",
+   "amounts": [],
+   "defLinks": [
+    "bca-1-ii"
+   ]
+  },
+  {
+   "id": "bca-191-1",
+   "provision": "191(1)",
+   "sectionLabel": "191",
+   "kind": "permission",
+   "actor": "shareholder",
+   "statement": "A shareholder may dissent from the listed resolutions: certain amendments, an amalgamation other than under s. 184 or 187, a continuance, and a s. 190 sale.",
+   "conditions": [],
+   "overrides": [
+    {
+     "kind": "subjectTo",
+     "target": "192",
+     "words": "Subject to sections 192 and 242",
+     "note": "not encoded",
+     "targetEncoded": false
+    },
+    {
+     "kind": "subjectTo",
+     "target": "242",
+     "words": "Subject to sections 192 and 242",
+     "note": "not encoded",
+     "targetEncoded": false
+    },
+    {
+     "kind": "exception",
+     "target": "184(1)",
+     "words": "otherwise than under section 184 or 187",
+     "note": "short-form amalgamations give no dissent right",
+     "targetEncoded": true
+    },
+    {
+     "kind": "exception",
+     "target": "184(2)",
+     "words": "otherwise than under section 184 or 187",
+     "note": "short-form amalgamations give no dissent right",
+     "targetEncoded": true
+    },
+    {
+     "kind": "exception",
+     "target": "187",
+     "words": "otherwise than under section 184 or 187",
+     "note": "amalgamation with an extra-provincial wholly-owned subsidiary; not encoded",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "a holder of shares of any class of a corporation may dissent if the corporation resolves to",
+   "amounts": [],
+   "defLinks": []
+  },
+  {
+   "id": "bca-191-2",
+   "provision": "191(2)",
+   "sectionLabel": "191",
+   "kind": "permission",
+   "actor": "holder of a class or series",
+   "statement": "A holder of shares of a class or series entitled to vote under s. 176, other than under s. 176(1)(a), may dissent from the amendment.",
+   "conditions": [
+    "s. 192(7) removes the right where the amendment is effected under s. 192 (not encoded; the words are in s. 192, not here)"
+   ],
+   "overrides": [
+    {
+     "kind": "exception",
+     "target": "176(1)(a)",
+     "words": "other than section 176(1)(a)",
+     "note": "",
+     "targetEncoded": false
+    }
+   ],
+   "quote": "A holder of shares of any class or series of shares entitled to vote under section 176, other than section 176(1)(a), may dissent if the corporation resolves to amend its articles in a manner described in that section.",
+   "amounts": [],
+   "defLinks": []
+  }
+ ],
+ "variations": [
+  {
+   "ruleId": "bca-173-1",
+   "source": "articles",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-173-1",
+   "source": "usa",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-176-4",
+   "source": "articles",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-176-4",
+   "source": "usa",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-183-5",
+   "source": "articles",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-183-5",
+   "source": "usa",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-189-4",
+   "source": "articles",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-189-4",
+   "source": "usa",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-190-6",
+   "source": "articles",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-190-6",
+   "source": "usa",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-109-1",
+   "source": "usa",
+   "kind": "raiseOnly",
+   "words": "require a greater number of votes of directors or shareholders",
+   "viaRule": "bca-6-3"
+  },
+  {
+   "ruleId": "bca-109-1",
+   "source": "articles",
+   "kind": "raiseBarred",
+   "words": "may not require a greater number of votes of shareholders to remove a director",
+   "viaRule": "bca-6-4"
+  },
+  {
+   "ruleId": "bca-109-1",
+   "source": "usa",
+   "kind": "displace",
+   "words": "Subject to section 107(g) or a unanimous shareholder agreement",
+   "viaRule": ""
+  },
+  {
+   "ruleId": "bca-101-1",
+   "source": "usa",
+   "kind": "transfer",
+   "words": "Subject to any unanimous shareholder agreement",
+   "viaRule": ""
+  },
+  {
+   "ruleId": "bca-103-1",
+   "source": "articles",
+   "kind": "displace",
+   "words": "Unless the articles or bylaws of, or a unanimous shareholder agreement relating to, a corporation otherwise provide",
+   "viaRule": ""
+  },
+  {
+   "ruleId": "bca-103-1",
+   "source": "bylaws",
+   "kind": "displace",
+   "words": "Unless the articles or bylaws of, or a unanimous shareholder agreement relating to, a corporation otherwise provide",
+   "viaRule": ""
+  },
+  {
+   "ruleId": "bca-103-1",
+   "source": "usa",
+   "kind": "displace",
+   "words": "Unless the articles or bylaws of, or a unanimous shareholder agreement relating to, a corporation otherwise provide",
+   "viaRule": ""
+  },
+  {
+   "ruleId": "bca-106-4",
+   "source": "articles",
+   "kind": "enable",
+   "words": "If the articles so provide",
+   "viaRule": ""
+  },
+  {
+   "ruleId": "bca-138-1",
+   "source": "bylaws",
+   "kind": "displace",
+   "words": "Unless the bylaws otherwise provide",
+   "viaRule": ""
+  },
+  {
+   "ruleId": "bca-138-1",
+   "source": "articles",
+   "kind": "displace",
+   "words": "any provision permitted by this Act or by law to be set out in the bylaws",
+   "viaRule": "bca-6-2"
+  },
+  {
+   "ruleId": "bca-139-1",
+   "source": "articles",
+   "kind": "displace",
+   "words": "Unless the articles otherwise provide",
+   "viaRule": ""
+  }
+ ]
+}

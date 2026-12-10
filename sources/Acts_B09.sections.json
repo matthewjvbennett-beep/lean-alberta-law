@@ -1,0 +1,1658 @@
+{
+ "chapter": "Acts/B09",
+ "url": "https://kings-printer.alberta.ca/documents/Acts/B09.html",
+ "sha256": "4f3780047122d059aad4b0f390474097baf5c31c5dbdc5023dcf462f8ce2cae7",
+ "fetched": "2026-12-10",
+ "credit": "© Alberta King's Printer",
+ "note": "Extract for quote checking only. Not the official text.",
+ "sections": {
+  "1": [
+   {
+    "cls": "Section",
+    "text": "1 In this Act,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) “affairs” means the relationships among a corporation, its affiliates and the shareholders, directors and officers of those bodies corporate, but does not include the business carried on by those bodies corporate;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) “affiliate” means an affiliated body corporate within the meaning of section 2(1);"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b.1) “agent for service” means an agent for service appointed by a corporation under section 20.1 or by an extra-provincial corporation under section 288;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) “Alberta company” means a body corporate incorporated and registered under the Companies Act or any of its predecessors;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) “articles” means the original or restated articles of incorporation, articles of amendment, articles of amalgamation, articles of continuance, articles of reorganization, articles of arrangement, articles of dissolution and articles of revival and includes an amendment to any of them;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) “associate”, when used to indicate a relationship with any person, means"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) a body corporate of which that person beneficially owns or controls, directly or indirectly, shares or securities currently convertible into shares carrying more than 10% of the voting rights under all circumstances or under any circumstances that have occurred and are continuing, or a currently exercisable option or right to purchase those shares or those convertible securities,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) a partner of that person acting on behalf of the partnership of which they are partners,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iii) a trust or estate in which that person has a substantial interest or in respect of which that person serves as a trustee or in a similar capacity,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iv) a spouse or adult interdependent partner of that person, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(v) a relative of that person or of that person’s spouse or adult interdependent partner if that relative has the same residence as that person;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(f) “auditor” includes a partnership of auditors;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(g) “beneficial interest” means an interest arising out of the beneficial ownership of securities;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(h) “beneficial ownership” includes ownership through a trustee, legal representative, agent or other intermediary;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(i) “body corporate” includes a company or other body corporate wherever or however incorporated;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(j) “Canada corporation” means a body corporate incorporated by or under an Act of the Parliament of Canada;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(k) “Commission” means the Alberta Securities Commission;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(k.1) “contact information” includes a person’s address and, if requested by the Registrar, a person’s telephone number and email address;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(l) “corporation” means a body corporate incorporated or continued under this Act and not discontinued under this Act;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(m) “Court” means the Court of King’s Bench of Alberta;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(n) “debt obligation” means a bond, debenture, note or other evidence of indebtedness or guarantee of a corporation, whether secured or unsecured;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(o) “director” means a person occupying the position of director by whatever name called and “directors” and “board of directors” includes a single director;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(p) repealed 2021 c18 s2;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(p.1) “electronic means”, in respect of attending or holding a meeting, means a method of electronic or telephonic communication that enables all persons attending the meeting to hear and communicate with each other instantaneously, including, without limitation, teleconferencing and computer network-based or internet-based communication platforms;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(q) “Executive Director” means the Executive Director of the Commission as defined or otherwise provided for under the Securities Act;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(r) “extra‑provincial corporation” means a body corporate"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) incorporated otherwise than by or under an Act of the Legislature or an Ordinance of the Northwest Territories, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) incorporated by or under an Ordinance of the Northwest Territories and not subject to the legislative authority of the Province by section 16 of the Alberta Act (Canada);"
+   },
+   {
+    "cls": "Clause",
+    "text": "(s) “incorporator” means a person who signs articles of incorporation;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(t) “individual” means a natural person;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(u) “liability” includes a debt of a corporation arising under section 41, 191(19) or 242(3)(g) or (h);"
+   },
+   {
+    "cls": "Clause",
+    "text": "(v) “Minister” means the Minister determined under section 16 of the Government Organization Act as the Minister responsible for this Act;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(w) “ordinary resolution” means a resolution"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) passed by a majority of the votes cast by the shareholders who voted in respect of that resolution, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) signed by all the shareholders entitled to vote on that resolution;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(x) “person” includes an individual, partnership, association, body corporate, trustee, executor, administrator or legal representative;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(y) “prescribed” means prescribed by the regulations;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(z) “professional corporation” means a corporation that has the words “Professional Corporation”, whether or not a professional descriptor is inserted between the words “Professional” and “Corporation”, as the last words of its name;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(aa) “redeemable share” means a share issued by a corporation that the corporation, by its articles"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) is required to purchase or redeem at a specified time or on the happening of a certain event,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) is required to purchase or redeem on the demand of a shareholder, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iii) may purchase or redeem on demand of the corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "and includes a share issued by a corporation that is purchased or redeemed by a combination of any of the methods referred to in subclauses (i) to (iii);"
+   },
+   {
+    "cls": "Clause",
+    "text": "(aa.1) “registered form” means registered form as defined in the Securities Transfer Act;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(bb) “Registrar” means the Registrar of Corporations or a Deputy Registrar of Corporations appointed under section 263;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(cc) “Registrar’s periodical” means the periodical referred to in section 264;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(cc.01) “reporting issuer” means a corporation that is a reporting issuer as defined in the Securities Act, or a corporation that is a reporting issuer or a substantially similar corporation under the laws of another jurisdiction in Canada;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(cc.1) “resident Albertan” means an individual who is"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) a Canadian citizen ordinarily resident in Alberta, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) a permanent resident within the meaning of the Immigration and Refugee Protection Act (Canada) and ordinarily resident in Alberta;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(dd) “resident Canadian” means an individual who is"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) a Canadian citizen ordinarily resident in Canada,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) a Canadian citizen not ordinarily resident in Canada who is a member of a prescribed class of persons, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iii) a permanent resident within the meaning of the Immigration and Refugee Protection Act (Canada) and ordinarily resident in Canada;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(ee) “security” means a share of any class or series of shares or a debt obligation of a corporation and includes a certificate evidencing such a share or debt obligation;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(ff) “security interest” means an interest in or charge on property of a corporation to secure payment of a debt or performance of any other obligation of the corporation;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(gg) “send” includes deliver;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(hh) “series” means, in relation to shares, a division of a class of shares;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(ii) “special resolution” means a resolution passed by a majority of not less than 2/3 of the votes cast by the shareholders who voted in respect of that resolution or signed by all the shareholders entitled to vote on that resolution;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(ii.1) “spouse” means the spouse of a married person but does not include a spouse who is living separate and apart from the person if the person and spouse have separated pursuant to a written separation agreement or if their support obligations and family property have been dealt with by a court order;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(jj) “unanimous shareholder agreement” means"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) a written agreement to which all the shareholders of a corporation are or are deemed to be parties, whether or not any other person is also a party, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) a written declaration by a person who is the beneficial owner of all the issued shares of a corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "that provides for any of the matters enumerated in section 146(1);"
+   },
+   {
+    "cls": "Clause",
+    "text": "(kk) “unlimited liability corporation” means a corporation whose shareholders have unlimited liability for any liability, act or default of the corporation, as set out in section 15.2."
+   }
+  ],
+  "6": [
+   {
+    "cls": "Section",
+    "text": "6(1) Subject to section 15.3, articles of incorporation shall be in the form required by the Registrar and shall set out, in respect of the proposed corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the name of the corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the classes and any maximum number of shares that the corporation is authorized to issue, and"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) if there are 2 or more classes of shares, the special rights, privileges, restrictions and conditions attaching to each class of shares, and"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) if a class of shares may be issued in series, the authority given to the directors to fix the number of shares in, and to determine the designation of each series, and the rights, privileges, restrictions and conditions attaching to the shares of each series,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) if the right to transfer shares of the corporation is to be restricted, a statement that the right to transfer shares is restricted and either"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) a statement of the nature of the restrictions, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) a statement that the nature of the restrictions appears in a unanimous shareholder agreement,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) the number of directors or, subject to section 107(a), the minimum and maximum number of directors of the corporation, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) any restrictions on the businesses that the corporation may carry on."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) The articles may set out any provision permitted by this Act or by law to be set out in the bylaws of the corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Subject to subsection (4), if the articles or a unanimous shareholder agreement require a greater number of votes of directors or shareholders than that required by the Act to effect any action, the provisions of the articles or of the unanimous shareholder agreement prevail."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) The articles may not require a greater number of votes of shareholders to remove a director than the number required by section 109."
+   }
+  ],
+  "27": [
+   {
+    "cls": "Section",
+    "text": "27(1) Subject to the articles, the bylaws and any unanimous shareholder agreement and to section 30, shares may be issued at the times and to the persons and for the consideration that the directors determine."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Shares issued by a corporation are non‑assessable and the holders are not liable to the corporation or to its creditors in respect of those shares."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) A share shall not be issued until the consideration for the share is fully paid in money or in property or past service that is not less in value than the fair equivalent of the money that the corporation would have received if the share had been issued for money."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) In determining whether property or past service is the fair equivalent of a money consideration, the directors may take into account reasonable charges and expenses of organization and reorganization and payments for property and past services reasonably expected to benefit the corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) For the purposes of this section, “property” does not include a promissory note or promise to pay given by a person buying a share or a person who deals not at arm’s length, within the meaning of that expression in the Income Tax Act (Canada), with a person buying a share."
+   }
+  ],
+  "27.1": [
+   {
+    "cls": "Section",
+    "text": "27.1(1) Where the only issued shares of a corporation are of one class, the directors may authorize the splitting of the shares by resolution."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Where a corporation has issued more than one class of shares, each class of shareholder shall vote separately on a special resolution to approve the proposed splitting of the shares of any class."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Where the directors have authorized the splitting of shares under subsection (1), they must notify the shareholders within 60 days in accordance with section 255 of the manner in which the issued shares have been split."
+   }
+  ],
+  "101": [
+   {
+    "cls": "Section",
+    "text": "101(1) Subject to any unanimous shareholder agreement, the directors shall manage or supervise the management of the business and affairs of a corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A corporation shall have one or more directors but a reporting issuer whose shares are held by more than one person shall have not fewer than 3 directors, at least 2 of whom are not officers or employees of the corporation or its affiliates."
+   }
+  ],
+  "102": [
+   {
+    "cls": "Section",
+    "text": "102(1) Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide, the directors may, by resolution, make, amend or repeal any bylaws that regulate the business or affairs of the corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) The directors shall submit a bylaw, or an amendment or a repeal of a bylaw, made under subsection (1) to the shareholders at the next meeting of shareholders, and the shareholders may, by ordinary resolution, confirm, reject or amend the bylaw, amendment or repeal."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) A bylaw, or an amendment or a repeal of a bylaw, is effective from the date of the resolution of the directors under subsection (1) until it is confirmed, confirmed as amended or rejected by the shareholders under subsection (2) or until it ceases to be effective under subsection (4) and, if the bylaw is confirmed or confirmed as amended, it continues in effect in the form in which it was so confirmed."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) If a bylaw, or an amendment or a repeal of a bylaw, is rejected by the shareholders, or if the directors do not submit a bylaw, or an amendment or a repeal of a bylaw, to the shareholders as required under subsection (2), the bylaw, amendment or repeal ceases to be effective and no subsequent resolution of the directors to make, amend or repeal a bylaw having substantially the same purpose or effect is effective until it is confirmed or confirmed as amended by the shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) A shareholder entitled to vote at an annual meeting of shareholders may in accordance with section 136 make a proposal to make, amend or repeal a bylaw."
+   }
+  ],
+  "103": [
+   {
+    "cls": "Section",
+    "text": "103(1) Unless the articles or bylaws of, or a unanimous shareholder agreement relating to, a corporation otherwise provide, the directors of a corporation may, without authorization of the shareholders,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) borrow money on the credit of the corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) issue, reissue, sell or pledge debt obligations of the corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) subject to section 45, give a guarantee on behalf of the corporation to secure performance of an obligation of any person, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) mortgage, hypothecate, pledge or otherwise create a security interest in all or any property of the corporation, owned or subsequently acquired, to secure any obligation of the corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Notwithstanding sections 115(3) and 121(a), unless the articles or bylaws of or a unanimous shareholder agreement relating to a corporation otherwise provide, the directors may, by resolution, delegate the powers referred to in subsection (1) to a director, a committee of directors or an officer."
+   }
+  ],
+  "106": [
+   {
+    "cls": "Section",
+    "text": "106(1) At the time of sending articles of incorporation, the incorporators shall send to the Registrar a notice of directors in the form required by the Registrar."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Each director named in the notice referred to in subsection (1) holds office from the issue of the certificate of incorporation until the first meeting of shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Subject to subsection (9)(a) and section 107, shareholders of a corporation shall, by ordinary resolution at the first meeting of shareholders and at each succeeding annual meeting at which an election of directors is required, elect directors to hold office for a term expiring not later than the close of the next annual meeting of shareholders following the election."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) If the articles so provide, the directors may, between annual general meetings, appoint one or more additional directors of the corporation to serve until the next annual general meeting, but the number of additional directors shall not at any time exceed 1/3 of the number of directors who held office at the expiration of the last annual meeting of the corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) It is not necessary that all directors elected at a meeting of shareholders hold office for the same term."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) A director not elected for an expressly stated term ceases to hold office at the close of the first annual meeting of shareholders following the director’s election."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(7) Notwithstanding subsections (2), (3) and (6), if directors are not elected at a meeting of shareholders, the incumbent directors continue in office until their successors are elected."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(8) If a meeting of shareholders fails to elect the number or the minimum number of directors required by the articles by reason of the disqualification or death of any candidate, the directors elected at that meeting may exercise all the powers of the directors if the number of directors so elected constitutes a quorum."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(9) The articles or a unanimous shareholder agreement may provide for the election or appointment of a director or directors"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) for terms expiring not later than the close of the 3rd annual meeting of shareholders following the election, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) by creditors or employees of the corporation or by a class or classes of those creditors or employees."
+   }
+  ],
+  "109": [
+   {
+    "cls": "Section",
+    "text": "109(1) Subject to section 107(g) or a unanimous shareholder agreement, the shareholders of a corporation may by ordinary resolution at a special meeting remove any director or directors from office."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) If the holders of any class or series of shares of a corporation have an exclusive right to elect one or more directors, a director so elected may only be removed by an ordinary resolution at a meeting of the shareholders of that class or series."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Subject to section 107(b) to (e), a vacancy created by the removal of a director may be filled at the meeting of the shareholders at which the director is removed or, if not so filled, may be filled under section 111."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) A director elected or appointed under section 106(9) may be removed only by those persons having the power to elect or appoint that director."
+   }
+  ],
+  "114": [
+   {
+    "cls": "Section",
+    "text": "114(1) Unless the bylaws, articles or other governing documents expressly provide otherwise,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) a director may attend a meeting of directors by electronic means,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) a meeting of directors may be held entirely by electronic means, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) a director attending a meeting by electronic means under clause (a) or (b) is deemed to be present in person at that meeting."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Subject to the articles or bylaws, a majority of the number of directors appointed constitutes a quorum at any meeting of directors, and, notwithstanding any vacancy among the directors, a quorum of directors may exercise all the powers of the directors."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3), (4) Repealed 2020 c25 s1."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4.1) A notice of a meeting of directors shall specify the date and time at which the meeting will be held and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the location at which the meeting will be held, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) in the case of a meeting that is to be held, or that a director may attend, by electronic means, the information required for attendees to access the meeting."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) A notice of a meeting of directors shall specify any matter referred to in section 115(3) that is to be dealt with at the meeting but, unless the bylaws otherwise provide, need not specify the purpose or the business to be transacted at the meeting."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) A director may in any manner waive a notice of a meeting of directors, and attendance of a director at a meeting of directors is a waiver of notice of the meeting, except when a director attends a meeting for the express purpose of objecting to the transaction of any business on the ground that the meeting is not lawfully called."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(7) Notice of an adjourned meeting of directors is not required to be given if the date, time and place of the adjourned meeting is announced at the original meeting."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(8) If a corporation has only one director, that director may constitute a meeting."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(9) Repealed 2021 c3 s1."
+   }
+  ],
+  "115": [
+   {
+    "cls": "Section",
+    "text": "115(1) The directors of a corporation may appoint from their number a managing director or a committee of directors and delegate to the managing director or committee any of the powers of the directors."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Repealed 2020 c25 s1."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Notwithstanding subsection (1), no managing director and no committee of directors has authority to"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) submit to the shareholders any question or matter requiring the approval of the shareholders,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) fill a vacancy among the directors or in the office of auditor,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b.1) appoint additional directors,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) issue securities except in the manner and on the terms authorized by the directors,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) declare dividends,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) purchase, redeem or otherwise acquire shares issued by the corporation, except in the manner and on the terms authorized by the directors,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(f) pay a commission referred to in section 42,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(g) approve a management proxy circular referred to in Part 12,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(h) approve any financial statements referred to in section 155, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(i) adopt, amend or repeal bylaws."
+   }
+  ],
+  "117": [
+   {
+    "cls": "Section",
+    "text": "117(1) Subject to the articles, the bylaws or a unanimous shareholder agreement, a resolution in writing, signed by all the directors entitled to vote on that resolution at a meeting of directors or committee of directors, is as valid as if it had been passed at a meeting of directors or committee of directors."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A resolution in writing dealing with all matters required by this Act to be dealt with at a meeting of directors, and signed by all the directors entitled to vote at that meeting, satisfies all the requirements of this Act relating to meetings of directors."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) A copy of every resolution referred to in subsection (1) must be kept with the minutes of the proceedings of the directors or committee of directors."
+   }
+  ],
+  "120": [
+   {
+    "cls": "Section",
+    "text": "120(1) A director or officer of a corporation who"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) is a party to a material contract or material transaction or proposed material contract or proposed material transaction with the corporation, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) is a director or an officer of or has a material interest in any person who is a party to a material contract or material transaction or proposed material contract or proposed material transaction with the corporation,"
+   },
+   {
+    "cls": "Subsection",
+    "text": "shall disclose in writing to the corporation or request to have entered in the minutes of meetings of directors the nature and extent of the director’s or officer’s interest."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(1.1) This section applies to a person acting in the capacity of a director or officer of a corporation as if that person were a director or officer."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Subject to subsection (3), the disclosure required by subsection (1) shall be made, in the case of a director,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) at the meeting at which a proposed contract or transaction is first considered,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) if the director was not interested in a proposed contract or transaction at the time of the meeting referred to in clause (a), at the first meeting after the director becomes so interested,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) if the director becomes interested after a contract or transaction is made, at the first meeting after the director becomes so interested, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) if a person who is interested in a contract or transaction later becomes a director, at the first meeting after the director becomes a director."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Where a proposed contract or transaction is dealt with by resolution under section 117 instead of at a meeting, the disclosure that would otherwise be required to be made in accordance with subsection (2)(a) or (b) shall be made"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) forthwith on receipt of the resolution, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) if the director was not interested in the proposed contract or transaction at the time of receipt of the resolution, at the first meeting after the director becomes so interested."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) The disclosure required by subsection (1) shall be made, in the case of an officer who is not a director,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) forthwith after the officer becomes aware that the contract or transaction or proposed contract or transaction is to be considered or has been considered at a meeting of directors,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) if the officer becomes interested after a contract or transaction is made, forthwith after the officer becomes so interested, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) if a person who is interested in a contract or transaction later becomes an officer, forthwith after the officer becomes an officer."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) If a material contract or material transaction or proposed material contract or proposed material transaction is one that, in the ordinary course of the corporation’s business, would not require approval by the directors or shareholders, a director or officer shall disclose in writing to the corporation, or request to have entered in the minutes of meetings of directors, the nature and extent of the director’s or officer’s interest forthwith after the director or officer becomes aware of the contract or transaction or proposed contract transaction."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) A director referred to in subsection (1) shall not vote on any resolution to approve the contract or transaction unless the contract or transaction is"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) a contract or transaction in which, but only to the extent that, the director undertakes an obligation or obligations for the benefit of the corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) a contract or transaction relating primarily to the director’s remuneration as a director, officer, employee or agent of the corporation or an affiliate,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) a contract or transaction for indemnity or insurance under section 124, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) a contract or transaction with an affiliate."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(7) For the purpose of this section, a general notice to the directors by a director or officer is a sufficient disclosure of interest in relation to any contract or transaction made between the corporation and a person in which the director has a material interest or of which the director is a director or officer if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the notice declares the director is a director or officer of or has a material interest in the person and is to be regarded as interested in any contract or transaction made or to be made by the corporation with that person, and states the nature and extent of the director’s interest,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) at the time disclosure would otherwise be required under subsection (2), (3), (4) or (5), as the case may be, the extent of the director’s interest in that person is not greater than that stated in the notice, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) the notice is given within the 12‑month period immediately preceding the time at which disclosure would otherwise be required under subsection (2), (3), (4) or (5), as the case may be."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(8) If a material contract or material transaction is made between a corporation and one or more of its directors or officers, or between a corporation and another person of which a director or officer of the corporation is a director or officer or in which the director or officer has a material interest,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the contract or transaction is neither void nor voidable by reason only of that relationship, or by reason only that a director with an interest in the contract or transaction is present at or is counted to determine the presence of a quorum at a meeting of directors or committee of directors that authorized the contract or transaction, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) a director or officer or former director or officer of the corporation to whom a profit accrues as a result of the making of the contract or transaction is not liable to account to the corporation for that profit by reason only of holding office as a director or officer,"
+   },
+   {
+    "cls": "Subsection",
+    "text": "if the director or officer disclosed the director’s or officer’s interest in accordance with subsection (2), (3), (4), (5) or (7), as the case may be, and the contract or transaction was approved by the directors or the shareholders and it was reasonable and fair to the corporation at the time it was approved."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(8.1) Even if the conditions of subsection (8) are not met, a director or officer acting honestly and in good faith is not accountable to the corporation or to its shareholders for any profit realized from a material contract or material transaction for which disclosure is required under subsection (1), and the material contract or material transaction is not void or voidable by reason only of the interest of the director or officer in the material contract or material transaction, if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the material contract or material transaction was approved or confirmed by special resolution at a meeting of the shareholders,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) disclosure of the interest was made to the shareholders in a manner sufficient to indicate its nature before the material contract or material transaction was approved or confirmed, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) the material contract or material transaction was reasonable and fair to the corporation when it was approved or confirmed."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(9) If a director or an officer of a corporation fails to comply with this section, a Court may, on application of the corporation or any of its shareholders, set aside the material contract or material transaction on any terms that it thinks fit, or require the director or officer to account to the corporation for any profit or gain realized on it, or both."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(10) This section is subject to any unanimous shareholder agreement."
+   }
+  ],
+  "121": [
+   {
+    "cls": "Section",
+    "text": "121 Subject to the articles, the bylaws or any unanimous shareholder agreement,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the directors may designate the offices of the corporation, appoint as officers individuals of full capacity, specify their duties and delegate to them powers to manage the business and affairs of the corporation, except powers to do anything referred to in section 115(3),"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) a director may be appointed to any office of the corporation, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) 2 or more offices of the corporation may be held by the same person."
+   }
+  ],
+  "138": [
+   {
+    "cls": "Section",
+    "text": "138(1) Unless the bylaws otherwise provide, a quorum of shareholders is present at a meeting of shareholders, irrespective of the number of persons actually present at the meeting, if the holder or holders of a majority of the shares entitled to vote at the meeting are present in person or represented by proxy."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) If a quorum is present at the opening of a meeting of shareholders, the shareholders present may, unless the bylaws otherwise provide, proceed with the business of the meeting, notwithstanding that a quorum is not present throughout the meeting."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) If a quorum is not present at the opening of a meeting of shareholders, the shareholders present may adjourn the meeting to a fixed time and place but may not transact any other business."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) If a corporation has only one shareholder, or only one holder of any class or series of shares, the shareholder present in person or by proxy constitutes a meeting."
+   }
+  ],
+  "139": [
+   {
+    "cls": "Section",
+    "text": "139(1) Unless the articles otherwise provide, each share of a corporation entitles the holder of it to one vote at a meeting of shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) If a body corporate or association is a shareholder of a corporation, the corporation shall recognize any individual authorized by a resolution of the directors or governing body of the body corporate or association to represent it at meetings of shareholders of the corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) An individual authorized under subsection (2) may exercise on behalf of the body corporate or association the individual represents all the powers it could exercise if it were an individual shareholder."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) Unless the bylaws otherwise provide, if 2 or more persons hold shares jointly, one of those holders present at a meeting of shareholders may in the absence of the others vote the shares, but if 2 or more of those persons who are present, in person or by proxy, vote, they shall vote as one on the shares jointly held by them."
+   }
+  ],
+  "141": [
+   {
+    "cls": "Section",
+    "text": "141(1) A resolution in writing signed by all the shareholders entitled to vote on that resolution is as valid as if it had been passed at a meeting of shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A resolution in writing dealing with all matters required by this Act to be dealt with at a meeting of shareholders, and signed by all the shareholders entitled to vote at that meeting, satisfies all the requirements of this Act relating to meetings of shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2.1) Where a corporation is not a reporting issuer, a resolution in writing signed by the holders of at least 2/3 of the shares entitled to vote on that resolution or at that meeting is sufficient for the purposes of subsections (1) and (2)."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) A copy of every resolution referred to in subsection (1) or (2) shall be kept with the minutes of the meetings of shareholders."
+   }
+  ],
+  "146": [
+   {
+    "cls": "Section",
+    "text": "146(1) A unanimous shareholder agreement may provide for any or all of the following:"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the regulation of the rights and liabilities of the shareholders, as shareholders, among themselves or between themselves and any other party to the agreement;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the regulation of the election of directors;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) the management of the business and affairs of the corporation, including the restriction or abrogation, in whole or in part, of the powers of the directors;"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) any other matter that may be contained in a unanimous shareholder agreement pursuant to any other provision of this Act."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) If a unanimous shareholder agreement is in effect at the time a share is issued by a corporation to a person other than an existing shareholder,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) that person is deemed to be a party to the agreement whether or not the person had actual knowledge of it when the share certificate was issued,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the issue of the share certificate does not operate to terminate the agreement, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) if that person is a bona fide purchaser without actual knowledge of the unanimous shareholder agreement, that person may rescind the contract under which the shares were acquired by giving a notice to that effect to the corporation within a reasonable time after the person receives actual knowledge of the unanimous shareholder agreement."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) If a unanimous shareholder agreement is in effect when a person who is not a party to the agreement acquires a share of a corporation, other than under subsection (2),"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the person who acquired the share is deemed to be a party to the agreement whether or not the person had actual knowledge of it when the person acquired the share, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) neither the acquisition of the share nor the registration of that person as a shareholder operates to terminate the agreement."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) If"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) a person referred to in subsection (3) is a protected purchaser as defined in the Securities Transfer Act and did not have actual knowledge of the unanimous shareholder agreement, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the person’s transferor’s share certificate did not contain a reference to the unanimous shareholder agreement,"
+   },
+   {
+    "cls": "Subsection",
+    "text": "that person may, within 30 days after the person acquires actual knowledge of the existence of the agreement, send to the corporation a notice of objection to the agreement."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) If a person sends a notice of objection under subsection (4),"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the person is entitled to be paid by the corporation the fair value of the shares held by the person, determined as of the close of business on the day on which the person became a shareholder, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) section 191(4) and (6) to (20) apply, with the necessary changes, as if the notice of objection under subsection (4) were a written objection sent to the corporation under section 191(5)."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) A transferee who is entitled to be paid the fair value of the transferee’s shares under subsection (5) also has the right to recover from the transferor by action the amount by which the value of the consideration paid for the transferee’s shares exceeds the fair value of those shares."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(7) A shareholder who is a party or is deemed to be a party to a unanimous shareholder agreement has all the rights, powers and duties and incurs all the liabilities, subject to any defences available to a director of the corporation, of a director of the corporation to which the agreement relates to the extent that the agreement restricts the powers of the directors to manage the business and affairs of the corporation, and the directors are thereby relieved of their duties and liabilities, including any liabilities under section 119 or any other enactment, to the same extent."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(8) A unanimous shareholder agreement may not be amended without the written consent of all those who are shareholders at the effective date of the amendment."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(9) A unanimous shareholder agreement may exclude the application to the agreement of all but not part of this section."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(10) Nothing in this section prevents shareholders from fettering their discretion when exercising the powers of directors under a unanimous shareholder agreement."
+   }
+  ],
+  "173": [
+   {
+    "cls": "Section",
+    "text": "173(1) Subject to sections 176 and 177, the articles of a corporation may by special resolution be amended to"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) change its name, subject to section 12,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) add, change or remove any restriction on the business or businesses that the corporation may carry on,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b.1) waive, or modify or revoke a waiver, in an interest, expectancy or offer under section 16.1,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) change any maximum number of shares that the corporation is authorized to issue,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) create new classes of shares,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) change the designation of all or any of its shares, and add, change or remove any rights, privileges, restrictions and conditions, including rights to accrued dividends, in respect of all or any of its shares, whether issued or unissued,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(f) change the shares of any class or series, whether issued or unissued, into a different number of shares of the same class or series or into the same or a different number of shares of other classes or series,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(g) divide a class of shares, whether issued or unissued, into series and fix the number of shares in each series and the rights, privileges, restrictions and conditions of that series,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(h) cancel a class or series of shares where there are no issued or outstanding shares of that class or series,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(i) authorize the directors to divide any class of unissued shares into series and fix the number of shares in each series and the rights, privileges, restrictions and conditions of that series,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(j) authorize the directors to change the rights, privileges, restrictions and conditions attached to unissued shares of any series,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(k) revoke, diminish or enlarge any authority conferred under clauses (i) and (j),"
+   },
+   {
+    "cls": "Clause",
+    "text": "(l) increase or decrease the number of directors or the minimum or maximum number of directors, subject to sections 107 and 112,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(m) subject to section 48(8), add, change or remove restrictions on the transfer of shares,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(m.1) add or remove an express statement establishing the unlimited liability of shareholders as set out in section 15.2, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(n) add, change or remove any other provision that is permitted by this Act to be set out in the articles."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) The directors of a corporation may, if authorized by the shareholders in the special resolution effecting an amendment under this section, revoke the resolution before it is acted on without further approval of the shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Notwithstanding subsection (1), but subject to section 12, where a corporation has a designating number as a name, the directors may amend its articles to change that name to a verbal name."
+   }
+  ],
+  "176": [
+   {
+    "cls": "Section",
+    "text": "176(1) The holders of shares of a class or, subject to subsection (2), of a series are entitled to vote separately as a class or series on a proposal to amend the articles to"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) increase or decrease the maximum number of authorized shares of that class,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) increase the maximum number of authorized shares of a class having rights or privileges equal or superior to the rights or privileges attached to the shares of that class,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) effect an exchange, reclassification or cancellation of all or part of the shares of that class,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) add, change or remove the rights, privileges, restrictions or conditions attached to the shares of that class and, without limiting the generality of the foregoing,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) remove or change prejudicially rights to accrued dividends or rights to cumulative dividends,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) add, remove or change prejudicially redemption rights,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iii) reduce or remove a dividend preference or a liquidation preference, or"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iv) add, remove or change prejudicially conversion privileges, options, voting, transfer or pre‑emptive rights, rights to acquire securities of a corporation or sinking fund provisions,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) increase the rights or privileges of any class of shares having rights or privileges equal or superior to the rights or privileges attached to the shares of that class,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(f) create a new class of shares having rights or privileges equal or superior to the rights or privileges attached to the shares of that class,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(g) make the rights or privileges of any class of shares having rights or privileges inferior to the rights or privileges of the shares of that class equal or superior to the rights or privileges of the shares of that class,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(h) effect an exchange or create a right of exchange of all or part of the shares of another class into the shares of that class, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(i) constrain the issue or transfer of the shares of that class or extend or remove that constraint."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) The holders of a series of shares of a class are entitled to vote separately as a series under subsection (1) only if the series is affected by an amendment in a manner different from other shares of the same class."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Subsection (1) applies whether or not shares of a class or series otherwise carry the right to vote."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) A proposed amendment to the articles referred to in subsection (1) is adopted when the holders of the shares of each class or series entitled to vote separately on the amendment as a class or series have approved the amendment by a special resolution."
+   }
+  ],
+  "180": [
+   {
+    "cls": "Section",
+    "text": "180(1) A corporation may at any time, and shall when reasonably so directed by the Registrar, restate the articles of incorporation as amended."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A restatement of articles"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) may be done by a resolution of the directors where the restatement only consolidates previous amendments or is done in conjunction with an amendment that the directors are authorized to make without a special resolution, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) must be done by special resolution in all other cases."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Restated articles of incorporation in the form required by the Registrar must be sent to the Registrar."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) On receipt of restated articles of incorporation, the Registrar shall issue a certificate of registration of restated articles in accordance with section 267."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) Restated articles of incorporation are effective on the date shown in the certificate of registration of restated articles and supersede the original articles of incorporation and all amendments to them."
+   }
+  ],
+  "183": [
+   {
+    "cls": "Section",
+    "text": "183(1) The directors of each amalgamating corporation shall submit the amalgamation agreement for approval to a meeting of the holders of shares of the amalgamating corporation of which they are directors and, subject to subsection (4), to the holders of each class or series of those shares."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A notice of a meeting of shareholders complying with section 134 shall be sent in accordance with that section to each shareholder of each amalgamating corporation and shall"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) include or be accompanied with a copy or summary of the amalgamation agreement, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) state that a dissenting shareholder is entitled to be paid the fair value of the shareholder’s shares in accordance with section 191, but failure to make that statement does not invalidate an amalgamation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Each share of an amalgamating corporation carries the right to vote in respect of an amalgamation whether or not it otherwise carries the right to vote."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) The holders of shares of a class or series of shares of an amalgamating corporation are entitled to vote separately as a class or series in respect of an amalgamation if the amalgamation agreement contains a provision that, if contained in a proposed amendment to the articles, would entitle those holders to vote as a class or series under section 176."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) Subject to subsection (4), an amalgamation agreement is adopted when the shareholders of each amalgamating corporation have approved of the amalgamation by special resolutions."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) An amalgamation agreement may provide that at any time before the issue of a certificate of amalgamation the agreement may be terminated by the directors of an amalgamating corporation, notwithstanding approval of the agreement by the shareholders of all or any of the amalgamating corporations."
+   }
+  ],
+  "184": [
+   {
+    "cls": "Section",
+    "text": "184(1) A holding corporation and one or more of its wholly‑owned subsidiary corporations may amalgamate and continue as one corporation without complying with sections 182 and 183 if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the amalgamation is approved by a resolution of the directors of each amalgamating corporation, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the resolutions provide that"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) the shares of each amalgamating subsidiary corporation shall be cancelled without any repayment of capital in respect of those shares,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) except as may be prescribed, the articles of amalgamation will be the same as the articles of incorporation of the amalgamating holding corporation,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iii) no securities shall be issued by the amalgamated corporation in connection with the amalgamation, and"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iv) the stated capital of the amalgamated corporation shall be the same as the stated capital of the amalgamating holding corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Two or more wholly‑owned subsidiary corporations of the same holding body corporate may amalgamate and continue as one corporation without complying with sections 182 and 183 if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the amalgamation is approved by a resolution of the directors of each amalgamating corporation, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the resolutions provide that"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(i) the shares of all but one of the amalgamating subsidiary corporations shall be cancelled without any repayment of capital in respect of those shares,"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(ii) except as may be prescribed, the articles of amalgamation will be the same as the articles of incorporation of the amalgamating subsidiary corporation whose shares are not cancelled, and"
+   },
+   {
+    "cls": "Subclause",
+    "text": "(iii) the stated capital of the amalgamating subsidiary corporations whose shares are cancelled shall be added to the stated capital of the amalgamating subsidiary corporation whose shares are not cancelled."
+   }
+  ],
+  "187": [
+   {
+    "cls": "Section",
+    "text": "187(1) A corporation may amalgamate with an extra‑provincial corporation and continue as one corporation under this Act if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the extra‑provincial corporation is authorized to amalgamate with the corporation by the laws of the jurisdiction in which the extra‑provincial corporation is incorporated, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) one is the wholly‑owned subsidiary of the other."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) Subsection (1) does not apply if the corporation is a professional corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) A corporation and an extra‑provincial corporation proposing to amalgamate shall enter into an amalgamation agreement setting out the terms and means of effecting the amalgamation and, in particular,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) providing for the matters enumerated in section 182(1)(a), (b) and (g),"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) providing that the shares of the wholly‑owned subsidiary shall be cancelled without any repayment of capital in respect of those shares, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) providing that no securities shall be issued by the amalgamated corporation in connection with the amalgamation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) An amalgamation under this section is adopted when"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the agreement is approved by the directors of the corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the agreement is approved by whichever body is required under the laws of the jurisdiction of incorporation of the extra‑provincial corporation to approve it, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) the extra‑provincial corporation has otherwise complied with the law of the jurisdiction in which it is incorporated."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) An amalgamation agreement under this section may provide that at any time before the issue of a certificate of amalgamation, the agreement may be terminated by the directors of the corporation or the directors or comparable governing body of the extra‑provincial corporation, notwithstanding any previous approval of the agreement."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) Sections 185 and 186 apply to an amalgamation under this section as if both of the amalgamating bodies corporate were corporations except that the notice referred to in section 185(3)(b) shall also be published or distributed in each jurisdiction outside Canada where either body corporate carries on business."
+   }
+  ],
+  "189": [
+   {
+    "cls": "Section",
+    "text": "189(1) Subject to subsection (9), a corporation may, if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) it is authorized by the shareholders in accordance with this section, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the Registrar approves the proposed continuance in another jurisdiction on being satisfied that the continuance will not adversely affect creditors or shareholders of the corporation,"
+   },
+   {
+    "cls": "Subsection",
+    "text": "apply to the appropriate official or public body of another jurisdiction requesting that the corporation be continued as if it had been incorporated under the laws of that other jurisdiction."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A notice of a meeting of shareholders that complies with section 134 and states that a dissenting shareholder is entitled to be paid the fair value of the shareholder’s shares in accordance with section 191 shall be sent in accordance with section 134 to each shareholder, but failure to include that statement does not invalidate a discontinuance under this Act."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) Each share of the corporation carries the right to vote in respect of a continuance whether or not it otherwise carries the right to vote."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) An application for continuance becomes authorized when the shareholders voting on it have approved of the continuance by a special resolution."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) The directors of a corporation may, if authorized by the shareholders at the time of approving an application for continuance under this section, abandon the application without further approval of the shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) On receipt of notice satisfactory to the Registrar that the corporation has met the requirements of subsection (1) and that the corporation has been continued under the laws of another jurisdiction, the Registrar shall file the notice and issue a certificate of discontinuance."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(7) Section 267 applies with the necessary changes to the notice filed under subsection (6) as though the notice were articles that conform to law."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(8) On the date shown in the certificate of discontinuance, the corporation becomes an extra‑provincial corporation as if it had been incorporated under the laws of the other jurisdiction."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(9) A corporation shall not be continued as a body corporate under the laws of another jurisdiction unless those laws provide in effect that"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the property of the corporation continues to be the property of the body corporate,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the body corporate continues to be liable for the obligations of the corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) an existing cause of action, claim or liability to prosecution is unaffected,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) a civil, criminal or administrative action or proceeding pending by or against the corporation may be continued to be prosecuted by or against the body corporate, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) a conviction against, or ruling, order or judgment in favour of or against the corporation may be enforced by or against the body corporate."
+   }
+  ],
+  "190": [
+   {
+    "cls": "Section",
+    "text": "190(1) A sale, lease or exchange of all or substantially all the property of a corporation other than in the ordinary course of business of the corporation requires the approval of the shareholders in accordance with subsections (2) to (6)."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A notice of meeting of shareholders complying with section 134 shall be sent in accordance with that section to each shareholder and shall"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) include or be accompanied with a copy or summary of the agreement of sale, lease or exchange, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) state that a dissenting shareholder is entitled to be paid the fair value of the shareholder’s shares in accordance with section 191, but failure to make that statement does not invalidate a sale, lease or exchange referred to in subsection (1)."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) At the meeting referred to in subsection (2), the shareholders may authorize the sale, lease or exchange and may fix or authorize the directors to fix any of its terms and conditions."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) Each share of the corporation carries the right to vote in respect of a sale, lease or exchange referred to in subsection (1) whether or not it otherwise carries the right to vote."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) The holders of shares of a class or series of shares of the corporation are entitled to vote separately as a class or series in respect of a sale, lease or exchange referred to in subsection (1) only if that class or series is affected by the sale, lease or exchange in a manner different from the shares of another class or series."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) A sale, lease or exchange referred to in subsection (1) is adopted when the holders of each class or series entitled to vote on it have approved of the sale, lease or exchange by a special resolution."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(7) The directors of a corporation may, if authorized by the shareholders approving a proposed sale, lease or exchange, and subject to the rights of third parties, abandon the sale, lease or exchange without further approval of the shareholders."
+   }
+  ],
+  "191": [
+   {
+    "cls": "Section",
+    "text": "191(1) Subject to sections 192 and 242, a holder of shares of any class of a corporation may dissent if the corporation resolves to"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) amend its articles under section 173 or 174 to add, change or remove any provisions restricting or constraining the issue or transfer of shares of that class,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) amend its articles under section 173 to add, change or remove any restrictions on the business or businesses that the corporation may carry on,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b.1) amend its articles under section 173 to add or remove an express statement establishing the unlimited liability of shareholders as set out in section 15.2(1),"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) amalgamate with another corporation, otherwise than under section 184 or 187,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) be continued under the laws of another jurisdiction under section 189, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) sell, lease or exchange all or substantially all its property under section 190."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A holder of shares of any class or series of shares entitled to vote under section 176, other than section 176(1)(a), may dissent if the corporation resolves to amend its articles in a manner described in that section."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) In addition to any other right the shareholder may have, but subject to subsection (20), a shareholder entitled to dissent under this section and who complies with this section is entitled to be paid by the corporation the fair value of the shares held by the shareholder in respect of which the shareholder dissents, determined as of the close of business on the last business day before the day on which the resolution from which the shareholder dissents was adopted."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) A dissenting shareholder may only claim under this section with respect to all the shares of a class held by the shareholder or on behalf of any one beneficial owner and registered in the name of the dissenting shareholder."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) A dissenting shareholder shall send to the corporation a written objection to a resolution referred to in subsection (1) or (2)"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) at or before any meeting of shareholders at which the resolution is to be voted on, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) if the corporation did not send notice to the shareholder of the purpose of the meeting or of the shareholder’s right to dissent, within a reasonable time after the shareholder learns that the resolution was adopted and of the shareholder’s right to dissent."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) An application may be made to the Court after the adoption of a resolution referred to in subsection (1) or (2),"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) by the corporation, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) by a shareholder if the shareholder has sent an objection to the corporation under subsection (5),"
+   },
+   {
+    "cls": "Subsection",
+    "text": "to fix the fair value in accordance with subsection (3) of the shares of a shareholder who dissents under this section, or to fix the time at which a shareholder of an unlimited liability corporation who dissents under this section ceases to become liable for any new liability, act or default of the unlimited liability corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(7) If an application is made under subsection (6), the corporation shall, unless the Court otherwise orders, send to each dissenting shareholder a written offer to pay the shareholder an amount considered by the directors to be the fair value of the shares."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(8) Unless the Court otherwise orders, an offer referred to in subsection (7) shall be sent to each dissenting shareholder"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) at least 10 days before the date on which the application is returnable, if the corporation is the applicant, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) within 10 days after the corporation is served with a copy of the application, if a shareholder is the applicant."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(9) Every offer made under subsection (7) shall"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) be made on the same terms, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) contain or be accompanied with a statement showing how the fair value was determined."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(10) A dissenting shareholder may make an agreement with the corporation for the purchase of the shareholder’s shares by the corporation, in the amount of the corporation’s offer under subsection (7) or otherwise, at any time before the Court pronounces an order fixing the fair value of the shares."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(11) A dissenting shareholder"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) is not required to give security for costs in respect of an application under subsection (6), and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) except in special circumstances must not be required to pay the costs of the application or appraisal."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(12) In connection with an application under subsection (6), the Court may give directions for"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) joining as parties all dissenting shareholders whose shares have not been purchased by the corporation and for the representation of dissenting shareholders who, in the opinion of the Court, are in need of representation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the trial of issues and interlocutory matters, including pleadings and questioning under Part 5 of the Alberta Rules of Court,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) the payment to the shareholder of all or part of the sum offered by the corporation for the shares,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) the deposit of the share certificates with the Court or with the corporation or its transfer agent,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(e) the appointment and payment of independent appraisers, and the procedures to be followed by them,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(f) the service of documents, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(g) the burden of proof on the parties."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(13) On an application under subsection (6), the Court shall make an order"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) fixing the fair value of the shares in accordance with subsection (3) of all dissenting shareholders who are parties to the application,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) giving judgment in that amount against the corporation and in favour of each of those dissenting shareholders,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) fixing the time within which the corporation must pay that amount to a shareholder, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(d) fixing the time at which a dissenting shareholder of an unlimited liability corporation ceases to become liable for any new liability, act or default of the unlimited liability corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(14) On"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the action approved by the resolution from which the shareholder dissents becoming effective,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the making of an agreement under subsection (10) between the corporation and the dissenting shareholder as to the payment to be made by the corporation for the shareholder’s shares, whether by the acceptance of the corporation’s offer under subsection (7) or otherwise, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) the pronouncement of an order under subsection (13),"
+   },
+   {
+    "cls": "Subsection",
+    "text": "whichever first occurs, the shareholder ceases to have any rights as a shareholder other than the right to be paid the fair value of the shareholder’s shares in the amount agreed to between the corporation and the shareholder or in the amount of the judgment, as the case may be."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(15) Subsection (14)(a) does not apply to a shareholder referred to in subsection (5)(b)."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(16) Until one of the events mentioned in subsection (14) occurs,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the shareholder may withdraw the shareholder’s dissent, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the corporation may rescind the resolution,"
+   },
+   {
+    "cls": "Subsection",
+    "text": "and in either event proceedings under this section shall be discontinued."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(17) The Court may in its discretion allow a reasonable rate of interest on the amount payable to each dissenting shareholder, from the date on which the shareholder ceases to have any rights as a shareholder by reason of subsection (14) until the date of payment."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(18) If subsection (20) applies, the corporation shall, within 10 days after"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the pronouncement of an order under subsection (13), or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the making of an agreement between the shareholder and the corporation as to the payment to be made for the shareholder’s shares,"
+   },
+   {
+    "cls": "Subsection",
+    "text": "notify each dissenting shareholder that it is unable lawfully to pay dissenting shareholders for their shares."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(19) Notwithstanding that a judgment has been given in favour of a dissenting shareholder under subsection (13)(b), if subsection (20) applies, the dissenting shareholder, by written notice delivered to the corporation within 30 days after receiving the notice under subsection (18), may withdraw the shareholder’s notice of objection, in which case the corporation is deemed to consent to the withdrawal and the shareholder is reinstated to the shareholder’s full rights as a shareholder, failing which the shareholder retains a status as a claimant against the corporation, to be paid as soon as the corporation is lawfully able to do so or, in a liquidation, to be ranked subordinate to the rights of creditors of the corporation but in priority to its shareholders."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(20) A corporation shall not make a payment to a dissenting shareholder under this section if there are reasonable grounds for believing that"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the corporation is or would after the payment be unable to pay its liabilities as they become due, or"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the realizable value of the corporation’s assets would by reason of the payment be less than the aggregate of its liabilities."
+   }
+  ],
+  "211": [
+   {
+    "cls": "Section",
+    "text": "211(1) A corporation that has not issued any shares and that has no property and no liabilities may be dissolved at any time by resolution of all the directors."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2) A corporation that has no property and no liabilities may be dissolved by special resolution of the shareholders or, if it has issued more than one class of shares, by special resolutions of the holders of each class whether or not they are otherwise entitled to vote."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(2.1) A corporation whose liabilities have been fully assumed by its parent corporation may be dissolved by special resolution of the shareholders or, if it has issued more than one class of shares, by special resolutions of each class whether or not they are otherwise entitled to vote, if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) the parent corporation is a Canadian corporation,"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the parent corporation owns not less than 90% of the shares of the corporation, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(c) an officer of the parent corporation provides a statutory declaration that the liabilities of the corporation have been fully assumed by the parent corporation."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(3) A corporation that has property or liabilities, or both, may be dissolved by special resolution of the shareholders or, if it has issued more than one class of shares, by special resolutions of the holders of each class whether or not they are otherwise entitled to vote, if"
+   },
+   {
+    "cls": "Clause",
+    "text": "(a) by the special resolution or resolutions the shareholders authorize the directors to cause the corporation to distribute all property and discharge all liabilities, and"
+   },
+   {
+    "cls": "Clause",
+    "text": "(b) the corporation has distributed all property and discharged all liabilities before it sends articles of dissolution to the Registrar pursuant to subsection (4)."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(4) Articles of dissolution in the form required by the Registrar shall be sent to the Registrar."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(5) On receipt of articles of dissolution, the Registrar shall issue a certificate of dissolution in accordance with section 267."
+   },
+   {
+    "cls": "Subsection",
+    "text": "(6) The corporation ceases to exist on the date shown in the certificate of dissolution."
+   }
+  ]
+ }
+}
