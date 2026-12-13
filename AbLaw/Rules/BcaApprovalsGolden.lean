@@ -3,7 +3,7 @@
 import AbLaw.Rules.BcaApprovalsEffective
 
 /-!
-# Worked examples for bca-approvals
+# Worked examples for bca-approvals (bca-approvals.json)
 
 Each theorem is one of the lawyer's worked examples (golden/rules/*.md): the
 facts, and the expected result, which the kernel confirms the encoding

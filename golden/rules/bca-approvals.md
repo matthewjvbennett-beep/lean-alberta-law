@@ -1,6 +1,6 @@
 # Worked examples: BCA approvals (statutory defaults)
 
-Status: **Approved as drafted by the lawyer, 10 Dec 2026**, including the draft readings under "Your call". Changes made after the independent second reading are marked *(second reading)* and await the lawyer's confirmation.
+Status: **Approved as drafted by the lawyer, 10 Dec 2026**, including the draft readings under "Your call". Changes made after the independent second reading are marked *(second reading)*; the lawyer confirmed them as drafted on 11 Dec 2026.
 
 Business Corporations Act, RSA 2000, c B-9, as published by the Alberta King's Printer
 (page fetched 10 Dec 2026). Each example assumes the articles, the bylaws and any unanimous

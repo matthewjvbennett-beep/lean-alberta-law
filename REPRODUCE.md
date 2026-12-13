@@ -83,6 +83,34 @@ but the document server does not serve, and duplicate
 catalogue products for the same document, are named in the
 generator's excluded list in `results/counts.json`.
 
+## Rules layer
+
+The rules layer does not need the full source cache. From a
+fresh clone:
+
+```sh
+# 1. Check every quote against the pinned extract and regenerate
+python3 tools/rules_bca-approvals.py
+git diff --exit-code AbLaw/Rules/ results/bca-approvals-rules.json
+
+# 2. Build the library, including the rules, examples and proofs
+lake build AbLaw
+
+# 3. No unproved steps: prints nothing, then lists each theorem's axioms
+grep -rnE 'sorry|native_decide|^axiom ' AbLaw/
+lake env lean tests/Axioms.lean
+
+# 4. Planted errors are caught
+python3 tests/seeded/run_seeded_bca_approvals.py
+
+# 5. Optional: the pinned extract still matches the live page
+python3 tools/source_text.py check Acts/B09 --live
+```
+
+The rule format is described in
+[docs/rule-shape.md](docs/rule-shape.md); the blocks are listed
+in [docs/rules-blocks.json](docs/rules-blocks.json).
+
 ## Toolchain
 
 Lean 4.23.0, Lake 5.0.0, core Lean only. No Mathlib.

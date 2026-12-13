@@ -220,20 +220,25 @@ resolutions, quorum, written resolutions, amendment of articles
 and class votes, long-form and short-form amalgamation,
 continuance, sale of substantially all the property, dissent
 rights, removal of directors, borrowing, and what the articles,
-the bylaws and a unanimous shareholder agreement may change.
+the bylaws and a unanimous shareholder agreement may change. A
+second wave covers the director level: quorum and voting at
+directors' meetings, written resolutions, bylaws, what cannot be
+delegated, conflicted directors, and the matters the directors
+may approve alone.
 
-- 36 rules, each with the Act's words quoted and checked word
+- 71 rules, each with the Act's words quoted and checked word
   for word against the King's Printer text
   (`tools/rules_bca-approvals.py`, `sources/`).
-- 29 worked examples, written with and approved by a lawyer
+- 61 worked examples, written with and approved by a lawyer
   (`golden/rules/`), each confirmed by the Lean kernel.
 - General properties proved for every tally and every set of
-  documents (`AbLaw/Rules/BcaApprovalsProperties.lean`): for
+  documents (`AbLaw/Rules/BcaApprovalsProperties.lean`,
+  `AbLaw/Rules/BcaApprovalsDirectorsProperties.lean`): for
   example, a document can add a vote requirement but never
   remove the Act's; a class entitled to vote separately can
   block; a directors' resolution alone never approves a matter a
   unanimous shareholder agreement has taken from the directors.
-- A seeded-defect test plants 19 known errors and shows each is
+- A seeded-defect test plants 44 known errors and shows each is
   caught (`tests/seeded/run_seeded_bca_approvals.py`).
 
 These are facts about the encoding, not legal conclusions and

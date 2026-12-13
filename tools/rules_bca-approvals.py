@@ -34,6 +34,8 @@ EXTRACT = os.path.join(ROOT, "sources", "Acts_B09.sections.json")
 GOLDEN = os.path.join(ROOT, "golden", "rules", "bca-approvals.json")
 OUT_RULES = os.path.join(ROOT, "AbLaw", "Rules", "BcaApprovals.lean")
 OUT_GOLDEN = os.path.join(ROOT, "AbLaw", "Rules", "BcaApprovalsGolden.lean")
+GOLDEN_DIR = os.path.join(ROOT, "golden", "rules", "bca-approvals-directors.json")
+OUT_GOLDEN_DIR = os.path.join(ROOT, "AbLaw", "Rules", "BcaApprovalsDirectorsGolden.lean")
 OUT_JSON = os.path.join(ROOT, "results", "bca-approvals-rules.json")
 
 ARTICLES, BYLAWS, USA = "the articles", "the bylaws", "a unanimous shareholder agreement"
@@ -54,6 +56,11 @@ def rule(id, provision, kind, actor, statement, quote, conditions=(), overrides=
 
 UNLESS_103 = ("Unless the articles or bylaws of, or a unanimous shareholder agreement "
               "relating to, a corporation otherwise provide")
+
+UNLESS_102 = "Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide"
+SUBJECT_117 = "Subject to the articles, the bylaws or a unanimous shareholder agreement"
+SUBJECT_120 = "This section is subject to any unanimous shareholder agreement"
+SUBJECT_121 = "Subject to the articles, the bylaws or any unanimous shareholder agreement"
 
 DATA = [
     # ---- definitions and general rules ----
@@ -330,7 +337,200 @@ DATA = [
          conditions=["s. 192(7) removes the right where the amendment is effected under "
                      "s. 192 (not encoded; the words are in s. 192, not here)"],
          overrides=[ov("exception", "176(1)(a)", "other than section 176(1)(a)")]),
+    # ---- wave 2: director level ----
+    rule("bca-27.1-1", "27.1(1)", "power", "directors",
+         "Where only one class of shares is issued, the directors may authorize a share split "
+         "by resolution.",
+         "Where the only issued shares of a corporation are of one class, the directors may "
+         "authorize the splitting of the shares by resolution."),
+    rule("bca-27.1-2", "27.1(2)", "applicationGate", "shareholders",
+         "Where more than one class is issued, each class votes separately on a special "
+         "resolution to approve a split of any class.",
+         "each class of shareholder shall vote separately on a special resolution to approve "
+         "the proposed splitting of the shares of any class",
+         defLinks=["bca-1-ii"]),
+    rule("bca-102-1", "102(1)", "power", "directors",
+         "The directors may by resolution make, amend or repeal bylaws.",
+         "the directors may, by resolution, make, amend or repeal any bylaws that regulate the "
+         "business or affairs of the corporation",
+         overrides=[ov("subjectTo", ARTICLES, UNLESS_102),
+                    ov("subjectTo", BYLAWS, UNLESS_102),
+                    ov("subjectTo", USA, UNLESS_102)]),
+    rule("bca-102-2", "102(2)", "duty", "directors",
+         "The directors shall submit the bylaw to the shareholders at the next meeting of "
+         "shareholders.",
+         "The directors shall submit a bylaw, or an amendment or a repeal of a bylaw, made "
+         "under subsection (1) to the shareholders at the next meeting of shareholders"),
+    rule("bca-102-2-confirm", "102(2)", "power", "shareholders",
+         "The shareholders may confirm, reject or amend the bylaw by ordinary resolution.",
+         "the shareholders may, by ordinary resolution, confirm, reject or amend the bylaw, "
+         "amendment or repeal",
+         defLinks=["bca-1-w"]),
+    rule("bca-102-3", "102(3)", "applicationGate", "corporation",
+         "A bylaw is effective from the date of the directors' resolution until the "
+         "shareholders confirm or reject it, and continues if confirmed.",
+         "is effective from the date of the resolution of the directors under subsection (1) "
+         "until it is confirmed, confirmed as amended or rejected by the shareholders under "
+         "subsection (2)"),
+    rule("bca-102-4", "102(4)", "applicationGate", "corporation",
+         "A bylaw rejected by the shareholders, or not submitted to them, ceases to be "
+         "effective, and a later directors' bylaw to substantially the same purpose or effect "
+         "is not effective until the shareholders confirm it.",
+         "the bylaw, amendment or repeal ceases to be effective and no subsequent resolution "
+         "of the directors to make, amend or repeal a bylaw having substantially the same "
+         "purpose or effect is effective until it is confirmed or confirmed as amended by the "
+         "shareholders"),
+    rule("bca-114-2", "114(2)", "definition", "directors",
+         "A majority of the number of directors appointed is a quorum at a meeting of "
+         "directors, and a quorum may exercise all the powers of the directors despite a "
+         "vacancy.",
+         "a majority of the number of directors appointed constitutes a quorum at any meeting "
+         "of directors, and, notwithstanding any vacancy among the directors, a quorum of "
+         "directors may exercise all the powers of the directors",
+         overrides=[ov("subjectTo", ARTICLES, "Subject to the articles or bylaws"),
+                    ov("subjectTo", BYLAWS, "Subject to the articles or bylaws")],
+         amounts=[("majority of the directors appointed, to be exceeded", 1, 2)]),
+    rule("bca-114-8", "114(8)", "permission", "directors",
+         "A sole director may constitute a meeting.",
+         "If a corporation has only one director, that director may constitute a meeting."),
+    rule("bca-115-1", "115(1)", "power", "directors",
+         "The directors may appoint a managing director or a committee of directors and "
+         "delegate to them any of the directors' powers.",
+         "delegate to the managing director or committee any of the powers of the directors"),
+    rule("bca-115-3", "115(3)", "prohibition", "directors",
+         "A managing director or committee has no authority to do the things listed in "
+         "s. 115(3).",
+         "no managing director and no committee of directors has authority to",
+         overrides=[ov("notwithstanding", "115(1)", "Notwithstanding subsection (1)")]),
+] + [
+    rule("bca-115-3-" + c.replace(".", ""), "115(3)(%s)" % c, "prohibition", "directors",
+         "A managing director or committee may not " + s + ".", q)
+    for c, s, q in [
+        ("a", "submit to the shareholders a matter requiring their approval",
+         "submit to the shareholders any question or matter requiring the approval of the "
+         "shareholders"),
+        ("b", "fill a vacancy among the directors or in the office of auditor",
+         "fill a vacancy among the directors or in the office of auditor"),
+        ("b.1", "appoint additional directors", "appoint additional directors"),
+        ("c", "issue securities except in the manner and on the terms the directors authorized",
+         "issue securities except in the manner and on the terms authorized by the directors"),
+        ("d", "declare dividends", "declare dividends"),
+        ("e", "acquire the corporation's own shares except in the manner and on the terms "
+              "the directors authorized",
+         "purchase, redeem or otherwise acquire shares issued by the corporation, except in "
+         "the manner and on the terms authorized by the directors"),
+        ("f", "pay a commission referred to in s. 42",
+         "pay a commission referred to in section 42"),
+        ("g", "approve a management proxy circular",
+         "approve a management proxy circular referred to in Part 12"),
+        ("h", "approve financial statements referred to in s. 155",
+         "approve any financial statements referred to in section 155"),
+        ("i", "adopt, amend or repeal bylaws", "adopt, amend or repeal bylaws"),
+    ]
+] + [
+    rule("bca-117-1", "117(1)", "permission", "directors",
+         "A resolution in writing signed by all the directors entitled to vote on it is as "
+         "valid as if passed at a meeting.",
+         "a resolution in writing, signed by all the directors entitled to vote on that "
+         "resolution at a meeting of directors or committee of directors, is as valid as if "
+         "it had been passed at a meeting of directors or committee of directors",
+         overrides=[ov("subjectTo", ARTICLES, SUBJECT_117),
+                    ov("subjectTo", BYLAWS, SUBJECT_117),
+                    ov("subjectTo", USA, SUBJECT_117)]),
+    rule("bca-120-6", "120(6)", "prohibition", "directors",
+         "A director with a disclosable interest in a material contract or transaction shall "
+         "not vote on a resolution to approve it, unless an exception applies.",
+         "shall not vote on any resolution to approve the contract or transaction unless the "
+         "contract or transaction is",
+         conditions=["whether the contract and the interest are material is an input"],
+         overrides=[ov("subjectTo", USA, SUBJECT_120),
+                    ov("deeming", "120(1.1)", "as if that person were a director or officer",
+                       "a person acting in the capacity of a director or officer"),
+                    ov("exception", "120(6)(a)", "unless the contract or transaction is"),
+                    ov("exception", "120(6)(b)", "unless the contract or transaction is"),
+                    ov("exception", "120(6)(c)", "unless the contract or transaction is"),
+                    ov("exception", "120(6)(d)", "unless the contract or transaction is")]),
+    rule("bca-120-6-a", "120(6)(a)", "exemption", "directors",
+         "The director may vote where, and only to the extent that, the director undertakes "
+         "an obligation for the benefit of the corporation.",
+         "a contract or transaction in which, but only to the extent that, the director "
+         "undertakes an obligation or obligations for the benefit of the corporation"),
+    rule("bca-120-6-b", "120(6)(b)", "exemption", "directors",
+         "The director may vote on a contract relating primarily to the director's "
+         "remuneration.",
+         "a contract or transaction relating primarily to the director’s remuneration as a "
+         "director, officer, employee or agent of the corporation or an affiliate"),
+    rule("bca-120-6-c", "120(6)(c)", "exemption", "directors",
+         "The director may vote on a contract for indemnity or insurance under s. 124.",
+         "a contract or transaction for indemnity or insurance under section 124"),
+    rule("bca-120-6-d", "120(6)(d)", "exemption", "directors",
+         "The director may vote on a contract with an affiliate.",
+         "a contract or transaction with an affiliate"),
+    rule("bca-120-8", "120(8)", "saving", "corporation",
+         "A contract is not void or voidable only because an interested director is present "
+         "at, or counted in the quorum of, the meeting that authorized it, if the interest "
+         "was disclosed, the contract was approved and it was reasonable and fair.",
+         "by reason only that a director with an interest in the contract or transaction is "
+         "present at or is counted to determine the presence of a quorum at a meeting of "
+         "directors or committee of directors that authorized the contract or transaction",
+         conditions=["disclosure, and 'reasonable and fair', are not modelled"]),
+    rule("bca-120-8.1", "120(8.1)", "saving", "shareholders",
+         "Approval or confirmation by special resolution at a meeting of shareholders, with "
+         "disclosure, protects a director or officer acting honestly and in good faith, and a "
+         "reasonable and fair contract, even if s. 120(8) is not met.",
+         "the material contract or material transaction was approved or confirmed by special "
+         "resolution at a meeting of the shareholders",
+         conditions=["acting honestly and in good faith, disclosure, and 'reasonable and "
+                     "fair', are not modelled"],
+         defLinks=["bca-1-ii"]),
+    rule("bca-121-a", "121(a)", "power", "directors",
+         "The directors may delegate to officers powers to manage the business and affairs, "
+         "except powers to do anything referred to in s. 115(3).",
+         "except powers to do anything referred to in section 115(3)",
+         overrides=[ov("subjectTo", ARTICLES, SUBJECT_121),
+                    ov("subjectTo", BYLAWS, SUBJECT_121),
+                    ov("subjectTo", USA, SUBJECT_121),
+                    ov("exception", "115(3)", "except powers to do anything referred to in section 115(3)")]),
+    rule("bca-180-2-a", "180(2)(a)", "power", "directors",
+         "The directors may restate the articles by resolution where the restatement only "
+         "consolidates previous amendments, or accompanies an amendment the directors may "
+         "make without a special resolution.",
+         "may be done by a resolution of the directors where the restatement only "
+         "consolidates previous amendments or is done in conjunction with an amendment that "
+         "the directors are authorized to make without a special resolution"),
+    rule("bca-180-2-b", "180(2)(b)", "duty", "shareholders",
+         "In all other cases a restatement needs a special resolution.",
+         "must be done by special resolution in all other cases",
+         defLinks=["bca-1-ii"]),
+    rule("bca-187-4", "187(4)", "applicationGate", "directors",
+         "An amalgamation with an extra-provincial parent or wholly-owned subsidiary is "
+         "adopted, for the Alberta corporation, when its directors approve the agreement.",
+         "the agreement is approved by the directors of the corporation",
+         conditions=["the other body is authorized to amalgamate by the laws of its "
+                     "jurisdiction (s. 187(1)(a))",
+                     "the agreement has the terms s. 187(3) requires (not modelled)",
+                     "one is the wholly-owned subsidiary of the other (s. 187(1)(b))",
+                     "not a professional corporation (s. 187(2))",
+                     "the other body's approval is under its own law and is not modelled"]),
+    rule("bca-211-1", "211(1)", "power", "directors",
+         "A corporation with no issued shares, no property and no liabilities may be "
+         "dissolved by resolution of all the directors.",
+         "may be dissolved at any time by resolution of all the directors"),
+    rule("bca-211-2", "211(2)", "power", "shareholders",
+         "A corporation with no property and no liabilities may be dissolved by special "
+         "resolution, or by special resolutions of each class if more than one is issued, "
+         "whether or not the class otherwise votes.",
+         "may be dissolved by special resolution of the shareholders or, if it has issued more "
+         "than one class of shares, by special resolutions of the holders of each class "
+         "whether or not they are otherwise entitled to vote",
+         defLinks=["bca-1-ii"]),
 ]
+
+# s. 115(3)(c) and (e) are qualified: the edge carries the qualifier's words.
+ON_TERMS = "in the manner and on the terms authorized by the directors"
+for _r in DATA:
+    if _r["id"] in ("bca-115-3-c", "bca-115-3-e"):
+        _r["overrides"].append(ov("exception", "the directors' authorization", ON_TERMS))
 
 RAISE_WORDS = "require a greater number of votes of directors or shareholders"
 BAR_WORDS = "may not require a greater number of votes of shareholders to remove a director"
@@ -361,6 +561,19 @@ VARIATIONS = (
        var("bca-138-1", "bylaws", "displace", "Unless the bylaws otherwise provide"),
        var("bca-138-1", "articles", "displace", AS_BYLAWS, "bca-6-2"),
        var("bca-139-1", "articles", "displace", "Unless the articles otherwise provide")]
+    # wave 2: director level
+    + [var("bca-102-1", s, "displace", UNLESS_102) for s in ("articles", "bylaws", "usa")]
+    + [var("bca-114-2", s, "displace", "Subject to the articles or bylaws")
+       for s in ("articles", "bylaws")]
+    + [var("bca-117-1", s, "displace", SUBJECT_117) for s in ("articles", "bylaws", "usa")]
+    + [var("bca-120-6", "usa", "displace", SUBJECT_120)]
+    + [var("bca-121-a", s, "displace", SUBJECT_121) for s in ("articles", "bylaws", "usa")]
+    # s. 6(3) also reaches the wave 2 votes of shareholders and of directors.
+    # s. 211(1) already needs all the directors, so nothing can be raised there.
+    + [var(r, s, "raiseOnly", RAISE_WORDS, "bca-6-3")
+       for r in ("bca-27.1-2", "bca-102-2-confirm", "bca-180-2-b", "bca-211-2",
+                 "bca-27.1-1", "bca-102-1", "bca-180-2-a", "bca-187-4")
+       for s in ("articles", "usa")]
 )
 
 KINDS = {"duty", "prohibition", "permission", "power", "definition", "penalty",
@@ -575,30 +788,31 @@ def render_rules(data, variations, labels, ex):
     return "\n".join(out)
 
 
-def render_golden(cases):
+def render_golden(cases, src="bca-approvals.json", model="BcaApprovalsEffective",
+                  ns="AbLaw.Rules.BcaApprovals.Golden", opens=""):
     out = [
-        "-- Generated by tools/rules_bca-approvals.py from golden/rules/bca-approvals.json.",
+        "-- Generated by tools/rules_bca-approvals.py from golden/rules/%s." % src,
         "-- Do not edit by hand.",
-        "import AbLaw.Rules.BcaApprovalsEffective",
+        "import AbLaw.Rules.%s" % model,
         "",
         "/-!",
-        "# Worked examples for bca-approvals",
+        "# Worked examples for bca-approvals (%s)" % src,
         "",
         "Each theorem is one of the lawyer's worked examples (golden/rules/*.md): the",
         "facts, and the expected result, which the kernel confirms the encoding",
         "produces.",
         "-/",
         "",
-        "namespace AbLaw.Rules.BcaApprovals.Golden",
+        "namespace %s" % ns,
         "",
-        "open AbLaw.Rules AbLaw.Rules.Vote AbLaw.Rules.BcaApprovals",
+        "open AbLaw.Rules AbLaw.Rules.Vote AbLaw.Rules.BcaApprovals" + opens,
         "",
     ]
     for c in cases:
         out.append("/-- Example %s: %s -/" % (c["example"], c["summary"]))
         out.append("theorem %s :\n    %s := by decide" % (c["name"], c["lean"]))
         out.append("")
-    out.append("end AbLaw.Rules.BcaApprovals.Golden")
+    out.append("end %s" % ns)
     out.append("")
     return "\n".join(out)
 
@@ -609,7 +823,9 @@ def main(argv):
     errs = check(DATA, VARIATIONS, text, labels, designators(ex))
     with open(GOLDEN, encoding="utf-8") as fh:
         cases = json.load(fh)
-    names = [c["name"] for c in cases]
+    with open(GOLDEN_DIR, encoding="utf-8") as fh:
+        dcases = json.load(fh)
+    names = [c["name"] for c in cases + dcases]
     if len(set(names)) != len(names):
         errs.append("duplicate golden theorem names")
     if errs:
@@ -617,20 +833,24 @@ def main(argv):
             print("FAIL " + e)
         sys.exit(1)
     print("checked %d rules, %d override edges, %d variations, %d worked examples" % (
-        len(DATA), sum(len(r["overrides"]) for r in DATA), len(VARIATIONS), len(cases)))
+        len(DATA), sum(len(r["overrides"]) for r in DATA), len(VARIATIONS), len(cases) + len(dcases)))
     if "--check" in argv:
         return
     with open(OUT_RULES, "w", encoding="utf-8") as fh:
         fh.write(render_rules(DATA, VARIATIONS, labels, ex))
     with open(OUT_GOLDEN, "w", encoding="utf-8") as fh:
         fh.write(render_golden(cases))
+    with open(OUT_GOLDEN_DIR, "w", encoding="utf-8") as fh:
+        fh.write(render_golden(dcases, "bca-approvals-directors.json", "BcaApprovalsDirectors",
+                               "AbLaw.Rules.BcaApprovals.Directors.Golden",
+                               " AbLaw.Rules.BcaApprovals.Directors"))
     os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
     with open(OUT_JSON, "w", encoding="utf-8") as fh:
         json.dump({"block": "bca-approvals", "chapter": CHAPTER, "source_sha256": ex["sha256"],
                    "fetched": ex["fetched"], "credit": ex["credit"],
                    "rules": DATA, "variations": VARIATIONS}, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
-    print("wrote AbLaw/Rules/BcaApprovals.lean, AbLaw/Rules/BcaApprovalsGolden.lean, "
+    print("wrote AbLaw/Rules/BcaApprovals.lean, AbLaw/Rules/BcaApprovals*Golden.lean, "
           "results/bca-approvals-rules.json")
 
 

@@ -498,9 +498,464 @@ def rule_bca_191_2 : Rule :=
     amounts := [],
     defLinks := [] }
 
-def rules : List Rule := [rule_bca_1_w, rule_bca_1_ii, rule_bca_1_jj, rule_bca_6_2, rule_bca_6_3, rule_bca_6_4, rule_bca_101_1, rule_bca_103_1, rule_bca_106_4, rule_bca_109_1, rule_bca_138_1, rule_bca_139_1, rule_bca_141_1, rule_bca_141_2_1, rule_bca_146_1_c, rule_bca_146_7, rule_bca_146_8, rule_bca_173_1, rule_bca_173_3, rule_bca_176_1, rule_bca_176_2, rule_bca_176_3, rule_bca_176_4, rule_bca_183_3, rule_bca_183_4, rule_bca_183_5, rule_bca_184_1, rule_bca_184_2, rule_bca_189_3, rule_bca_189_4, rule_bca_190_1, rule_bca_190_4, rule_bca_190_5, rule_bca_190_6, rule_bca_191_1, rule_bca_191_2]
+def rule_bca_27_1_1 : Rule :=
+  { id := "bca-27.1-1",
+    provision := "27.1(1)",
+    sectionLabel := "27.1",
+    kind := .power,
+    actor := "directors",
+    statement := "Where only one class of shares is issued, the directors may authorize a share split by resolution.",
+    conditions := [],
+    overrides := [],
+    quote := "Where the only issued shares of a corporation are of one class, the directors may authorize the splitting of the shares by resolution.",
+    amounts := [],
+    defLinks := [] }
 
-def definitionIds : List String := ["bca-1-w", "bca-1-ii", "bca-1-jj", "bca-138-1", "bca-139-1", "bca-176-4", "bca-183-5", "bca-189-4", "bca-190-6"]
+def rule_bca_27_1_2 : Rule :=
+  { id := "bca-27.1-2",
+    provision := "27.1(2)",
+    sectionLabel := "27.1",
+    kind := .applicationGate,
+    actor := "shareholders",
+    statement := "Where more than one class is issued, each class votes separately on a special resolution to approve a split of any class.",
+    conditions := [],
+    overrides := [],
+    quote := "each class of shareholder shall vote separately on a special resolution to approve the proposed splitting of the shares of any class",
+    amounts := [],
+    defLinks := ["bca-1-ii"] }
+
+def rule_bca_102_1 : Rule :=
+  { id := "bca-102-1",
+    provision := "102(1)",
+    sectionLabel := "102",
+    kind := .power,
+    actor := "directors",
+    statement := "The directors may by resolution make, amend or repeal bylaws.",
+    conditions := [],
+    overrides := [{ kind := .subjectTo, target := "the articles", targetEncoded := false, words := "Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide", note := "" }, { kind := .subjectTo, target := "the bylaws", targetEncoded := false, words := "Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide", note := "" }, { kind := .subjectTo, target := "a unanimous shareholder agreement", targetEncoded := false, words := "Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide", note := "" }],
+    quote := "the directors may, by resolution, make, amend or repeal any bylaws that regulate the business or affairs of the corporation",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_102_2 : Rule :=
+  { id := "bca-102-2",
+    provision := "102(2)",
+    sectionLabel := "102",
+    kind := .duty,
+    actor := "directors",
+    statement := "The directors shall submit the bylaw to the shareholders at the next meeting of shareholders.",
+    conditions := [],
+    overrides := [],
+    quote := "The directors shall submit a bylaw, or an amendment or a repeal of a bylaw, made under subsection (1) to the shareholders at the next meeting of shareholders",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_102_2_confirm : Rule :=
+  { id := "bca-102-2-confirm",
+    provision := "102(2)",
+    sectionLabel := "102",
+    kind := .power,
+    actor := "shareholders",
+    statement := "The shareholders may confirm, reject or amend the bylaw by ordinary resolution.",
+    conditions := [],
+    overrides := [],
+    quote := "the shareholders may, by ordinary resolution, confirm, reject or amend the bylaw, amendment or repeal",
+    amounts := [],
+    defLinks := ["bca-1-w"] }
+
+def rule_bca_102_3 : Rule :=
+  { id := "bca-102-3",
+    provision := "102(3)",
+    sectionLabel := "102",
+    kind := .applicationGate,
+    actor := "corporation",
+    statement := "A bylaw is effective from the date of the directors' resolution until the shareholders confirm or reject it, and continues if confirmed.",
+    conditions := [],
+    overrides := [],
+    quote := "is effective from the date of the resolution of the directors under subsection (1) until it is confirmed, confirmed as amended or rejected by the shareholders under subsection (2)",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_102_4 : Rule :=
+  { id := "bca-102-4",
+    provision := "102(4)",
+    sectionLabel := "102",
+    kind := .applicationGate,
+    actor := "corporation",
+    statement := "A bylaw rejected by the shareholders, or not submitted to them, ceases to be effective, and a later directors' bylaw to substantially the same purpose or effect is not effective until the shareholders confirm it.",
+    conditions := [],
+    overrides := [],
+    quote := "the bylaw, amendment or repeal ceases to be effective and no subsequent resolution of the directors to make, amend or repeal a bylaw having substantially the same purpose or effect is effective until it is confirmed or confirmed as amended by the shareholders",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_114_2 : Rule :=
+  { id := "bca-114-2",
+    provision := "114(2)",
+    sectionLabel := "114",
+    kind := .definition,
+    actor := "directors",
+    statement := "A majority of the number of directors appointed is a quorum at a meeting of directors, and a quorum may exercise all the powers of the directors despite a vacancy.",
+    conditions := [],
+    overrides := [{ kind := .subjectTo, target := "the articles", targetEncoded := false, words := "Subject to the articles or bylaws", note := "" }, { kind := .subjectTo, target := "the bylaws", targetEncoded := false, words := "Subject to the articles or bylaws", note := "" }],
+    quote := "a majority of the number of directors appointed constitutes a quorum at any meeting of directors, and, notwithstanding any vacancy among the directors, a quorum of directors may exercise all the powers of the directors",
+    amounts := [("majority of the directors appointed, to be exceeded", ⟨1, 2⟩)],
+    defLinks := [] }
+
+def rule_bca_114_8 : Rule :=
+  { id := "bca-114-8",
+    provision := "114(8)",
+    sectionLabel := "114",
+    kind := .permission,
+    actor := "directors",
+    statement := "A sole director may constitute a meeting.",
+    conditions := [],
+    overrides := [],
+    quote := "If a corporation has only one director, that director may constitute a meeting.",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_1 : Rule :=
+  { id := "bca-115-1",
+    provision := "115(1)",
+    sectionLabel := "115",
+    kind := .power,
+    actor := "directors",
+    statement := "The directors may appoint a managing director or a committee of directors and delegate to them any of the directors' powers.",
+    conditions := [],
+    overrides := [],
+    quote := "delegate to the managing director or committee any of the powers of the directors",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3 : Rule :=
+  { id := "bca-115-3",
+    provision := "115(3)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee has no authority to do the things listed in s. 115(3).",
+    conditions := [],
+    overrides := [{ kind := .notwithstanding, target := "115(1)", targetEncoded := true, words := "Notwithstanding subsection (1)", note := "" }],
+    quote := "no managing director and no committee of directors has authority to",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_a : Rule :=
+  { id := "bca-115-3-a",
+    provision := "115(3)(a)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not submit to the shareholders a matter requiring their approval.",
+    conditions := [],
+    overrides := [],
+    quote := "submit to the shareholders any question or matter requiring the approval of the shareholders",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_b : Rule :=
+  { id := "bca-115-3-b",
+    provision := "115(3)(b)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not fill a vacancy among the directors or in the office of auditor.",
+    conditions := [],
+    overrides := [],
+    quote := "fill a vacancy among the directors or in the office of auditor",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_b1 : Rule :=
+  { id := "bca-115-3-b1",
+    provision := "115(3)(b.1)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not appoint additional directors.",
+    conditions := [],
+    overrides := [],
+    quote := "appoint additional directors",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_c : Rule :=
+  { id := "bca-115-3-c",
+    provision := "115(3)(c)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not issue securities except in the manner and on the terms the directors authorized.",
+    conditions := [],
+    overrides := [{ kind := .exception, target := "the directors' authorization", targetEncoded := false, words := "in the manner and on the terms authorized by the directors", note := "" }],
+    quote := "issue securities except in the manner and on the terms authorized by the directors",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_d : Rule :=
+  { id := "bca-115-3-d",
+    provision := "115(3)(d)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not declare dividends.",
+    conditions := [],
+    overrides := [],
+    quote := "declare dividends",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_e : Rule :=
+  { id := "bca-115-3-e",
+    provision := "115(3)(e)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not acquire the corporation's own shares except in the manner and on the terms the directors authorized.",
+    conditions := [],
+    overrides := [{ kind := .exception, target := "the directors' authorization", targetEncoded := false, words := "in the manner and on the terms authorized by the directors", note := "" }],
+    quote := "purchase, redeem or otherwise acquire shares issued by the corporation, except in the manner and on the terms authorized by the directors",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_f : Rule :=
+  { id := "bca-115-3-f",
+    provision := "115(3)(f)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not pay a commission referred to in s. 42.",
+    conditions := [],
+    overrides := [],
+    quote := "pay a commission referred to in section 42",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_g : Rule :=
+  { id := "bca-115-3-g",
+    provision := "115(3)(g)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not approve a management proxy circular.",
+    conditions := [],
+    overrides := [],
+    quote := "approve a management proxy circular referred to in Part 12",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_h : Rule :=
+  { id := "bca-115-3-h",
+    provision := "115(3)(h)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not approve financial statements referred to in s. 155.",
+    conditions := [],
+    overrides := [],
+    quote := "approve any financial statements referred to in section 155",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_115_3_i : Rule :=
+  { id := "bca-115-3-i",
+    provision := "115(3)(i)",
+    sectionLabel := "115",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A managing director or committee may not adopt, amend or repeal bylaws.",
+    conditions := [],
+    overrides := [],
+    quote := "adopt, amend or repeal bylaws",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_117_1 : Rule :=
+  { id := "bca-117-1",
+    provision := "117(1)",
+    sectionLabel := "117",
+    kind := .permission,
+    actor := "directors",
+    statement := "A resolution in writing signed by all the directors entitled to vote on it is as valid as if passed at a meeting.",
+    conditions := [],
+    overrides := [{ kind := .subjectTo, target := "the articles", targetEncoded := false, words := "Subject to the articles, the bylaws or a unanimous shareholder agreement", note := "" }, { kind := .subjectTo, target := "the bylaws", targetEncoded := false, words := "Subject to the articles, the bylaws or a unanimous shareholder agreement", note := "" }, { kind := .subjectTo, target := "a unanimous shareholder agreement", targetEncoded := false, words := "Subject to the articles, the bylaws or a unanimous shareholder agreement", note := "" }],
+    quote := "a resolution in writing, signed by all the directors entitled to vote on that resolution at a meeting of directors or committee of directors, is as valid as if it had been passed at a meeting of directors or committee of directors",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_120_6 : Rule :=
+  { id := "bca-120-6",
+    provision := "120(6)",
+    sectionLabel := "120",
+    kind := .prohibition,
+    actor := "directors",
+    statement := "A director with a disclosable interest in a material contract or transaction shall not vote on a resolution to approve it, unless an exception applies.",
+    conditions := ["whether the contract and the interest are material is an input"],
+    overrides := [{ kind := .subjectTo, target := "a unanimous shareholder agreement", targetEncoded := false, words := "This section is subject to any unanimous shareholder agreement", note := "" }, { kind := .deeming, target := "120(1.1)", targetEncoded := false, words := "as if that person were a director or officer", note := "a person acting in the capacity of a director or officer" }, { kind := .exception, target := "120(6)(a)", targetEncoded := true, words := "unless the contract or transaction is", note := "" }, { kind := .exception, target := "120(6)(b)", targetEncoded := true, words := "unless the contract or transaction is", note := "" }, { kind := .exception, target := "120(6)(c)", targetEncoded := true, words := "unless the contract or transaction is", note := "" }, { kind := .exception, target := "120(6)(d)", targetEncoded := true, words := "unless the contract or transaction is", note := "" }],
+    quote := "shall not vote on any resolution to approve the contract or transaction unless the contract or transaction is",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_120_6_a : Rule :=
+  { id := "bca-120-6-a",
+    provision := "120(6)(a)",
+    sectionLabel := "120",
+    kind := .exemption,
+    actor := "directors",
+    statement := "The director may vote where, and only to the extent that, the director undertakes an obligation for the benefit of the corporation.",
+    conditions := [],
+    overrides := [],
+    quote := "a contract or transaction in which, but only to the extent that, the director undertakes an obligation or obligations for the benefit of the corporation",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_120_6_b : Rule :=
+  { id := "bca-120-6-b",
+    provision := "120(6)(b)",
+    sectionLabel := "120",
+    kind := .exemption,
+    actor := "directors",
+    statement := "The director may vote on a contract relating primarily to the director's remuneration.",
+    conditions := [],
+    overrides := [],
+    quote := "a contract or transaction relating primarily to the director’s remuneration as a director, officer, employee or agent of the corporation or an affiliate",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_120_6_c : Rule :=
+  { id := "bca-120-6-c",
+    provision := "120(6)(c)",
+    sectionLabel := "120",
+    kind := .exemption,
+    actor := "directors",
+    statement := "The director may vote on a contract for indemnity or insurance under s. 124.",
+    conditions := [],
+    overrides := [],
+    quote := "a contract or transaction for indemnity or insurance under section 124",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_120_6_d : Rule :=
+  { id := "bca-120-6-d",
+    provision := "120(6)(d)",
+    sectionLabel := "120",
+    kind := .exemption,
+    actor := "directors",
+    statement := "The director may vote on a contract with an affiliate.",
+    conditions := [],
+    overrides := [],
+    quote := "a contract or transaction with an affiliate",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_120_8 : Rule :=
+  { id := "bca-120-8",
+    provision := "120(8)",
+    sectionLabel := "120",
+    kind := .saving,
+    actor := "corporation",
+    statement := "A contract is not void or voidable only because an interested director is present at, or counted in the quorum of, the meeting that authorized it, if the interest was disclosed, the contract was approved and it was reasonable and fair.",
+    conditions := ["disclosure, and 'reasonable and fair', are not modelled"],
+    overrides := [],
+    quote := "by reason only that a director with an interest in the contract or transaction is present at or is counted to determine the presence of a quorum at a meeting of directors or committee of directors that authorized the contract or transaction",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_120_8_1 : Rule :=
+  { id := "bca-120-8.1",
+    provision := "120(8.1)",
+    sectionLabel := "120",
+    kind := .saving,
+    actor := "shareholders",
+    statement := "Approval or confirmation by special resolution at a meeting of shareholders, with disclosure, protects a director or officer acting honestly and in good faith, and a reasonable and fair contract, even if s. 120(8) is not met.",
+    conditions := ["acting honestly and in good faith, disclosure, and 'reasonable and fair', are not modelled"],
+    overrides := [],
+    quote := "the material contract or material transaction was approved or confirmed by special resolution at a meeting of the shareholders",
+    amounts := [],
+    defLinks := ["bca-1-ii"] }
+
+def rule_bca_121_a : Rule :=
+  { id := "bca-121-a",
+    provision := "121(a)",
+    sectionLabel := "121",
+    kind := .power,
+    actor := "directors",
+    statement := "The directors may delegate to officers powers to manage the business and affairs, except powers to do anything referred to in s. 115(3).",
+    conditions := [],
+    overrides := [{ kind := .subjectTo, target := "the articles", targetEncoded := false, words := "Subject to the articles, the bylaws or any unanimous shareholder agreement", note := "" }, { kind := .subjectTo, target := "the bylaws", targetEncoded := false, words := "Subject to the articles, the bylaws or any unanimous shareholder agreement", note := "" }, { kind := .subjectTo, target := "a unanimous shareholder agreement", targetEncoded := false, words := "Subject to the articles, the bylaws or any unanimous shareholder agreement", note := "" }, { kind := .exception, target := "115(3)", targetEncoded := true, words := "except powers to do anything referred to in section 115(3)", note := "" }],
+    quote := "except powers to do anything referred to in section 115(3)",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_180_2_a : Rule :=
+  { id := "bca-180-2-a",
+    provision := "180(2)(a)",
+    sectionLabel := "180",
+    kind := .power,
+    actor := "directors",
+    statement := "The directors may restate the articles by resolution where the restatement only consolidates previous amendments, or accompanies an amendment the directors may make without a special resolution.",
+    conditions := [],
+    overrides := [],
+    quote := "may be done by a resolution of the directors where the restatement only consolidates previous amendments or is done in conjunction with an amendment that the directors are authorized to make without a special resolution",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_180_2_b : Rule :=
+  { id := "bca-180-2-b",
+    provision := "180(2)(b)",
+    sectionLabel := "180",
+    kind := .duty,
+    actor := "shareholders",
+    statement := "In all other cases a restatement needs a special resolution.",
+    conditions := [],
+    overrides := [],
+    quote := "must be done by special resolution in all other cases",
+    amounts := [],
+    defLinks := ["bca-1-ii"] }
+
+def rule_bca_187_4 : Rule :=
+  { id := "bca-187-4",
+    provision := "187(4)",
+    sectionLabel := "187",
+    kind := .applicationGate,
+    actor := "directors",
+    statement := "An amalgamation with an extra-provincial parent or wholly-owned subsidiary is adopted, for the Alberta corporation, when its directors approve the agreement.",
+    conditions := ["the other body is authorized to amalgamate by the laws of its jurisdiction (s. 187(1)(a))", "the agreement has the terms s. 187(3) requires (not modelled)", "one is the wholly-owned subsidiary of the other (s. 187(1)(b))", "not a professional corporation (s. 187(2))", "the other body's approval is under its own law and is not modelled"],
+    overrides := [],
+    quote := "the agreement is approved by the directors of the corporation",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_211_1 : Rule :=
+  { id := "bca-211-1",
+    provision := "211(1)",
+    sectionLabel := "211",
+    kind := .power,
+    actor := "directors",
+    statement := "A corporation with no issued shares, no property and no liabilities may be dissolved by resolution of all the directors.",
+    conditions := [],
+    overrides := [],
+    quote := "may be dissolved at any time by resolution of all the directors",
+    amounts := [],
+    defLinks := [] }
+
+def rule_bca_211_2 : Rule :=
+  { id := "bca-211-2",
+    provision := "211(2)",
+    sectionLabel := "211",
+    kind := .power,
+    actor := "shareholders",
+    statement := "A corporation with no property and no liabilities may be dissolved by special resolution, or by special resolutions of each class if more than one is issued, whether or not the class otherwise votes.",
+    conditions := [],
+    overrides := [],
+    quote := "may be dissolved by special resolution of the shareholders or, if it has issued more than one class of shares, by special resolutions of the holders of each class whether or not they are otherwise entitled to vote",
+    amounts := [],
+    defLinks := ["bca-1-ii"] }
+
+def rules : List Rule := [rule_bca_1_w, rule_bca_1_ii, rule_bca_1_jj, rule_bca_6_2, rule_bca_6_3, rule_bca_6_4, rule_bca_101_1, rule_bca_103_1, rule_bca_106_4, rule_bca_109_1, rule_bca_138_1, rule_bca_139_1, rule_bca_141_1, rule_bca_141_2_1, rule_bca_146_1_c, rule_bca_146_7, rule_bca_146_8, rule_bca_173_1, rule_bca_173_3, rule_bca_176_1, rule_bca_176_2, rule_bca_176_3, rule_bca_176_4, rule_bca_183_3, rule_bca_183_4, rule_bca_183_5, rule_bca_184_1, rule_bca_184_2, rule_bca_189_3, rule_bca_189_4, rule_bca_190_1, rule_bca_190_4, rule_bca_190_5, rule_bca_190_6, rule_bca_191_1, rule_bca_191_2, rule_bca_27_1_1, rule_bca_27_1_2, rule_bca_102_1, rule_bca_102_2, rule_bca_102_2_confirm, rule_bca_102_3, rule_bca_102_4, rule_bca_114_2, rule_bca_114_8, rule_bca_115_1, rule_bca_115_3, rule_bca_115_3_a, rule_bca_115_3_b, rule_bca_115_3_b1, rule_bca_115_3_c, rule_bca_115_3_d, rule_bca_115_3_e, rule_bca_115_3_f, rule_bca_115_3_g, rule_bca_115_3_h, rule_bca_115_3_i, rule_bca_117_1, rule_bca_120_6, rule_bca_120_6_a, rule_bca_120_6_b, rule_bca_120_6_c, rule_bca_120_6_d, rule_bca_120_8, rule_bca_120_8_1, rule_bca_121_a, rule_bca_180_2_a, rule_bca_180_2_b, rule_bca_187_4, rule_bca_211_1, rule_bca_211_2]
+
+def definitionIds : List String := ["bca-1-w", "bca-1-ii", "bca-1-jj", "bca-138-1", "bca-139-1", "bca-176-4", "bca-183-5", "bca-189-4", "bca-190-6", "bca-114-2"]
 
 def variations : List Variation := [
   { ruleId := "bca-173-1", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
@@ -523,7 +978,35 @@ def variations : List Variation := [
   { ruleId := "bca-106-4", source := .articles, kind := .enable, words := "If the articles so provide", viaRule := "" },
   { ruleId := "bca-138-1", source := .bylaws, kind := .displace, words := "Unless the bylaws otherwise provide", viaRule := "" },
   { ruleId := "bca-138-1", source := .articles, kind := .displace, words := "any provision permitted by this Act or by law to be set out in the bylaws", viaRule := "bca-6-2" },
-  { ruleId := "bca-139-1", source := .articles, kind := .displace, words := "Unless the articles otherwise provide", viaRule := "" }
+  { ruleId := "bca-139-1", source := .articles, kind := .displace, words := "Unless the articles otherwise provide", viaRule := "" },
+  { ruleId := "bca-102-1", source := .articles, kind := .displace, words := "Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide", viaRule := "" },
+  { ruleId := "bca-102-1", source := .bylaws, kind := .displace, words := "Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide", viaRule := "" },
+  { ruleId := "bca-102-1", source := .usa, kind := .displace, words := "Unless the articles, bylaws or a unanimous shareholder agreement otherwise provide", viaRule := "" },
+  { ruleId := "bca-114-2", source := .articles, kind := .displace, words := "Subject to the articles or bylaws", viaRule := "" },
+  { ruleId := "bca-114-2", source := .bylaws, kind := .displace, words := "Subject to the articles or bylaws", viaRule := "" },
+  { ruleId := "bca-117-1", source := .articles, kind := .displace, words := "Subject to the articles, the bylaws or a unanimous shareholder agreement", viaRule := "" },
+  { ruleId := "bca-117-1", source := .bylaws, kind := .displace, words := "Subject to the articles, the bylaws or a unanimous shareholder agreement", viaRule := "" },
+  { ruleId := "bca-117-1", source := .usa, kind := .displace, words := "Subject to the articles, the bylaws or a unanimous shareholder agreement", viaRule := "" },
+  { ruleId := "bca-120-6", source := .usa, kind := .displace, words := "This section is subject to any unanimous shareholder agreement", viaRule := "" },
+  { ruleId := "bca-121-a", source := .articles, kind := .displace, words := "Subject to the articles, the bylaws or any unanimous shareholder agreement", viaRule := "" },
+  { ruleId := "bca-121-a", source := .bylaws, kind := .displace, words := "Subject to the articles, the bylaws or any unanimous shareholder agreement", viaRule := "" },
+  { ruleId := "bca-121-a", source := .usa, kind := .displace, words := "Subject to the articles, the bylaws or any unanimous shareholder agreement", viaRule := "" },
+  { ruleId := "bca-27.1-2", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-27.1-2", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-102-2-confirm", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-102-2-confirm", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-180-2-b", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-180-2-b", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-211-2", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-211-2", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-27.1-1", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-27.1-1", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-102-1", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-102-1", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-180-2-a", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-180-2-a", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-187-4", source := .articles, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" },
+  { ruleId := "bca-187-4", source := .usa, kind := .raiseOnly, words := "require a greater number of votes of directors or shareholders", viaRule := "bca-6-3" }
 ]
 
 theorem ids_unique : idsUnique rules = true := by decide

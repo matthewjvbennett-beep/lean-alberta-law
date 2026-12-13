@@ -7,3 +7,6 @@ import AbLaw.Rules.BcaApprovals
 import AbLaw.Rules.BcaApprovalsEffective
 import AbLaw.Rules.BcaApprovalsGolden
 import AbLaw.Rules.BcaApprovalsProperties
+import AbLaw.Rules.BcaApprovalsDirectors
+import AbLaw.Rules.BcaApprovalsDirectorsGolden
+import AbLaw.Rules.BcaApprovalsDirectorsProperties

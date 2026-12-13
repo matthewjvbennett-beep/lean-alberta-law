@@ -1,0 +1,194 @@
+[
+ {
+  "example": "D1",
+  "name": "d01_quorum_3_of_5",
+  "summary": "5 directors appointed, 3 attend: quorum.",
+  "lean": "quorumMet {} 0 5 3 = some true"
+ },
+ {
+  "example": "D2",
+  "name": "d02_no_quorum_3_of_6",
+  "summary": "6 directors appointed, 3 attend: no quorum.",
+  "lean": "quorumMet {} 0 6 3 = some false"
+ },
+ {
+  "example": "D3",
+  "name": "d03_bylaw_quorum",
+  "summary": "Bylaws fix a quorum of 2; 5 appointed, 2 attend: quorum. Without the bylaw, none.",
+  "lean": "quorumMet { quorum := some 2 } 0 5 2 = some true ∧ quorumMet {} 0 5 2 = some false"
+ },
+ {
+  "example": "D4",
+  "name": "d04_vacancies",
+  "summary": "7 seats, 5 directors in office: 3 are not a quorum, 4 are; the quorum is counted on the seats unless a document fixes it.",
+  "lean": "quorumMet {} 2 5 3 = some false ∧ quorumMet {} 2 5 4 = some true ∧ quorumMet { quorum := some 3 } 2 5 3 = some true"
+ },
+ {
+  "example": "D5",
+  "name": "d05_sole_director",
+  "summary": "A sole director may constitute a meeting, whatever quorum a document fixes.",
+  "lean": "quorumMet {} 0 1 1 = some true ∧ quorumMet { quorum := some 2 } 0 1 1 = some true"
+ },
+ {
+  "example": "D6",
+  "name": "d06_board_3_2",
+  "summary": "5 directors all present, 3 for and 2 against: passes on the assumed rule.",
+  "lean": "boardPasses {} { appointed := 5, present := 5, votesFor := 3, votesAgainst := 2 } = some true"
+ },
+ {
+  "example": "D7",
+  "name": "d07_written_all_sign",
+  "summary": "All 5 directors sign: valid written resolution.",
+  "lean": "writtenValid {} 5 5 = some true"
+ },
+ {
+  "example": "D8",
+  "name": "d08_written_4_of_5",
+  "summary": "4 of 5 directors sign: not a valid written resolution.",
+  "lean": "writtenValid {} 5 4 = some false"
+ },
+ {
+  "example": "D9",
+  "name": "d09_written_conflicted",
+  "summary": "5 directors, one barred by s. 120(6); the other 4 sign: valid.",
+  "lean": "writtenValid {} (entitledToVote 5 1) 4 = some true"
+ },
+ {
+  "example": "D10",
+  "name": "d10_written_restricted",
+  "summary": "Bylaws restrict written resolutions: no answer.",
+  "lean": "writtenValid { writtenRestricted := true } 5 5 = none"
+ },
+ {
+  "example": "D11",
+  "name": "d11_bylaw_effective_at_once",
+  "summary": "A directors' bylaw is in effect before the shareholders vote.",
+  "lean": "bylawInEffect {} true false .beforeNextMeeting = some true"
+ },
+ {
+  "example": "D12",
+  "name": "d12_bylaw_confirmed",
+  "summary": "Shareholders confirm 51 to 49: the bylaw continues in effect.",
+  "lean": "bylawInEffect {} true false (.voted ⟨51, 49, 0⟩) = some true ∧ repeatBarred (.voted ⟨51, 49, 0⟩) = false"
+ },
+ {
+  "example": "D13",
+  "name": "d13_bylaw_rejected",
+  "summary": "Shareholders reject 49 to 51: the bylaw ceases, and a repeat is barred until confirmed.",
+  "lean": "bylawInEffect {} true false (.voted ⟨49, 51, 0⟩) = some false ∧ repeatBarred (.voted ⟨49, 51, 0⟩) = true ∧ bylawInEffect {} true true .beforeNextMeeting = some false"
+ },
+ {
+  "example": "D14",
+  "name": "d14_bylaw_not_submitted",
+  "summary": "Not submitted to the next meeting: the bylaw ceases, and a repeat is barred.",
+  "lean": "bylawInEffect {} true false .notSubmitted = some false ∧ repeatBarred .notSubmitted = true"
+ },
+ {
+  "example": "D15",
+  "name": "d15_bylaw_power_varied",
+  "summary": "A document provides otherwise on who makes bylaws: no answer.",
+  "lean": "bylawInEffect { bylawPowerVaried := true } true false .beforeNextMeeting = none"
+ },
+ {
+  "example": "D16",
+  "name": "d16_committee_dividend",
+  "summary": "A committee may not declare a dividend.",
+  "lean": "delegateAuthorized {} .committee .declareDividends true true = some false"
+ },
+ {
+  "example": "D17",
+  "name": "d17_committee_list",
+  "summary": "A committee may not make bylaws, fill a vacancy, appoint additional directors, approve financial statements, approve a proxy circular, or submit a matter to the shareholders.",
+  "lean": "[Power.bylaws, .fillVacancy, .appointAdditionalDirectors, .approveFinancialStatements, .approveProxyCircular, .submitToShareholders].all (fun p => delegateAuthorized {} .committee p true true == some false) = true"
+ },
+ {
+  "example": "D18",
+  "name": "d18_committee_issue_shares",
+  "summary": "A committee may issue shares only in the manner and on the terms the board authorized.",
+  "lean": "delegateAuthorized {} .committee .issueSecurities true true = some true ∧ delegateAuthorized {} .committee .issueSecurities true false = some false"
+ },
+ {
+  "example": "D19",
+  "name": "d19_committee_borrow",
+  "summary": "A committee may approve a borrowing if the board delegated the power; not otherwise.",
+  "lean": "delegateAuthorized {} .committee .borrow true false = some true ∧ delegateAuthorized {} .committee .borrow false false = some false"
+ },
+ {
+  "example": "D20",
+  "name": "d20_officer_dividend",
+  "summary": "An officer may not be delegated the power to declare dividends; for issuing securities on the board's terms the model gives no answer for an officer.",
+  "lean": "delegateAuthorized {} .officer .declareDividends true true = some false ∧ delegateAuthorized {} .officer .issueSecurities true true = none"
+ },
+ {
+  "example": "D21",
+  "name": "d21_conflicted_director",
+  "summary": "3 directors, one a party to the contract: counted in the quorum, may not vote, passes 2 to 0.",
+  "lean": "mayVote {} true none = some false ∧ boardPasses {} { appointed := 3, present := 3, barredPresent := 1, votesFor := 2, votesAgainst := 0 } = some true"
+ },
+ {
+  "example": "D22",
+  "name": "d22_remuneration",
+  "summary": "A contract relating primarily to the director's remuneration: the director may vote.",
+  "lean": "mayVote {} true (some .remuneration) = some true"
+ },
+ {
+  "example": "D23",
+  "name": "d23_affiliate_indemnity",
+  "summary": "A contract with an affiliate, or for indemnity or insurance under s. 124: the director may vote.",
+  "lean": "mayVote {} true (some .affiliate) = some true ∧ mayVote {} true (some .indemnityOrInsurance) = some true"
+ },
+ {
+  "example": "D24",
+  "name": "d24_all_conflicted",
+  "summary": "Both of 2 directors are parties: the board cannot approve by a vote.",
+  "lean": "boardCanVote 2 2 = false ∧ boardPasses {} { appointed := 2, present := 2, barredPresent := 2, votesFor := 0, votesAgainst := 0 } = some false"
+ },
+ {
+  "example": "D25",
+  "name": "d25_usa_conflict_rule",
+  "summary": "A USA changes the conflict rules: no answer.",
+  "lean": "mayVote { usaConflictRule := true } true none = none"
+ },
+ {
+  "example": "D26",
+  "name": "d26_split_one_class",
+  "summary": "Share split with one class issued: a directors' resolution suffices.",
+  "lean": "splitApproved {} 1 true [] = some true"
+ },
+ {
+  "example": "D27",
+  "name": "d27_split_two_classes",
+  "summary": "Share split with two classes: common 90 to 10, preferred 60 to 40: fails; a directors' resolution does not help.",
+  "lean": "splitApproved {} 2 true [⟨90, 10, 0⟩, ⟨60, 40, 0⟩] = some false ∧ splitApproved {} 2 false [⟨90, 10, 0⟩, ⟨70, 30, 0⟩] = some true"
+ },
+ {
+  "example": "D28",
+  "name": "d28_restatement_consolidating",
+  "summary": "A restatement that only consolidates previous amendments: a directors' resolution suffices.",
+  "lean": "restatementApproved {} true true none = some true"
+ },
+ {
+  "example": "D29",
+  "name": "d29_restatement_other",
+  "summary": "Any other restatement needs a special resolution; a directors' resolution alone is not enough.",
+  "lean": "restatementApproved {} false true none = some false ∧ restatementApproved {} false false (some ⟨70, 30, 0⟩) = some true"
+ },
+ {
+  "example": "D30",
+  "name": "d30_extra_provincial",
+  "summary": "Amalgamation with an extra-provincial parent or wholly-owned subsidiary authorized by its own law: the directors' approval, no shareholder vote, for the Alberta corporation.",
+  "lean": "extraProvincialAmalgamationApproved {} true true false true = some true ∧ extraProvincialAmalgamationApproved {} true false false true = none ∧ extraProvincialAmalgamationApproved {} false true false true = none"
+ },
+ {
+  "example": "D31",
+  "name": "d31_shell_dissolution",
+  "summary": "No shares, property or liabilities: all 3 directors may dissolve; 2 of 3 may not.",
+  "lean": "dissolvedByDirectors {} false false false 3 3 = true ∧ dissolvedByDirectors {} false false false 3 2 = false"
+ },
+ {
+  "example": "D32",
+  "name": "d32_dissolution_shareholders",
+  "summary": "Shares issued, no property or liabilities, one class, 70 to 30: special resolution passes.",
+  "lean": "dissolvedByShareholders {} false false 1 [⟨70, 30, 0⟩] = some true ∧ dissolvedByDirectors {} true false false 3 3 = false"
+ }
+]

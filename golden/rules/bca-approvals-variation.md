@@ -1,6 +1,6 @@
 # Worked examples: BCA approvals where the articles, bylaws or a USA change the default
 
-Status: **Approved as drafted by the lawyer, 10 Dec 2026**, including the draft readings under "Your call". Changes made after the independent second reading are marked *(second reading)* and await the lawyer's confirmation.
+Status: **Approved as drafted by the lawyer, 10 Dec 2026**, including the draft readings under "Your call". Changes made after the independent second reading are marked *(second reading)*; the lawyer confirmed them as drafted on 11 Dec 2026.
 
 Same source and conventions as `bca-approvals.md`. Each example states what the document
 provides; whether such a clause is valid, and how to construe it, is outside the model.

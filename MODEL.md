@@ -431,8 +431,12 @@ Block `bca-approvals`: Business Corporations Act, RSA 2000,
 c B-9, what approvals the Act requires and where its rule is
 only a default. Consolidation as published on the King's Printer
 page fetched Dec 10, 2026 (sha256 and date are in
-`sources/Acts_B09.sections.json`); the consolidation's own
-"current to" date was not found on the page and is not recorded.
+`sources/Acts_B09.sections.json`). The HTML page states no
+"current as of" date. The King's Printer's PDF office
+consolidation of the same chapter, downloaded Dec 11, 2026,
+states "Current as of September 2, 2026". The HTML and the PDF
+have not been compared with each other, so that date is recorded
+as the PDF's, not as a checked fact about the HTML extract.
 
 What is taken from the text, and checked by code:
 
@@ -548,11 +552,99 @@ Outside the block altogether: securities-law minority approval
 Court orders under ss. 143, 193 and 242, share terms and
 shareholder agreements that are not unanimous, lender and other
 contractual consents, directors' duties. Not yet encoded from the
-Act: director-level approvals beyond borrowing, short-form
-amalgamation and additional directors (ss. 102, 114, 115, 117,
-120), election of directors, auditors, s. 38, share splits,
-dissolution, s. 187, and arrangements (s. 193 sets no
-threshold; the Court does).
+Act: election of directors and filling of vacancies (ss. 106,
+111), auditors, s. 38, liquidation and dissolution beyond
+s. 211(1) and (2), and arrangements (s. 193 sets no threshold;
+the Court does).
+
+### Wave 2: the director level (Dec 11, 2026)
+
+Rules for ss. 27.1, 102, 114(2), 114(8), 115, 117(1), 120(6),
+120(8), 120(8.1), 121(a), 180(2), 187(4) and 211(1) to (2) are in
+the same block. The model is
+`AbLaw/Rules/BcaApprovalsDirectors.lean`; the worked examples are
+`golden/rules/bca-approvals-directors.md` (D1 to D32), approved by
+the lawyer on Dec 11, 2026 with the readings below. An
+independent second reading the same day changed D1 (decided by
+the lawyer the same day) and added D7 to D9 and Y7, which await
+the lawyer's confirmation.
+
+Assumption that is not in the Act:
+
+- A1. The Act states no majority needed for a directors'
+  resolution and no casting vote (whole-text search for the
+  phrases, not a full read). The model assumes: a quorum is
+  present, and more directors vote for than against; a tie
+  fails; no casting vote. A document that states its own voting
+  rule gives no answer.
+
+Readings adopted (the lawyer's call, approved as drafted):
+
+- D1. "A majority of the number of directors appointed"
+  (s. 114(2)) is counted on the number of seats: the directors in
+  office plus the vacancies. The first approved reading counted
+  on the directors in office; the second reading pointed to
+  ss. 106(8) and 111(2), which contemplate directors in office
+  who are not a quorum, and the lawyer decided on Dec 11, 2026 to
+  count the seats. Where the articles give a minimum and a
+  maximum number of directors, which number is the number of
+  seats is an input. s. 114(8) (a sole director, no vacancy)
+  applies whatever a document says.
+- D2. A director barred from voting by s. 120(6) counts toward the
+  quorum (s. 120(8)(a)). A cautious reading treats that paragraph
+  as protecting the contract, not as a quorum rule.
+- D3. "All the directors entitled to vote on that resolution"
+  (s. 117(1)) excludes a director barred by s. 120(6).
+- D4. Where every director is barred, the model says only that the
+  directors cannot approve by a vote. It does not say the contract
+  is valid or void.
+- D5. A bylaw is in force between the directors' resolution and
+  the next meeting of shareholders (s. 102(3)), including a bylaw
+  that changes the quorum.
+- D6. A unanimous shareholder agreement that takes a power from
+  the directors takes it outside ss. 115 and 121: nothing the
+  directors or a delegate do then suffices, and the wave 1 model
+  says how the shareholders decide.
+
+- D7. A count that includes the vote of a director barred by
+  s. 120(6) gives no answer, not "fails". The exception in
+  s. 120(6)(a) ("only to the extent that") gives no answer.
+- D8. s. 121(a) for officers: the unqualified clauses of
+  s. 115(3) give a definite no; the qualified clauses (c) and (e)
+  give no answer; a document on officers' powers gives no answer.
+- D9. A restatement within s. 180(2)(a) may be approved by the
+  directors or by special resolution.
+
+Limits:
+
+- Y1. Disclosure of the interest (s. 120(1) to (5), (7)) and
+  "reasonable and fair" (s. 120(8), (8.1)) are not modelled. The
+  model answers who may vote and whether a quorum exists.
+  Whether a contract or an interest is "material" is an input.
+- Y2. Confirmation of a bylaw "as amended" (s. 102(2), (3)) is not
+  modelled; a shareholder vote either confirms or rejects.
+  Whether a later bylaw has "substantially the same purpose or
+  effect" is an input.
+- Y3. Sections 102(1), 117(1) and 121 yield to the articles, the
+  bylaws or a unanimous shareholder agreement. Where a document
+  speaks, the model gives no answer for ss. 102 and 117; for
+  s. 121 it has no input, so an officer's authority is stated on
+  the Act's default only.
+- Y4. Section 6(3) lets the articles or a unanimous shareholder
+  agreement require more votes of directors or of shareholders.
+  The variation table records it for each wave 2 vote, but wave 2
+  does not carry the document's threshold: a raised vote gives no
+  answer (inputs `votingRule`, `shareholderVotesRaised`).
+- Y5. For s. 187 only the Alberta corporation's approval is
+  modelled. Sections 211(2.1) and (3) are not encoded.
+- Y7. A shareholder vote on a bylaw that does not confirm it is
+  treated as a rejection; a bylaw submitted but not voted on has
+  no stage in the model. `quorum` in a document is a number, not
+  a fraction. Whether a share split fits a maximum number of
+  shares in the articles is not modelled. Written resolutions of
+  a committee are not modelled.
+- Y6. Committees of directors: quorum and voting inside a
+  committee are not modelled, only what a committee may not do.
 
 ## Test status (Dec 9, 2026, close-out)
 

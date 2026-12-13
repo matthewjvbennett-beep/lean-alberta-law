@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    {
+      "id": "bca-approvals",
+      "act": "Business Corporations Act, RSA 2000, c B-9",
+      "chapter": "Acts/B09",
+      "source": "sources/Acts_B09.sections.json",
+      "encoder": "tools/rules_bca-approvals.py",
+      "lean": [
+        "AbLaw/Rules/BcaApprovals.lean",
+        "AbLaw/Rules/BcaApprovalsEffective.lean",
+        "AbLaw/Rules/BcaApprovalsGolden.lean",
+        "AbLaw/Rules/BcaApprovalsProperties.lean",
+        "AbLaw/Rules/BcaApprovalsDirectors.lean",
+        "AbLaw/Rules/BcaApprovalsDirectorsGolden.lean",
+        "AbLaw/Rules/BcaApprovalsDirectorsProperties.lean"
+      ],
+      "golden": [
+        "golden/rules/bca-approvals.md",
+        "golden/rules/bca-approvals-variation.md",
+        "golden/rules/bca-approvals.json",
+        "golden/rules/bca-approvals-directors.md",
+        "golden/rules/bca-approvals-directors.json"
+      ],
+      "seeded": "tests/seeded/run_seeded_bca_approvals.py",
+      "rules": 71,
+      "worked_examples": 61,
+      "status": "Wave 1 (shareholder approvals and variation by articles, bylaws, USA): examples approved by the lawyer 10 Dec 2026, second-reading changes confirmed 11 Dec 2026. Wave 2 (director level): examples approved by the lawyer 11 Dec 2026 and encoded; second-reading changes await confirmation."
+    }
+  ]
+}

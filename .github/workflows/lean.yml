@@ -52,7 +52,7 @@ jobs:
           # Quotes are checked against the pinned extract in sources/;
           # the generated Lean must be what the encoder writes.
           python3 tools/rules_bca-approvals.py
-          git diff --exit-code AbLaw/Rules/BcaApprovals.lean AbLaw/Rules/BcaApprovalsGolden.lean results/bca-approvals-rules.json
+          git diff --exit-code AbLaw/Rules/BcaApprovals.lean AbLaw/Rules/BcaApprovalsGolden.lean AbLaw/Rules/BcaApprovalsDirectorsGolden.lean results/bca-approvals-rules.json
       - name: Rules layer, no unproved or compiled-evaluation axioms
         run: |
           export PATH="$HOME/.elan/bin:$PATH"
